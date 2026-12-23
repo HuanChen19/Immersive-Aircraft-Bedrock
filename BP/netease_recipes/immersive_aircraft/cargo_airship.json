@@ -1,0 +1,35 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:cargo_airship"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "CAC",
+            "CHC"
+        ],
+        "key": {
+            "A": {
+                "item": "immersive_aircraft:airship"
+            },
+            "C": {
+                "item": "minecraft:chest"
+            },
+            "H": {
+                "item": "immersive_aircraft:hull"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:cargo_airship",
+            "count": 1
+        }
+    }
+}

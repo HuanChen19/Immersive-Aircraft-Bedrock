@@ -1,0 +1,39 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:eco_engine"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "CNC",
+            "NEN",
+            "RRR"
+        ],
+        "key": {
+            "C": {
+                "item": "minecraft:slime_ball"
+            },
+            "E": {
+                "item": "immersive_aircraft:engine"
+            },
+            "N": {
+                "item": "minecraft:gold_ingot"
+            },
+            "R": {
+                "item": "minecraft:brick"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:eco_engine",
+            "count": 1
+        }
+    }
+}

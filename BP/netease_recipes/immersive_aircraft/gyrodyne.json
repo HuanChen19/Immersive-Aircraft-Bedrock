@@ -1,0 +1,36 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:gyrodyne"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            " S ",
+            "HPH",
+            " S "
+        ],
+        "key": {
+            "H": {
+                "item": "immersive_aircraft:hull"
+            },
+            "P": {
+                "item": "immersive_aircraft:propeller"
+            },
+            "S": {
+                "item": "immersive_aircraft:sail"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:gyrodyne",
+            "count": 1
+        }
+    }
+}

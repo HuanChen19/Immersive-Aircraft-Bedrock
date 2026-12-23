@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:heavy_crossbow",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "重弩\n§r§7飞机武器\n§r§7§o重型弩，具有强大的冲击力，需要箭矢。"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:heavy_crossbow"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:weapons"
+                ]
+            }
+        }
+    }
+}

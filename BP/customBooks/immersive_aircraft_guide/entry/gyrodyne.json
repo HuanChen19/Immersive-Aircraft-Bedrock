@@ -1,0 +1,42 @@
+{
+  "parent": "vehicles",
+  "title": "§1§l固定旋翼机§r",
+  "icon": "textures/items/immersive_aircraft/gyrodyne",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "entityPage",
+      "entity": {
+        "name": "immersive_aircraft:gyrodyne",
+        "offset": [
+          0,
+          -4
+        ],
+        "molang_dict": {
+          "variable.book_scale": 0.65
+        }
+      },
+      "entitySize": [
+        100,
+        60
+      ],
+      "content": "§0纯人力的双座旋翼机, 烧的是你的饱食度.§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:gyrodyne",
+      "recipeShapeId": "immersive_aircraft:gyrodyne"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l座位§r§0: 2\n§0§l货舱§r§0: 18 格\n§0§l耐久§r§0: 承受 30 点伤害\n§0§l动力§r§0: 饱食度\n\n§1§l专用槽位§r§0\n武器 x1\n升级 x3§r",
+      "subtitle": "§1§l数据§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§1§l起飞§r§0\n按住 §0§l前§r§0 蹬动旋翼, 提示 §0§l准备起飞§r§0 后松开, 机身会跳离地面, 再按住 §0§l上§r§0 升空.\n\n§1§l飞行§r§0\n§0§l前§r§0 压低机头加速, §0§l下§r§0 降落.\n\n§4§l饱食度不足3格会失去动力§r§0. §8创造模式不消耗饱食度.§r§0§r",
+      "subtitle": "§1§l驾驶§r"
+    }
+  ]
+}

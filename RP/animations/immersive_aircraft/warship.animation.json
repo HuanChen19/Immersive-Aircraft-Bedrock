@@ -1,0 +1,297 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.immersive_aircraft.warship": {
+            "loop": true,
+            "bones": {
+                "vehicle_pitch": {
+                    "rotation": [
+                        "variable.vehicle_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "vehicle_roll": {
+                    "rotation": [
+                        "variable.wind_z",
+                        0,
+                        "-variable.vehicle_roll"
+                    ]
+                },
+                "vehicle_sway": {
+                    "rotation": [
+                        "variable.wobble",
+                        0,
+                        "-variable.wind_x"
+                    ]
+                },
+                "arms_joint": {
+                    "rotation": [
+                        "variable.turret_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "turret_seat": {
+                    "rotation": [
+                        0,
+                        "-(variable.turret_yaw)",
+                        0
+                    ]
+                },
+                "lid4": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.chest)"
+                    ]
+                },
+                "propeller": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 40)"
+                    ]
+                },
+                "envelope": {
+                    "rotation": [
+                        "-(variable.balloon_pitch)",
+                        0,
+                        "-(variable.balloon_roll)"
+                    ]
+                },
+                "propeller2": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 40)"
+                    ]
+                },
+                "propeller4": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 40)"
+                    ]
+                },
+                "propeller3": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 40)"
+                    ]
+                },
+                "bolt": {
+                    "position": [
+                        0,
+                        0,
+                        "-((1-variable.turret_cooldown)*2)"
+                    ]
+                },
+                "string_hinge": {
+                    "rotation": [
+                        0,
+                        "-((1-variable.turret_cooldown)*20)",
+                        0
+                    ]
+                },
+                "right_limb_base": {
+                    "rotation": [
+                        0,
+                        "-((1-variable.turret_cooldown)*5)",
+                        0
+                    ]
+                },
+                "string_hinge2": {
+                    "rotation": [
+                        0,
+                        "-(-(1-variable.turret_cooldown)*20)",
+                        0
+                    ]
+                },
+                "lid3": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.chest)"
+                    ]
+                },
+                "lid2": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.chest)"
+                    ]
+                },
+                "lid5": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.chest)"
+                    ]
+                },
+                "left_limb_base": {
+                    "rotation": [
+                        0,
+                        "-(-(1-variable.turret_cooldown)*4)",
+                        0
+                    ]
+                },
+                "nose_fin_bottom_flag": {
+                    "position": [
+                        "0.017188 * (-16 * (math.cos((146.820436 + variable.time * 229.18312)) + math.cos((146.820436 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.017188 * (16 * (math.sin((146.820436 + variable.time * 229.18312)) + math.sin((146.820436 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "nose_fin_top_flag": {
+                    "position": [
+                        "0.020313 * (-16 * (math.cos((204.116216 + variable.time * 229.18312)) + math.cos((204.116216 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.020313 * (16 * (math.sin((204.116216 + variable.time * 229.18312)) + math.sin((204.116216 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "net": {
+                    "position": [
+                        "variable.net_scale * (16 * (math.cos((838.870231 + variable.time * 229.18312)) + math.cos((838.870231 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "variable.net_scale * (-16 * (math.sin((838.870231 + variable.time * 229.18312)) + math.sin((838.870231 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "tail_fin_flag": {
+                    "position": [
+                        "0.040625 * (-16 * (math.cos((-372.42257 + variable.time * 229.18312)) + math.cos((-372.42257 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.040625 * (16 * (math.sin((-372.42257 + variable.time * 229.18312)) + math.sin((-372.42257 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "w0m0_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_0_yaw)",
+                        0
+                    ]
+                },
+                "w0m0_pitch": {
+                    "rotation": [
+                        "variable.w0_0_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m0_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_0_roll)"
+                    ]
+                },
+                "w0m1_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_1_yaw)",
+                        0
+                    ]
+                },
+                "w0m1_pitch": {
+                    "rotation": [
+                        "variable.w0_1_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m1_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_1_roll)"
+                    ]
+                },
+                "w0m2_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_2_yaw)",
+                        0
+                    ]
+                },
+                "w0m2_pitch": {
+                    "rotation": [
+                        "variable.w0_2_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m2_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_2_roll)"
+                    ]
+                },
+                "w0m3_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_3_yaw)",
+                        0
+                    ]
+                },
+                "w0m3_pitch": {
+                    "rotation": [
+                        "variable.w0_3_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m3_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_3_roll)"
+                    ]
+                },
+                "w1m0_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w1_0_yaw)",
+                        0
+                    ]
+                },
+                "w1m0_pitch": {
+                    "rotation": [
+                        "variable.w1_0_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w1m0_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w1_0_roll)"
+                    ]
+                },
+                "w1m1_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w1_1_yaw)",
+                        0
+                    ]
+                },
+                "w1m1_pitch": {
+                    "rotation": [
+                        "variable.w1_1_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w1m1_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w1_1_roll)"
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "mechanics",
+  "title": "§1§l天气与风§r",
+  "icon": "textures/items/feather",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0空中的载具会被风吹偏, 下雨和打雷时 §0§l更加明显§r§0.\n\n各载具受影响的程度不同. 装任意一种 §0§l陀螺仪§r§0 就不再受风影响.§r"
+    }
+  ]
+}

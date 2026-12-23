@@ -1,0 +1,32 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:telescope"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "T",
+            "C"
+        ],
+        "key": {
+            "C": {
+                "item": "minecraft:copper_ingot"
+            },
+            "T": {
+                "item": "minecraft:spyglass"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:telescope",
+            "count": 1
+        }
+    }
+}

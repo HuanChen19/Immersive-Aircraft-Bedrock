@@ -1,0 +1,42 @@
+{
+  "parent": "vehicles",
+  "title": "§1§l战斗飞艇§r",
+  "icon": "textures/items/immersive_aircraft/warship",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "entityPage",
+      "entity": {
+        "name": "immersive_aircraft:warship",
+        "offset": [
+          0,
+          6
+        ],
+        "molang_dict": {
+          "variable.book_scale": 0.2
+        }
+      },
+      "entitySize": [
+        100,
+        60
+      ],
+      "content": "§0飞行堡垒, 转向缓慢但全副武装.§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:warship",
+      "recipeShapeId": "immersive_aircraft:warship"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l座位§r§0: 4\n§0§l货舱§r§0: 66 格\n§0§l耐久§r§0: 承受 90 点伤害\n§0§l1 个煤§r§0: 全速 1 分 40 秒\n§8每个燃料槽各自消耗§r§0\n\n§1§l专用槽位§r§0\n武器 x2\n升级 x6\n燃料 x3\n助推 x1\n染料 x1§r",
+      "subtitle": "§1§l数据§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§1§l起飞§r§0\n三个燃料槽各供三分之一动力, §4§l至少两个有燃料才能升空§r§0.\n\n§1§l分工§r§0\n§0§l1号座§r§0: 驾驶\n§0§l2号座§r§0: 内置炮塔\n§0§l3 / 4号座§r§0: 武器槽\n\n§8炮塔用法见武器目录.§r§0§r",
+      "subtitle": "§1§l驾驶§r"
+    }
+  ]
+}

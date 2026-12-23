@@ -1,0 +1,28 @@
+{
+  "parent": "parts",
+  "title": "§1§l机身§r",
+  "icon": "textures/items/immersive_aircraft/hull",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:hull",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0多数载具的骨架. 用原木与铁锭制作.\n\n§1§l用于合成§r§0\n飞艇, 竹制浮筒飞机, 双翼机, 货运飞船, 固定旋翼机, 机身加固板, 战斗飞艇§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:hull",
+      "recipeShapeId": "immersive_aircraft:hull"
+    }
+  ]
+}

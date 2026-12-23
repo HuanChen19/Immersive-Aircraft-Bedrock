@@ -1,0 +1,33 @@
+{
+  "namespace": "immersive_aircraft_settings",
+  "main": {
+    "absorbs_input": true,
+    "is_showing_menu": true,
+    "is_modal": true,
+    "render_game_behind": true,
+    "render_only_when_topmost": false,
+    "should_steal_mouse": false,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "#immersive_aircraft_settings.close",
+        "mapping_type": "global"
+      },
+      {
+        "from_button_id": "button.controller_back",
+        "to_button_id": "#immersive_aircraft_settings.close",
+        "mapping_type": "global"
+      }
+    ],
+    "type": "screen",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "root@immersive_aircraft_settings_layout.root": {}
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.immersive_aircraft.biplane": {
+            "loop": true,
+            "bones": {
+                "vehicle_pitch": {
+                    "rotation": [
+                        "variable.vehicle_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "vehicle_roll": {
+                    "rotation": [
+                        "variable.wind_z",
+                        0,
+                        "-variable.vehicle_roll"
+                    ]
+                },
+                "vehicle_sway": {
+                    "rotation": [
+                        "variable.wobble",
+                        0,
+                        "-variable.wind_x"
+                    ]
+                },
+                "propeller": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 100)"
+                    ]
+                },
+                "rudder": {
+                    "rotation": [
+                        0,
+                        "-(-variable.pressing_interpolated_x * 18)",
+                        0
+                    ]
+                },
+                "elevator": {
+                    "rotation": [
+                        "-variable.pressing_interpolated_z * 15",
+                        0,
+                        0
+                    ]
+                },
+                "w0m0_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_0_yaw)",
+                        0
+                    ]
+                },
+                "w0m0_pitch": {
+                    "rotation": [
+                        "variable.w0_0_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m0_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_0_roll)"
+                    ]
+                }
+            }
+        }
+    }
+}

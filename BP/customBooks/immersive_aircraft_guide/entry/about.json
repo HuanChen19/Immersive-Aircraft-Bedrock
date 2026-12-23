@@ -1,0 +1,12 @@
+{
+  "parent": "settings",
+  "title": "§1§l关于§r",
+  "icon": "textures/items/immersive_aircraft/instruction_book",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0本模组移植自Java版同名模组 §0§lImmersive Aircraft§r§0.\n\n§0§l原作§r§0: Conczin\n§0§l移植§r§0: 幻尘\n\n受基岩版接口所限, 操作和部分表现与原作不同.\n\n§8说明书弄丢了, 可以用书和铁锭重做.§r§0§r"
+    }
+  ]
+}

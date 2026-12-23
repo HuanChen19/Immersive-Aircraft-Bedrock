@@ -1,0 +1,28 @@
+{
+  "parent": "parts",
+  "title": "§1§l螺旋桨§r",
+  "icon": "textures/items/immersive_aircraft/propeller",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:propeller",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0把动力变成推力.\n\n§1§l用于合成§r§0\n双翼机, 增强型螺旋桨, 固定旋翼机, 四轴飞行器§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:propeller",
+      "recipeShapeId": "immersive_aircraft:propeller"
+    }
+  ]
+}

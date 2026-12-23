@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:quadrocopter",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "四轴飞行器\n§r§7§o助你建筑的最佳机选，没有之一。"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:quadrocopter"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:aircraft"
+                ]
+            }
+        }
+    }
+}

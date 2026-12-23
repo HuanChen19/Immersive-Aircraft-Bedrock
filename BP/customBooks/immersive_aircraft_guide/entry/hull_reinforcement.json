@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l机身加固板§r",
+  "icon": "textures/items/immersive_aircraft/hull_reinforcement",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:hull_reinforcement",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0受到的伤害减半.\n\n§0§l+100％ 耐久度§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:hull_reinforcement",
+      "recipeShapeId": "immersive_aircraft:hull_reinforcement"
+    }
+  ]
+}

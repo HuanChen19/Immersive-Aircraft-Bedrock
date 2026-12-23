@@ -1,0 +1,60 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "immersive_aircraft:composter",
+      "basic_render_parameters": {
+        "material": "particles_alpha",
+        "texture": "textures/particle/particles"
+      }
+    },
+    "components": {
+      "minecraft:emitter_initialization": {
+        "creation_expression": "variable.vx = 0; variable.vy = 0; variable.vz = 0; variable.rx = math.random(-0.4, 0.4); variable.ry = math.random(-0.4, 0.4); variable.rz = math.random(-0.4, 0.4); variable.rm = (math.random(0, 1) + math.random(0, 1) + 1) * 0.06;"
+      },
+      "minecraft:emitter_rate_manual": {
+        "max_particles": 1
+      },
+      "minecraft:emitter_lifetime_once": {
+        "active_time": 1
+      },
+      "minecraft:emitter_shape_point": {},
+      "minecraft:particle_initial_speed": [
+        "20 * 0.02 * ((variable.vx + variable.rx) * variable.rm / math.sqrt((variable.vx + variable.rx) * (variable.vx + variable.rx) + (variable.vy + variable.ry) * (variable.vy + variable.ry) + (variable.vz + variable.rz) * (variable.vz + variable.rz)))",
+        "20 * 0.02 * ((variable.vy + variable.ry) * variable.rm / math.sqrt((variable.vx + variable.rx) * (variable.vx + variable.rx) + (variable.vy + variable.ry) * (variable.vy + variable.ry) + (variable.vz + variable.rz) * (variable.vz + variable.rz)) + 0.1)",
+        "20 * 0.02 * ((variable.vz + variable.rz) * variable.rm / math.sqrt((variable.vx + variable.rx) * (variable.vx + variable.rx) + (variable.vy + variable.ry) * (variable.vy + variable.ry) + (variable.vz + variable.rz) * (variable.vz + variable.rz)))"
+      ],
+      "minecraft:particle_lifetime_expression": {
+        "max_lifetime": "math.random_integer(3, 7) / 20"
+      },
+      "minecraft:particle_motion_dynamic": {
+        "linear_acceleration": [
+          0,
+          0,
+          0
+        ],
+        "linear_drag_coefficient": 0.20101
+      },
+      "minecraft:particle_appearance_billboard": {
+        "size": [
+          "(0.1 + 0.1 * variable.particle_random_1) * (variable.particle_random_2 * 0.6 + 0.5)",
+          "(0.1 + 0.1 * variable.particle_random_1) * (variable.particle_random_2 * 0.6 + 0.5)"
+        ],
+        "facing_camera_mode": "rotate_xyz",
+        "uv": {
+          "texture_width": 128,
+          "texture_height": 128,
+          "uv": [
+            16,
+            40
+          ],
+          "uv_size": [
+            8,
+            8
+          ]
+        }
+      },
+      "minecraft:particle_appearance_lighting": {}
+    }
+  }
+}

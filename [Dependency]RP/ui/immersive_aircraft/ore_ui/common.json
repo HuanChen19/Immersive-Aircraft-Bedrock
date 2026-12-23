@@ -1,0 +1,3970 @@
+{
+  "namespace": "immersive_aircraft_ore_common",
+  "nav_icon": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "center",
+    "offset": [
+      14,
+      0
+    ],
+    "layer": 3,
+    "$icon_size|default": [
+      "12px",
+      "12px"
+    ],
+    "$icon_color|default": "",
+    "$show_icon_color|default": false,
+    "$icon_sheen_control|default": "sheen@immersive_aircraft_ore_common.sheen_flip_book_layer",
+    "size": "$icon_size",
+    "controls": [
+      {
+        "base": {
+          "type": "image",
+          "texture": "$icon",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "alpha": 1.0
+        }
+      },
+      {
+        "color": {
+          "type": "image",
+          "ignored": "(not $show_icon_color)",
+          "texture": "$icon_color",
+          "size": "$icon_size",
+          "layer": 1,
+          "alpha": 1.0
+        }
+      },
+      {
+        "sheen@immersive_aircraft_ore_common.sheen_selected_factory": {
+          "ignored": "(not $show_nav_selection)",
+          "$sheen_selected_binding": "$selected_binding",
+          "$sheen_control": "$icon_sheen_control",
+          "layer": 2
+        }
+      }
+    ]
+  },
+  "nav_caption": {
+    "type": "image",
+    "texture": "$text_texture",
+    "size": "$text_image_size",
+    "max_size": [
+      "100% - 36px",
+      "11px"
+    ],
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "offset": [
+      24,
+      0
+    ],
+    "color": "$button_color",
+    "layer": 3,
+    "nineslice_size": 0,
+    "keep_ratio": true,
+    "bilinear": true,
+    "pixel_perfect": true
+  },
+  "nav_edge": {
+    "type": "image",
+    "$edge_anchor|default": "top_left",
+    "$edge_inner_color|default": [
+      0.16862745098039217,
+      0.17254901960784313,
+      0.17254901960784313
+    ],
+    "$edge_outer_color|default": [
+      0.11372549019607843,
+      0.11764705882352941,
+      0.12156862745098039
+    ],
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "color": "$edge_inner_color",
+    "nineslice_size": 0,
+    "fill": true,
+    "keep_ratio": false,
+    "anchor_from": "$edge_anchor",
+    "anchor_to": "$edge_anchor",
+    "size": [
+      "100%",
+      "1px"
+    ],
+    "layer": 2,
+    "controls": [
+      {
+        "outer_edge": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "color": "$edge_outer_color",
+          "nineslice_size": 0,
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "$edge_anchor",
+          "anchor_to": "$edge_anchor",
+          "size": [
+            "100%",
+            "0.5px"
+          ],
+          "layer": 1
+        }
+      }
+    ]
+  },
+  "nav_button": {
+    "$nav_icon_control|default": "immersive_aircraft_ore_common.nav_icon",
+    "$text_texture|default": "textures/ui/immersive_aircraft/ore_ui/settings/navigation/general",
+    "$text_image_size|default": [
+      "18px",
+      "11px"
+    ],
+    "layer": 5,
+    "$button_size": [
+      "100%",
+      "24px"
+    ],
+    "$button_hover|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button_hover",
+    "sound_name": "random.click",
+    "$button_text|default": "",
+    "size": "$button_size",
+    "$button_pressed|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button_pressed",
+    "$button_size|default": [
+      104,
+      24
+    ],
+    "button_mappings": [
+      {
+        "to_button_id": "$button_action",
+        "from_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "to_button_id": "$button_action",
+        "from_button_id": "button.menu_ok",
+        "mapping_type": "focused"
+      }
+    ],
+    "controls": [
+      {
+        "default": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "nineslice_size": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "layer": 0,
+                "type": "image",
+                "texture": "$button_default"
+              }
+            },
+            {
+              "selection": {
+                "ignored": "(not $show_nav_selection)",
+                "layer": 1,
+                "uv": [
+                  1,
+                  1
+                ],
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/nav_selected",
+                "uv_size": [
+                  6,
+                  6
+                ],
+                "nineslice_size": 0,
+                "controls": [
+                  {
+                    "top_edge@immersive_aircraft_ore_common.nav_edge": {}
+                  },
+                  {
+                    "bottom_edge@immersive_aircraft_ore_common.nav_edge": {
+                      "$edge_anchor": "bottom_left",
+                      "$edge_inner_color": [
+                        0.35294117647058826,
+                        0.3568627450980392,
+                        0.3607843137254902
+                      ],
+                      "$edge_outer_color": [
+                        0.27058823529411763,
+                        0.27450980392156865,
+                        0.2784313725490196
+                      ]
+                    }
+                  }
+                ],
+                "keep_ratio": false,
+                "bindings": [
+                  {
+                    "binding_type": "global",
+                    "binding_name_override": "#selected",
+                    "binding_condition": "always",
+                    "binding_name": "$selected_binding"
+                  },
+                  {
+                    "source_property_name": "#selected",
+                    "binding_type": "view",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "fill": true,
+                "type": "image",
+                "size": [
+                  "100%",
+                  "100%"
+                ]
+              }
+            },
+            {
+              "caption@immersive_aircraft_ore_common.nav_caption": {}
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "hover": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "layer": 0,
+                "uv": [
+                  1,
+                  1
+                ],
+                "texture": "$button_hover",
+                "uv_size": [
+                  6,
+                  6
+                ],
+                "nineslice_size": 0,
+                "controls": [
+                  {
+                    "top_edge@immersive_aircraft_ore_common.nav_edge": {
+                      "$edge_inner_color": [
+                        0.35294117647058826,
+                        0.3568627450980392,
+                        0.3607843137254902
+                      ],
+                      "$edge_outer_color": [
+                        0.27058823529411763,
+                        0.27450980392156865,
+                        0.2784313725490196
+                      ]
+                    }
+                  },
+                  {
+                    "bottom_edge@immersive_aircraft_ore_common.nav_edge": {
+                      "$edge_anchor": "bottom_left"
+                    }
+                  }
+                ],
+                "keep_ratio": false,
+                "fill": true,
+                "type": "image",
+                "size": [
+                  "100%",
+                  "100%"
+                ]
+              }
+            },
+            {
+              "caption@immersive_aircraft_ore_common.nav_caption": {}
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "pressed": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "nineslice_size": 0,
+                "layer": 0,
+                "type": "image",
+                "texture": "$button_pressed",
+                "controls": [
+                  {
+                    "top_edge@immersive_aircraft_ore_common.nav_edge": {}
+                  },
+                  {
+                    "bottom_edge@immersive_aircraft_ore_common.nav_edge": {
+                      "$edge_anchor": "bottom_left",
+                      "$edge_inner_color": [
+                        0.35294117647058826,
+                        0.3568627450980392,
+                        0.3607843137254902
+                      ],
+                      "$edge_outer_color": [
+                        0.27058823529411763,
+                        0.27450980392156865,
+                        0.2784313725490196
+                      ]
+                    }
+                  }
+                ],
+                "uv": [
+                  1,
+                  1
+                ],
+                "uv_size": [
+                  6,
+                  6
+                ],
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "fill": true,
+                "keep_ratio": false
+              }
+            },
+            {
+              "caption@immersive_aircraft_ore_common.nav_caption": {}
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "locked": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "nineslice_size": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "layer": 0,
+                "type": "image",
+                "texture": "$button_default"
+              }
+            },
+            {
+              "caption@immersive_aircraft_ore_common.nav_caption": {
+                "color": [
+                  0.55,
+                  0.55,
+                  0.56
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "icon@$nav_icon_control": {}
+      }
+    ],
+    "$button_default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/nav",
+    "$button_action|default": "#immersive_aircraft_settings.action",
+    "type": "button",
+    "$button_color|default": [
+      0.12,
+      0.12,
+      0.12
+    ],
+    "$button_color": [
+      0.93,
+      0.93,
+      0.94
+    ],
+    "$button_hover": "textures/ui/immersive_aircraft/ore_ui/settings/controls/nav_hover",
+    "focus_enabled": true,
+    "$button_pressed": "textures/ui/immersive_aircraft/ore_ui/settings/controls/nav_pressed",
+    "$show_nav_selection|default": true,
+    "pressed_control": "pressed",
+    "$button_default|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button",
+    "hover_control": "hover",
+    "default_control": "default",
+    "locked_control": "locked",
+    "$icon_size|default": [
+      "12px",
+      "12px"
+    ]
+  },
+  "scroll_thumb": {
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/scroll_thumb",
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "keep_ratio": false,
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "type": "image",
+    "fill": true
+  },
+  "row_title": {
+    "text_alignment": "left",
+    "layer": 4,
+    "font_size": "normal",
+    "anchor_from": "top_left",
+    "color": [
+      0.93,
+      0.93,
+      0.94
+    ],
+    "text": "$row_title",
+    "font_scale_factor": 1.0,
+    "backup_font_type": "unicode",
+    "offset": [
+      12,
+      6
+    ],
+    "localize": true,
+    "shadow": false,
+    "font_type": "smooth",
+    "type": "label",
+    "anchor_to": "top_left",
+    "size": "$row_title_size"
+  },
+  "row_title_image": {
+    "type": "image",
+    "texture": "$row_title_image",
+    "size": "$row_title_size",
+    "max_size": "$row_title_image_max_size",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [
+      12,
+      6
+    ],
+    "color": [
+      0.93,
+      0.93,
+      0.94
+    ],
+    "layer": 4,
+    "nineslice_size": 0,
+    "keep_ratio": true,
+    "fill": false,
+    "bilinear": true,
+    "pixel_perfect": true
+  },
+  "row_description_image@immersive_aircraft_ore_common.row_title_image": {
+    "texture": "$row_description_image",
+    "size": "$row_description_size",
+    "max_size": "$row_description_image_max_size",
+    "offset": [
+      12,
+      16
+    ],
+    "color": [
+      0.72,
+      0.72,
+      0.73
+    ]
+  },
+  "toggle_row": {
+    "$row_title_control|default": "immersive_aircraft_ore_common.row_title",
+    "$row_description_control|default": "immersive_aircraft_ore_common.row_description",
+    "$row_title_size|default": [
+      "100%",
+      "default"
+    ],
+    "controls": [
+      {
+        "text": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "size": [
+            "100% - 64px",
+            "100%c"
+          ],
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [
+            12,
+            0
+          ],
+          "controls": [
+            {
+              "title@$row_title_control": {
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "spacing": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "2px"
+                ]
+              }
+            },
+            {
+              "description@$row_description_control": {
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle@immersive_aircraft_ore_common.toggle": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            -12,
+            0
+          ]
+        }
+      }
+    ],
+    "$row_size|default": [
+      "100%",
+      "32px"
+    ],
+    "nineslice_size": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/row",
+    "$row_description_size|default": [
+      "100%",
+      "default"
+    ],
+    "type": "image",
+    "size": "$row_size",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "fill": true,
+    "keep_ratio": false
+  },
+  "slider_row": {
+    "$slider_row_inset|default": false,
+    "$slider_row_texture|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/row",
+    "$slider_row_color|default": [
+      1,
+      1,
+      1
+    ],
+    "variables": [
+      {
+        "requires": "$slider_row_inset",
+        "$slider_row_texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+        "$slider_row_color": [
+          0.11764705882352941,
+          0.11764705882352941,
+          0.12156862745098039
+        ]
+      }
+    ],
+    "$row_description_size|default": [
+      "100% - 24px",
+      14
+    ],
+    "$row_size": [
+      "100%",
+      58
+    ],
+    "controls": [
+      {
+        "background@immersive_aircraft_ore_common.opaque_background": {
+          "ignored": "(not $slider_row_inset)",
+          "size": [
+            "100%",
+            "100% - 1px"
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            0,
+            0
+          ],
+          "layer": 0
+        }
+      },
+      {
+        "title@$row_title_control": {}
+      },
+      {
+        "description@$row_description_control": {}
+      },
+      {
+        "value@$slider_value_control": {}
+      },
+      {
+        "slider@immersive_aircraft_ore_common.slider": {
+          "anchor_from": "bottom_middle",
+          "offset": [
+            0,
+            -12
+          ],
+          "anchor_to": "bottom_middle",
+          "size": [
+            "100% - 48px",
+            6
+          ]
+        }
+      }
+    ],
+    "$row_title_size|default": [
+      "100% - 92px",
+      14
+    ],
+    "nineslice_size": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "texture": "$slider_row_texture",
+    "$row_size|default": [
+      "100%",
+      "32px"
+    ],
+    "type": "image",
+    "size": "$row_size",
+    "color": "$slider_row_color",
+    "fill": true,
+    "keep_ratio": false,
+    "$row_title_control|default": "immersive_aircraft_ore_common.row_title",
+    "$row_description_control|default": "immersive_aircraft_ore_common.row_description",
+    "$slider_value_control|default": "immersive_aircraft_ore_common.slider_value"
+  },
+  "header": {
+    "anchor_from": "top_left",
+    "layer": 3,
+    "anchor_to": "top_left",
+    "controls": [
+      {
+        "background": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/header",
+          "nineslice_size": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "keep_ratio": false,
+          "fill": true,
+          "type": "image",
+          "size": [
+            "100%",
+            "100% + 4px"
+          ]
+        }
+      },
+      {
+        "title": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/header",
+          "size": [
+            "77px",
+            "12.5px"
+          ],
+          "max_size": [
+            "100% - 80px",
+            "12.5px"
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "offset": [
+            0,
+            0
+          ],
+          "layer": 4,
+          "color": [
+            0.12,
+            0.12,
+            0.12
+          ],
+          "nineslice_size": 0,
+          "keep_ratio": true,
+          "bilinear": true,
+          "pixel_perfect": true
+        }
+      },
+      {
+        "back@immersive_aircraft_ore_common.back_button": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [
+            4,
+            0
+          ]
+        }
+      }
+    ],
+    "clips_children": false,
+    "type": "panel",
+    "size": [
+      "100%",
+      "21px"
+    ]
+  },
+  "toggle_visual": {
+    "type": "panel",
+    "propagate_alpha": true,
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "layer": 1,
+    "controls": [
+      {
+        "on_track": {
+          "type": "image",
+          "texture": "$hover_texture",
+          "uv": [
+            0,
+            2
+          ],
+          "uv_size": [
+            16,
+            14
+          ],
+          "size": [
+            16,
+            14
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            0,
+            2
+          ],
+          "layer": 1,
+          "fill": true,
+          "keep_ratio": false,
+          "nineslice_size": 0
+        }
+      },
+      {
+        "off_track": {
+          "type": "image",
+          "texture": "$default_texture",
+          "uv": [
+            15,
+            2
+          ],
+          "uv_size": [
+            16,
+            14
+          ],
+          "size": [
+            16,
+            14
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            15,
+            2
+          ],
+          "layer": 1,
+          "fill": true,
+          "keep_ratio": false,
+          "nineslice_size": 0
+        }
+      }
+    ],
+    "clips_children": false
+  },
+  "toggle_state@common.toggle": {
+    "$toggle_collection_detail_name|default": "",
+    "$toggle_focus_bind|default": "",
+    "tts_name": "$toggle_tts_name",
+    "sound_volume": 1.0,
+    "$toggle_focus_enabled|default": true,
+    "sound_name": "random.click",
+    "$toggle_binding_type|default": "global",
+    "$toggle_tts_value_binding_collection_name|default": "",
+    "tts_toggle_on": "$toggle_tts_toggle_on_text",
+    "$enable_directional_toggling|default": false,
+    "controls": [
+      {
+        "unchecked@immersive_aircraft_ore_common.toggle_visual": {}
+      },
+      {
+        "checked@immersive_aircraft_ore_common.toggle_visual": {}
+      },
+      {
+        "unchecked_hover@immersive_aircraft_ore_common.toggle_visual": {
+          "$hover_texture": "$pressed_no_hover_texture",
+          "$default_texture": "$pressed_texture"
+        }
+      },
+      {
+        "checked_hover@immersive_aircraft_ore_common.toggle_visual": {
+          "$hover_texture": "$pressed_no_hover_texture",
+          "$default_texture": "$pressed_texture"
+        }
+      },
+      {
+        "unchecked_locked@immersive_aircraft_ore_common.toggle_locked_visual": {}
+      },
+      {
+        "checked_locked@immersive_aircraft_ore_common.toggle_locked_visual": {
+          "$locked_thumb_offset": [
+            15,
+            0
+          ]
+        }
+      },
+      {
+        "unchecked_locked_hover@immersive_aircraft_ore_common.toggle_locked_visual": {}
+      },
+      {
+        "checked_locked_hover@immersive_aircraft_ore_common.toggle_locked_visual": {
+          "$locked_thumb_offset": [
+            15,
+            0
+          ]
+        }
+      }
+    ],
+    "$toggle_tts_override_toggle_value|default": "",
+    "default_focus_precedence": "$default_focus_precedence",
+    "unchecked_locked_control": "unchecked_locked",
+    "tts_ignore_count": false,
+    "tts_toggle_off": "$toggle_tts_toggle_off_text",
+    "focus_change_left": "$focus_override_left",
+    "checked_control": "checked",
+    "$toggle_enabled_binding_type|default": "none",
+    "$toggle_tts_header_binding_collection_name|default": "",
+    "property_bag": "$toggle_property_bag",
+    "$toggle_on_button|default": "toggle.toggle_on",
+    "$toggle_tts_header_binding_type|default": "none",
+    "$default_focus_precedence|default": 0,
+    "radio_toggle_group": "$radio_toggle_group",
+    "tts_control_type_order_priority": "$toggle_tts_type_priority",
+    "unchecked_hover_control": "unchecked_hover",
+    "focus_change_down": "$focus_override_down",
+    "focus_enabled": "$toggle_focus_enabled",
+    "$toggle_group_forced_index|default": -1,
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "$toggle_tts_index_priority|default": 150,
+    "$ignore_tts_enabled_bind|default": false,
+    "$tts_section_header|default": "",
+    "$toggle_group_default_selected|default": 0,
+    "$focus_override_right|default": "",
+    "$toggle_group_forced_index": -1,
+    "enable_directional_toggling": "$enable_directional_toggling",
+    "$radio_toggle_group|default": false,
+    "$toggle_tts_inherit_siblings|default": false,
+    "$toggle_enabled_binding_condition|default": "visible",
+    "$toggle_binding_condition|default": "visible",
+    "$toggle_enabled_binding_name|default": "#toggle_enabled",
+    "toggle_on_button": "$toggle_on_button",
+    "$toggle_default_state|default": false,
+    "checked_hover_control": "checked_hover",
+    "bindings": [
+      {
+        "binding_name_override": "#toggle_state",
+        "binding_type": "$toggle_binding_type",
+        "binding_collection_name": "$toggle_grid_collection_name",
+        "binding_condition": "$toggle_binding_condition",
+        "binding_name": "$toggle_state_binding_name"
+      },
+      {
+        "binding_name_override": "#enabled",
+        "binding_type": "$toggle_enabled_binding_type",
+        "binding_collection_name": "$toggle_grid_collection_name",
+        "binding_condition": "$toggle_enabled_binding_condition",
+        "binding_name": "$toggle_enabled_binding_name"
+      },
+      {
+        "binding_type": "$toggle_collection_details_type",
+        "binding_collection_name": "$toggle_collection_detail_name"
+      },
+      {
+        "binding_type": "$toggle_tts_header_binding_type",
+        "binding_collection_name": "$toggle_tts_header_binding_collection_name",
+        "binding_condition": "$toggle_tts_header_binding_condition",
+        "binding_name": "$toggle_tts_header"
+      },
+      {
+        "binding_type": "$toggle_tts_value_binding_type",
+        "binding_collection_name": "$toggle_tts_value_binding_collection_name",
+        "binding_condition": "$toggle_tts_value_binding_condition",
+        "binding_name": "$toggle_tts_override_toggle_value"
+      },
+      {
+        "ignored": "$ignore_tts_enabled_bind",
+        "binding_type": "$toggle_tts_enabled_binding_type",
+        "binding_name_override": "#focus_enabled",
+        "binding_name": "#tts_enabled"
+      },
+      {
+        "ignored": "(($toggle_focus_bind = '') and (not $ignore_tts_enabled_bind))",
+        "binding_type": "global",
+        "binding_name_override": "#focus_enabled",
+        "binding_name": "$toggle_focus_bind"
+      }
+    ],
+    "$toggle_property_bag|default": {
+      "#toggle_state": false
+    },
+    "$toggle_tts_name|default": "accessibility.toggle.tts.title",
+    "focus_change_right": "$focus_override_right",
+    "sound_pitch": 1.0,
+    "$focus_override_up|default": "",
+    "button_mappings": [
+      {
+        "to_button_id": "button.menu_select",
+        "from_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "to_button_id": "button.menu_ok",
+        "from_button_id": "button.menu_ok",
+        "mapping_type": "focused"
+      },
+      {
+        "ignored": "(not $allow_controller_back_button_mapping)",
+        "to_button_id": "button.controller_back",
+        "from_button_id": "button.controller_back",
+        "mapping_type": "focused"
+      },
+      {
+        "input_mode_condition": "gamepad_and_not_gaze",
+        "ignored": "(not $enable_directional_toggling)",
+        "to_button_id": "$toggle_off_button",
+        "from_button_id": "button.menu_left",
+        "mapping_type": "pressed"
+      },
+      {
+        "input_mode_condition": "gamepad_and_not_gaze",
+        "ignored": "(not $enable_directional_toggling)",
+        "to_button_id": "$toggle_on_button",
+        "from_button_id": "button.menu_right",
+        "mapping_type": "pressed"
+      }
+    ],
+    "unchecked_locked_hover_control": "unchecked_locked_hover",
+    "toggle_group_forced_index": "$toggle_group_forced_index",
+    "type": "toggle",
+    "focus_magnet_enabled": true,
+    "$toggle_off_button|default": "toggle.toggle_off",
+    "$toggle_state_binding_name|default": "#toggle_state",
+    "toggle_group_default_selected": "$toggle_group_default_selected",
+    "$toggle_tts_header_binding_condition|default": "visible",
+    "unchecked_control": "unchecked",
+    "$toggle_collection_details_type|default": "none",
+    "checked_locked_hover_control": "checked_locked_hover",
+    "tts_override_control_value": "$toggle_tts_override_toggle_value",
+    "$focus_override_left|default": "",
+    "tts_index_priority": "$toggle_tts_index_priority",
+    "toggle_name": "$toggle_name",
+    "layer": 1,
+    "$focus_id|default": "",
+    "$focus_override_down|default": "",
+    "$toggle_tts_toggle_off_text|default": "accessibility.state.off",
+    "$toggle_tts_type_priority|default": -100,
+    "toggle_grid_collection_name": "$toggle_grid_collection_name",
+    "$toggle_tts_value_binding_type|default": "none",
+    "$toggle_tts_header|default": "",
+    "checked_locked_control": "checked_locked",
+    "$toggle_tts_value_binding_condition|default": "visible",
+    "$toggle_binding_type": "global",
+    "$toggle_grid_collection_name|default": "",
+    "focus_change_up": "$focus_override_up",
+    "focus_identifier": "$focus_id",
+    "tts_section_header": "$tts_section_header",
+    "$toggle_binding_condition": "always",
+    "$allow_controller_back_button_mapping|default": false,
+    "tts_inherit_siblings": "$toggle_tts_inherit_siblings",
+    "$toggle_view_binding_name": "this_toggle",
+    "toggle_off_button": "$toggle_off_button",
+    "$toggle_tts_enabled_binding_type|default": "none",
+    "toggle_default_state": "$toggle_default_state",
+    "tts_control_header": "$toggle_tts_header",
+    "$radio_toggle_group": false,
+    "$toggle_tts_toggle_on_text|default": "accessibility.state.on",
+    "clips_children": false
+  },
+  "toggle_thumb@immersive_aircraft_ore_common.spring_thumb": {
+    "alpha": 1.0,
+    "size": [
+      16,
+      16
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "texture": "$default_texture",
+    "uv": [
+      0,
+      0
+    ],
+    "uv_size": [
+      16,
+      16
+    ],
+    "fill": true,
+    "keep_ratio": false,
+    "nineslice_size": 0
+  },
+  "toggle": {
+    "type": "panel",
+    "size": [
+      31,
+      16
+    ],
+    "layer": 5,
+    "clips_children": false,
+    "$default_texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/toggle_off",
+    "$hover_texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/toggle_on",
+    "$pressed_texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/toggle_off_hover",
+    "$pressed_no_hover_texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/toggle_on_hover",
+    "controls": [
+      {
+        "this_toggle@immersive_aircraft_ore_common.toggle_state": {}
+      },
+      {
+        "animated_thumb@immersive_aircraft_ore_common.toggle_thumb": {
+          "layer": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "this_toggle",
+              "source_property_name": "#enabled",
+              "target_property_name": "#alpha",
+              "resolve_sibling_scope": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "back_button": {
+    "layer": 5,
+    "$button_action": "#immersive_aircraft_settings.close",
+    "$button_size": [
+      "20px",
+      "20px"
+    ],
+    "$button_hover|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button_hover",
+    "sound_name": "random.click",
+    "$button_text|default": "",
+    "size": "$button_size",
+    "$button_pressed|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button_pressed",
+    "$button_text": "",
+    "$button_size|default": [
+      104,
+      28
+    ],
+    "button_mappings": [
+      {
+        "to_button_id": "$button_action",
+        "from_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "to_button_id": "$button_action",
+        "from_button_id": "button.menu_ok",
+        "mapping_type": "focused"
+      }
+    ],
+    "controls": [
+      {
+        "default": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "layer": 0,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back_idle",
+                "keep_ratio": false,
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "type": "image",
+                "fill": true
+              }
+            },
+            {
+              "arrow": {
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back",
+                "size": [
+                  "4px",
+                  "8px"
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "hover": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "layer": 0,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back_hover",
+                "keep_ratio": false,
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "type": "image",
+                "fill": true
+              }
+            },
+            {
+              "arrow": {
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back",
+                "size": [
+                  "4px",
+                  "8px"
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "pressed": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "layer": 0,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back_pressed",
+                "keep_ratio": false,
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "type": "image",
+                "fill": true
+              }
+            },
+            {
+              "arrow": {
+                "layer": 2,
+                "offset": [
+                  0,
+                  1
+                ],
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back",
+                "size": [
+                  "4px",
+                  "8px"
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "locked": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "layer": 0,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back_idle",
+                "keep_ratio": false,
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "type": "image",
+                "fill": true
+              }
+            },
+            {
+              "arrow": {
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back",
+                "size": [
+                  "4px",
+                  "8px"
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      }
+    ],
+    "$button_default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back_idle",
+    "$button_action|default": "#immersive_aircraft_settings.action",
+    "type": "button",
+    "$button_color|default": [
+      0.12,
+      0.12,
+      0.12
+    ],
+    "$button_hover": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back_hover",
+    "focus_enabled": true,
+    "$button_pressed": "textures/ui/immersive_aircraft/ore_ui/settings/controls/back_pressed",
+    "pressed_control": "pressed",
+    "$button_default|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button",
+    "hover_control": "hover",
+    "default_control": "default",
+    "locked_control": "locked"
+  },
+  "text_row": {
+    "$row_title_control|default": "immersive_aircraft_ore_common.row_title",
+    "$row_description_control|default": "immersive_aircraft_ore_common.row_description",
+    "$row_title_size|default": [
+      "100%",
+      "default"
+    ],
+    "$row_description_size|default": [
+      "100%",
+      "default"
+    ],
+    "$row_title_image_offset|default": [
+      0,
+      0
+    ],
+    "$row_title_image|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "controls": [
+      {
+        "content": {
+          "anchor_from": "top_left",
+          "orientation": "vertical",
+          "type": "stack_panel",
+          "controls": [
+            {
+              "top_padding": {
+                "type": "panel",
+                "size": "$text_row_top_padding_size"
+              }
+            },
+            {
+              "title@$row_title_control": {
+                "ignored": "$row_title_use_image",
+                "size": "$row_title_size",
+                "anchor_to": "top_left",
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_from": "top_left"
+              }
+            },
+            {
+              "title_image": {
+                "type": "panel",
+                "anchor_from": "top_left",
+                "ignored": "(not $row_title_use_image)",
+                "anchor_to": "top_left",
+                "size": "$row_title_image_size",
+                "controls": [
+                  {
+                    "image": {
+                      "bilinear": true,
+                      "anchor_from": "top_left",
+                      "layer": 4,
+                      "color": [
+                        0.93,
+                        0.93,
+                        0.94
+                      ],
+                      "type": "image",
+                      "texture": "$row_title_image",
+                      "nineslice_size": 0,
+                      "offset": "$row_title_image_offset",
+                      "keep_ratio": true,
+                      "anchor_to": "top_left",
+                      "size": "$row_title_image_size",
+                      "fill": false,
+                      "pixel_perfect": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "text_spacing": {
+                "type": "panel",
+                "size": "$text_row_spacing_size"
+              }
+            },
+            {
+              "description@$row_description_control": {
+                "anchor_from": "top_left",
+                "offset": [
+                  0,
+                  0
+                ],
+                "anchor_to": "top_left",
+                "size": "$row_description_size"
+              }
+            },
+            {
+              "bottom_padding": {
+                "type": "panel",
+                "size": "$text_row_bottom_padding_size"
+              }
+            }
+          ],
+          "offset": "$text_row_content_offset",
+          "anchor_to": "top_left",
+          "size": "$text_row_content_size"
+        }
+      }
+    ],
+    "min_size": [
+      "100%",
+      34
+    ],
+    "$row_title|default": "",
+    "size": [
+      "100%",
+      "100%c"
+    ],
+    "type": "panel",
+    "$row_title_use_image|default": false,
+    "$row_title_image_size|default": [
+      0,
+      0
+    ],
+    "$text_row_top_padding_size|default": [
+      "100%",
+      "6px"
+    ],
+    "$text_row_bottom_padding_size|default": [
+      "100%",
+      "6px"
+    ],
+    "$text_row_spacing_size|default": [
+      "100%",
+      "2px"
+    ],
+    "$text_row_content_offset|default": [
+      12,
+      0
+    ],
+    "$text_row_content_size|default": [
+      "100% - 24px",
+      "100%c"
+    ]
+  },
+  "slider_thumb_pressed": {
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/thumb_pressed"
+  },
+  "group_header": {
+    "type": "panel",
+    "$group_text|default": "",
+    "$text_texture|default": "textures/ui/immersive_aircraft/ore_ui/settings/navigation/game_settings",
+    "$text_image_size|default": [
+      "30px",
+      "10px"
+    ],
+    "controls": [
+      {
+        "background": {
+          "layer": 0,
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "keep_ratio": false,
+          "alpha": 1,
+          "fill": true,
+          "type": "image",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "color": [
+            0.19215686274509805,
+            0.19607843137254902,
+            0.2
+          ]
+        }
+      },
+      {
+        "text": {
+          "anchor_from": "bottom_left",
+          "layer": 4,
+          "color": [
+            0.69,
+            0.7,
+            0.71
+          ],
+          "texture": "$text_texture",
+          "type": "image",
+          "offset": [
+            8,
+            -6
+          ],
+          "anchor_to": "bottom_left",
+          "size": "$text_image_size",
+          "max_size": [
+            "100% - 16px",
+            "10px"
+          ],
+          "nineslice_size": 0,
+          "keep_ratio": true,
+          "bilinear": true,
+          "pixel_perfect": true
+        }
+      },
+      {
+        "separator": {
+          "anchor_from": "bottom_left",
+          "type": "panel",
+          "anchor_to": "bottom_left",
+          "controls": [
+            {
+              "dark": {
+                "anchor_from": "top_left",
+                "layer": 2,
+                "color": [
+                  0.11764705882352941,
+                  0.11764705882352941,
+                  0.12156862745098039
+                ],
+                "anchor_to": "top_left",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                "nineslice_size": 0,
+                "offset": [
+                  0,
+                  0
+                ],
+                "keep_ratio": false,
+                "size": [
+                  "100%",
+                  1
+                ],
+                "type": "image",
+                "fill": true
+              }
+            },
+            {
+              "light": {
+                "anchor_from": "bottom_left",
+                "layer": 2,
+                "color": [
+                  0.2823529411764706,
+                  0.28627450980392155,
+                  0.2901960784313726
+                ],
+                "anchor_to": "bottom_left",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                "nineslice_size": 0,
+                "offset": [
+                  0,
+                  0
+                ],
+                "keep_ratio": false,
+                "size": [
+                  "100%",
+                  1
+                ],
+                "type": "image",
+                "fill": true
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            2
+          ]
+        }
+      }
+    ],
+    "size": [
+      "100%",
+      "24px"
+    ]
+  },
+  "row_description": {
+    "text_alignment": "left",
+    "layer": 4,
+    "font_size": "normal",
+    "anchor_from": "top_left",
+    "color": [
+      0.72,
+      0.72,
+      0.73
+    ],
+    "text": "$row_description",
+    "font_scale_factor": 0.9,
+    "backup_font_type": "unicode",
+    "offset": [
+      12,
+      16
+    ],
+    "localize": true,
+    "shadow": false,
+    "font_type": "smooth",
+    "type": "label",
+    "anchor_to": "top_left",
+    "size": "$row_description_size"
+  },
+  "slider_progress": {
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/progress"
+  },
+  "slider_progress_hover": {
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/progress_hover"
+  },
+  "slider": {
+    "tts_name": "$slider_tts_name",
+    "progress_control": "slider_progress",
+    "focus_change_down": "$focus_override_down",
+    "slider_track_button": "$slider_name",
+    "slider_deselected_button": "$slider_deselected_button",
+    "controls": [
+      {
+        "slider_box": {
+          "anchor_from": "center",
+          "layer": 5,
+          "anchor_to": "center",
+          "controls": [
+            {
+              "default@immersive_aircraft_ore_common.slider_thumb": {
+                "alpha": 0
+              }
+            },
+            {
+              "hover@immersive_aircraft_ore_common.slider_thumb_hover": {
+                "alpha": 0
+              }
+            },
+            {
+              "indent@immersive_aircraft_ore_common.slider_thumb_pressed": {
+                "alpha": 0
+              }
+            },
+            {
+              "locked@immersive_aircraft_ore_common.slider_thumb_locked": {}
+            }
+          ],
+          "hover_control": "hover",
+          "default_control": "default",
+          "indent_control": "indent",
+          "type": "slider_box",
+          "locked_control": "locked",
+          "size": "$slider_box_size"
+        }
+      },
+      {
+        "slider_bar_default": {
+          "type": "panel",
+          "clips_children": false,
+          "controls": [
+            {
+              "slider_background@immersive_aircraft_ore_common.slider_background": {
+                "layer": 1
+              }
+            },
+            {
+              "slider_progress@immersive_aircraft_ore_common.slider_progress": {
+                "layer": 2,
+                "alpha": 0,
+                "clip_direction": "left",
+                "clip_pixelperfect": false
+              }
+            },
+            {
+              "animated_fill@immersive_aircraft_ore_common.slider_active_visual": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "keep_ratio": false,
+                "pixel_perfect": false,
+                "clip_pixelperfect": false,
+                "clip_direction": "left",
+                "clip_ratio": 1,
+                "layer": 2,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/progress"
+              }
+            },
+            {
+              "animated_knob@immersive_aircraft_ore_common.slider_active_visual": {
+                "anchor_from": "left_middle",
+                "anchor_to": "center",
+                "size": "$slider_box_size",
+                "keep_ratio": false,
+                "pixel_perfect": false,
+                "offset": [
+                  0,
+                  0
+                ],
+                "layer": 5,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/thumb",
+                "nineslice_size": [
+                  2,
+                  2,
+                  2,
+                  4
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "slider_bar_hover": {
+          "visible": false,
+          "type": "panel",
+          "clips_children": false,
+          "controls": [
+            {
+              "slider_background_hover@immersive_aircraft_ore_common.slider_background": {
+                "layer": 1
+              }
+            },
+            {
+              "slider_progress_hover@immersive_aircraft_ore_common.slider_progress_hover": {
+                "layer": 2,
+                "alpha": 0,
+                "clip_direction": "left",
+                "clip_pixelperfect": false
+              }
+            },
+            {
+              "animated_fill@immersive_aircraft_ore_common.slider_active_visual": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "keep_ratio": false,
+                "pixel_perfect": false,
+                "clip_pixelperfect": false,
+                "clip_direction": "left",
+                "clip_ratio": 1,
+                "layer": 2,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/progress_hover"
+              }
+            },
+            {
+              "animated_knob@immersive_aircraft_ore_common.slider_active_visual": {
+                "anchor_from": "left_middle",
+                "anchor_to": "center",
+                "size": "$slider_box_size",
+                "keep_ratio": false,
+                "pixel_perfect": false,
+                "offset": [
+                  0,
+                  0
+                ],
+                "layer": 5,
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/thumb_hover",
+                "nineslice_size": [
+                  2,
+                  2,
+                  2,
+                  4
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "ticks": {
+          "type": "grid",
+          "size": [
+            "100%",
+            "6px"
+          ],
+          "layer": 3,
+          "ignored": "(not ($slider_show_ticks and ($slider_steps > 1)))",
+          "grid_dimensions": "$slider_tick_dimensions",
+          "grid_rescaling_type": "none",
+          "grid_fill_direction": "horizontal",
+          "grid_item_template": "immersive_aircraft_ore_common.slider_tick_cell"
+        }
+      }
+    ],
+    "default_focus_precedence": "$default_focus_precedence",
+    "slider_selected_button": "$slider_selected_button",
+    "$progress_default_control|default": "common.slider_progress",
+    "$slider_track_button|default": "button.slider_skip_track",
+    "$slider_box_size|default": [
+      10,
+      16
+    ],
+    "slider_small_increase_button": "$slider_small_increase_button",
+    "$background_hover_control|default": "common.slider_background_hover",
+    "$progress_default_clip_direction|default": "left",
+    "focus_change_left": "$focus_override_left",
+    "$slider_box_indent_layout|default": "common.slider_button_indent_layout",
+    "$slider_select_on_hover|default": false,
+    "default_control": "slider_bar_default",
+    "property_bag": {
+      "#slider_steps": "$slider_position_count",
+      "#slider_value": 0,
+      "#enabled": true
+    },
+    "$slider_direction|default": "horizontal",
+    "$slider_tts_override_value|default": " ",
+    "$default_focus_precedence|default": 0,
+    "$slider_enabled_binding_type|default": "none",
+    "progress_hover_control": "slider_progress_hover",
+    "$slider_box_layout|default": "common.slider_button_layout",
+    "slider_steps": "$slider_position_count",
+    "$slider_header_collection_name": "",
+    "$slider_tts_name|default": "accessibility.slider.tts.title",
+    "$slider_box_hover_layout": "immersive_aircraft_ore_common.slider_thumb_hover",
+    "$slider_enabled_binding_condition|default": "visible",
+    "$slider_small_decrease_button|default": "slider.small_decrease",
+    "$slider_binding_condition|default": "visible",
+    "slider_box_control": "slider_box",
+    "$slider_tts_header_binding_condition|default": "visible",
+    "focus_enabled": "#enabled",
+    "$tts_section_header|default": "",
+    "slider_select_on_hover": "$slider_select_on_hover",
+    "$slider_tts_binding_type|default": "global",
+    "$slider_box_locked_layout": "immersive_aircraft_ore_common.slider_thumb_locked",
+    "$focus_override_right|default": "",
+    "$focus_override_left|default": "",
+    "$progress_hover_clip_direction|default": "left",
+    "$slider_deselected_button|default": "slider.deselected",
+    "$slider_binding_condition": "always",
+    "bindings": [
+      {
+        "binding_name_override": "#slider_steps",
+        "binding_type": "$slider_steps_binding_type",
+        "binding_collection_name": "$slider_collection_name",
+        "binding_condition": "$slider_steps_binding_condition",
+        "binding_name": "$slider_steps_binding_name"
+      },
+      {
+        "binding_name_override": "#slider_value",
+        "binding_type": "$slider_binding_type",
+        "binding_collection_name": "$slider_collection_name",
+        "binding_condition": "$slider_binding_condition",
+        "binding_name": "$slider_value_binding_name"
+      },
+      {
+        "binding_name_override": "#enabled",
+        "binding_type": "$slider_enabled_binding_type",
+        "binding_collection_name": "$slider_collection_name",
+        "binding_condition": "$slider_enabled_binding_condition",
+        "binding_name": "$slider_enabled_binding_name"
+      },
+      {
+        "binding_type": "$slider_tts_binding_type",
+        "binding_collection_name": "$slider_collection_name",
+        "binding_condition": "$slider_tts_binding_condition",
+        "binding_name": "$slider_tts_text_value"
+      },
+      {
+        "binding_type": "$slider_tts_header_binding_type",
+        "binding_collection_name": "$slider_header_collection_name",
+        "binding_condition": "$slider_tts_header_binding_condition",
+        "binding_name": "$slider_tts_header"
+      }
+    ],
+    "size": [
+      "100%",
+      10
+    ],
+    "$background_default_control|default": "common.slider_background",
+    "focus_change_right": "$focus_override_right",
+    "$focus_override_up|default": "",
+    "button_mappings": [
+      {
+        "to_button_id": "$slider_name",
+        "from_button_id": "button.menu_select",
+        "mapping_type": "pressed",
+        "button_up_right_of_first_refusal": true
+      },
+      {
+        "to_button_id": "$slider_selected_button",
+        "from_button_id": "button.menu_ok",
+        "mapping_type": "focused"
+      },
+      {
+        "to_button_id": "$slider_deselected_button",
+        "from_button_id": "button.menu_cancel",
+        "mapping_type": "focused"
+      },
+      {
+        "ignored": "($slider_direction = 'vertical')",
+        "mapping_type": "pressed",
+        "to_button_id": "$slider_small_decrease_button",
+        "input_mode_condition": "not_gaze",
+        "from_button_id": "button.menu_left",
+        "ignore_input_scope": true
+      },
+      {
+        "ignored": "($slider_direction = 'horizontal')",
+        "mapping_type": "pressed",
+        "to_button_id": "$slider_small_decrease_button",
+        "input_mode_condition": "not_gaze",
+        "from_button_id": "button.menu_up",
+        "ignore_input_scope": true
+      },
+      {
+        "ignored": "($slider_direction = 'vertical')",
+        "mapping_type": "pressed",
+        "to_button_id": "$slider_small_increase_button",
+        "input_mode_condition": "not_gaze",
+        "from_button_id": "button.menu_right",
+        "ignore_input_scope": true
+      },
+      {
+        "ignored": "($slider_direction = 'horizontal')",
+        "mapping_type": "pressed",
+        "to_button_id": "$slider_small_increase_button",
+        "input_mode_condition": "not_gaze",
+        "from_button_id": "button.menu_down",
+        "ignore_input_scope": true
+      }
+    ],
+    "$slider_selected_button|default": "slider.selected",
+    "slider_collection_name": "$slider_collection_name",
+    "slider_small_decrease_button": "$slider_small_decrease_button",
+    "type": "slider",
+    "$slider_value_binding_name|default": "#slider_value",
+    "slider_direction": "$slider_direction",
+    "$slider_collection_name|default": "",
+    "$slider_tts_binding_type": "none",
+    "$slider_box_locked_layout|default": "common.slider_button_locked_layout",
+    "$slider_tts_text_value|default": "",
+    "slider_name": "$slider_name",
+    "$slider_tts_header|default": "",
+    "enabled": "#enabled",
+    "tts_override_control_value": "$slider_tts_override_value",
+    "always_listen_to_input": false,
+    "layer": 1,
+    "$slider_box_size": [
+      16,
+      16
+    ],
+    "$focus_id|default": "",
+    "$slider_tts_text_value": "",
+    "$slider_box_layout": "immersive_aircraft_ore_common.slider_thumb",
+    "$focus_override_down|default": "",
+    "$slider_binding_type|default": "global",
+    "$slider_steps|default": 1,
+    "$slider_steps_binding_condition|default": "visible",
+    "$progress_hover_control|default": "common.slider_progress_hover",
+    "$slider_enabled_binding_name|default": "#slider_enabled",
+    "background_hover_control": "slider_background_hover",
+    "$slider_steps_binding_type|default": "none",
+    "$slider_box_hover_layout|default": "common.slider_button_hover_layout",
+    "hover_control": "slider_bar_hover",
+    "focus_change_up": "$focus_override_up",
+    "focus_identifier": "$focus_id",
+    "tts_value_changed": "$slider_tts_text_value",
+    "$slider_box_indent_layout": "immersive_aircraft_ore_common.slider_thumb_pressed",
+    "always_handle_pointer": true,
+    "tts_section_header": "$tts_section_header",
+    "$slider_steps_binding_name|default": "#slider_steps",
+    "$slider_tts_header_binding_type|default": "none",
+    "$slider_tts_binding_condition|default": "visible",
+    "$slider_small_increase_button|default": "slider.small_increase",
+    "tts_control_header": "$slider_tts_header",
+    "background_control": "slider_background",
+    "$slider_tick_dimensions|default": [
+      1,
+      1
+    ],
+    "$slider_show_ticks|default": false,
+    "$slider_tick_cell_size|default": [
+      "100%",
+      "6px"
+    ],
+    "$slider_position_count|default": 1,
+    "variables": [
+      {
+        "requires": "($slider_steps > 1)",
+        "$slider_position_count": "($slider_steps + 1)"
+      }
+    ],
+    "$slider_steps_binding_condition": "always",
+    "propagate_alpha": true
+  },
+  "side_action_row": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/row",
+    "nineslice_size": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "fill": true,
+    "keep_ratio": false,
+    "size": [
+      "100%",
+      "36px"
+    ],
+    "$row_description_control|default": "immersive_aircraft_ore_common.row_description_image",
+    "$row_title_size|default": [
+      "100%",
+      "11px"
+    ],
+    "$row_description_size|default": [
+      "100%",
+      "10px"
+    ],
+    "$row_title_image_max_size|default": [
+      "100%",
+      "11px"
+    ],
+    "$row_description_image_max_size|default": [
+      "100%",
+      "10px"
+    ],
+    "$row_actions_size|default": [
+      "70px",
+      "24px"
+    ],
+    "controls": [
+      {
+        "content": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "size": [
+            "100% - 102px",
+            "23px"
+          ],
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [
+            12,
+            0
+          ],
+          "controls": [
+            {
+              "title@immersive_aircraft_ore_common.row_title_image": {
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "text_spacing": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "2px"
+                ]
+              }
+            },
+            {
+              "description@$row_description_control": {
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "actions@$row_actions": {
+          "size": "$row_actions_size",
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            -12,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "slider_background": {
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/track",
+    "controls": [
+      {
+        "locked@immersive_aircraft_ore_common.slider_track_locked": {
+          "layer": 1
+        }
+      }
+    ]
+  },
+  "slider_thumb": {
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/thumb"
+  },
+  "footer_text": {
+    "type": "image",
+    "texture": "$text_texture",
+    "size": "$text_image_size",
+    "$text_image_max_size|default": [
+      "100%",
+      "11px"
+    ],
+    "max_size": "$text_image_max_size",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "color": [
+      0.72,
+      0.72,
+      0.73
+    ],
+    "layer": 4,
+    "nineslice_size": 0,
+    "keep_ratio": true,
+    "bilinear": true,
+    "pixel_perfect": true
+  },
+  "footer_version@immersive_aircraft_ore_common.footer_text": {
+    "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/version",
+    "$text_image_size": [
+      "71px",
+      "11px"
+    ]
+  },
+  "footer_status": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "11px"
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      {
+        "saved@immersive_aircraft_ore_common.footer_text": {
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/footer/saved",
+          "$text_image_size": [
+            "23px",
+            "10px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.status_key",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#immersive_aircraft_settings.status_key = 'saved')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "dirty@immersive_aircraft_ore_common.footer_text": {
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/footer/dirty",
+          "$text_image_size": [
+            "51px",
+            "10px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.status_key",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#immersive_aircraft_settings.status_key = 'dirty')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "failed@immersive_aircraft_ore_common.footer_text": {
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/footer/failed",
+          "$text_image_size": [
+            "63px",
+            "11px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.status_key",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#immersive_aircraft_settings.status_key = 'failed')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "message": {
+          "type": "label",
+          "text": "#text",
+          "localize": false,
+          "color": [
+            0.93,
+            0.93,
+            0.94
+          ],
+          "font_type": "smooth",
+          "backup_font_type": "unicode",
+          "font_size": "normal",
+          "shadow": false,
+          "layer": 4,
+          "size": [
+            "100% - 1px",
+            "11px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.status_text",
+              "binding_name_override": "#text",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.status_key",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#immersive_aircraft_settings.status_key = 'message')",
+              "target_property_name": "#visible"
+            }
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            1,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "footer_reset@immersive_aircraft_ore_common.button": {
+    "$button_use_image": true,
+    "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/footer/reset",
+    "$button_image_size": [
+      "34px",
+      "11px"
+    ]
+  },
+  "footer_save@immersive_aircraft_ore_common.primary": {
+    "$button_use_image": true,
+    "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/footer/save",
+    "$button_image_size": [
+      "18px",
+      "11px"
+    ]
+  },
+  "footer": {
+    "anchor_from": "bottom_left",
+    "layer": 3,
+    "anchor_to": "bottom_left",
+    "controls": [
+      {
+        "background": {
+          "nineslice_size": 0,
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "color": [
+            0,
+            0,
+            0
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "alpha": 0.65
+        }
+      },
+      {
+        "version_info": {
+          "anchor_from": "left_middle",
+          "layer": 4,
+          "orientation": "vertical",
+          "anchor_to": "left_middle",
+          "controls": [
+            {
+              "version@immersive_aircraft_ore_common.footer_version": {}
+            },
+            {
+              "status@immersive_aircraft_ore_common.footer_status": {}
+            }
+          ],
+          "offset": [
+            12,
+            -1
+          ],
+          "type": "stack_panel",
+          "size": [
+            "100% - 188px",
+            "22px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.status_key",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not (#immersive_aircraft_settings.status_key = ''))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "version_centered@immersive_aircraft_ore_common.footer_version": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [
+            12,
+            -1
+          ],
+          "$text_image_max_size": [
+            "100% - 188px",
+            "11px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.status_key",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#immersive_aircraft_settings.status_key = '')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "reset@immersive_aircraft_ore_common.footer_reset": {
+          "anchor_from": "right_middle",
+          "$button_size": [
+            "84px",
+            "26px"
+          ],
+          "offset": [
+            -90,
+            0
+          ],
+          "anchor_to": "right_middle",
+          "$button_text": ""
+        }
+      },
+      {
+        "save@immersive_aircraft_ore_common.footer_save": {
+          "anchor_from": "right_middle",
+          "$button_size": [
+            "74px",
+            "26px"
+          ],
+          "offset": [
+            -10,
+            0
+          ],
+          "anchor_to": "right_middle",
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#immersive_aircraft_settings.save_enabled",
+              "binding_name_override": "#enabled",
+              "binding_condition": "always"
+            }
+          ],
+          "$button_text": ""
+        }
+      }
+    ],
+    "type": "panel",
+    "size": [
+      "100%",
+      34
+    ]
+  },
+  "button": {
+    "$button_image|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "layer": 5,
+    "$button_pressed|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button_pressed",
+    "pressed_control": "pressed",
+    "focus_enabled": true,
+    "$button_use_image|default": false,
+    "$button_image_size|default": [
+      0,
+      0
+    ],
+    "button_mappings": [
+      {
+        "to_button_id": "$button_action",
+        "from_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "to_button_id": "$button_action",
+        "from_button_id": "button.menu_ok",
+        "mapping_type": "focused"
+      }
+    ],
+    "$button_default|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button",
+    "$button_text|default": "",
+    "hover_control": "hover",
+    "controls": [
+      {
+        "default": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "nineslice_size": [
+                  2,
+                  2,
+                  2,
+                  4
+                ],
+                "layer": 0,
+                "type": "image",
+                "texture": "$button_default",
+                "size": [
+                  "100%",
+                  "100%"
+                ]
+              }
+            },
+            {
+              "caption": {
+                "size": [
+                  "100% - 8px",
+                  "default"
+                ],
+                "anchor_from": "center",
+                "locked_color": [
+                  0.55,
+                  0.55,
+                  0.56
+                ],
+                "font_size": "normal",
+                "text_alignment": "center",
+                "color": "$button_color",
+                "text": "$button_text",
+                "offset": [
+                  0,
+                  -1
+                ],
+                "layer": 3,
+                "backup_font_type": "unicode",
+                "type": "label",
+                "localize": true,
+                "shadow": false,
+                "font_type": "smooth",
+                "ignored": "$button_use_image",
+                "anchor_to": "center",
+                "font_scale_factor": "$button_font_scale"
+              }
+            },
+            {
+              "caption_image": {
+                "bilinear": true,
+                "anchor_from": "center",
+                "layer": 3,
+                "ignored": "(not $button_use_image)",
+                "color": "$button_color",
+                "type": "image",
+                "texture": "$button_image",
+                "nineslice_size": 0,
+                "offset": [
+                  0,
+                  -1
+                ],
+                "keep_ratio": true,
+                "anchor_to": "center",
+                "size": "$button_image_size",
+                "fill": false,
+                "pixel_perfect": true
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "hover": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "nineslice_size": [
+                  2,
+                  2,
+                  2,
+                  4
+                ],
+                "layer": 0,
+                "type": "image",
+                "texture": "$button_hover",
+                "size": [
+                  "100%",
+                  "100%"
+                ]
+              }
+            },
+            {
+              "caption": {
+                "size": [
+                  "100% - 8px",
+                  "default"
+                ],
+                "anchor_from": "center",
+                "locked_color": [
+                  0.55,
+                  0.55,
+                  0.56
+                ],
+                "font_size": "normal",
+                "text_alignment": "center",
+                "color": "$button_color",
+                "text": "$button_text",
+                "offset": [
+                  0,
+                  -1
+                ],
+                "layer": 3,
+                "backup_font_type": "unicode",
+                "type": "label",
+                "localize": true,
+                "shadow": false,
+                "font_type": "smooth",
+                "ignored": "$button_use_image",
+                "anchor_to": "center",
+                "font_scale_factor": "$button_font_scale"
+              }
+            },
+            {
+              "caption_image": {
+                "bilinear": true,
+                "anchor_from": "center",
+                "layer": 3,
+                "ignored": "(not $button_use_image)",
+                "color": "$button_color",
+                "type": "image",
+                "texture": "$button_image",
+                "nineslice_size": 0,
+                "offset": [
+                  0,
+                  -1
+                ],
+                "keep_ratio": true,
+                "anchor_to": "center",
+                "size": "$button_image_size",
+                "fill": false,
+                "pixel_perfect": true
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "pressed": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "layer": 0,
+                "texture": "$button_pressed",
+                "nineslice_size": [
+                  2,
+                  2,
+                  2,
+                  2
+                ],
+                "offset": [
+                  0,
+                  1
+                ],
+                "type": "image",
+                "size": [
+                  "100%",
+                  "100% - 2px"
+                ]
+              }
+            },
+            {
+              "caption": {
+                "size": [
+                  "100% - 8px",
+                  "default"
+                ],
+                "anchor_from": "center",
+                "locked_color": [
+                  0.55,
+                  0.55,
+                  0.56
+                ],
+                "font_size": "normal",
+                "text_alignment": "center",
+                "color": "$button_color",
+                "text": "$button_text",
+                "offset": [
+                  0,
+                  1
+                ],
+                "layer": 3,
+                "backup_font_type": "unicode",
+                "type": "label",
+                "localize": true,
+                "shadow": false,
+                "font_type": "smooth",
+                "ignored": "$button_use_image",
+                "anchor_to": "center",
+                "font_scale_factor": "$button_font_scale"
+              }
+            },
+            {
+              "caption_image": {
+                "bilinear": true,
+                "anchor_from": "center",
+                "layer": 3,
+                "ignored": "(not $button_use_image)",
+                "color": "$button_color",
+                "type": "image",
+                "texture": "$button_image",
+                "nineslice_size": 0,
+                "offset": [
+                  0,
+                  1
+                ],
+                "keep_ratio": true,
+                "anchor_to": "center",
+                "size": "$button_image_size",
+                "fill": false,
+                "pixel_perfect": true
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "locked": {
+          "type": "panel",
+          "controls": [
+            {
+              "face": {
+                "nineslice_size": [
+                  1,
+                  1,
+                  1,
+                  3
+                ],
+                "layer": 0,
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button_disabled",
+                "size": [
+                  "100%",
+                  "100% - 2px"
+                ]
+              }
+            },
+            {
+              "caption": {
+                "size": [
+                  "100% - 8px",
+                  "default"
+                ],
+                "anchor_from": "center",
+                "locked_color": [
+                  0.55,
+                  0.55,
+                  0.56
+                ],
+                "font_size": "normal",
+                "text_alignment": "center",
+                "color": "$button_color",
+                "text": "$button_text",
+                "offset": [
+                  0,
+                  -1
+                ],
+                "layer": 3,
+                "backup_font_type": "unicode",
+                "type": "label",
+                "localize": true,
+                "shadow": false,
+                "font_type": "smooth",
+                "ignored": "$button_use_image",
+                "anchor_to": "center",
+                "font_scale_factor": "$button_font_scale"
+              }
+            },
+            {
+              "caption_image": {
+                "bilinear": true,
+                "anchor_from": "center",
+                "layer": 3,
+                "ignored": "(not $button_use_image)",
+                "color": [
+                  0.55,
+                  0.55,
+                  0.56
+                ],
+                "type": "image",
+                "texture": "$button_image",
+                "nineslice_size": 0,
+                "offset": [
+                  0,
+                  -1
+                ],
+                "keep_ratio": true,
+                "anchor_to": "center",
+                "size": "$button_image_size",
+                "fill": false,
+                "pixel_perfect": true
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      }
+    ],
+    "default_control": "default",
+    "$button_action|default": "#immersive_aircraft_settings.action",
+    "$button_hover|default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/button_hover",
+    "locked_control": "locked",
+    "sound_name": "random.click",
+    "type": "button",
+    "$button_size|default": [
+      104,
+      28
+    ],
+    "$button_color|default": [
+      0.12,
+      0.12,
+      0.12
+    ],
+    "size": "$button_size",
+    "$button_font_scale|default": 1.0
+  },
+  "primary@immersive_aircraft_ore_common.button": {
+    "$button_pressed": "textures/ui/immersive_aircraft/ore_ui/settings/controls/primary_pressed",
+    "$button_hover": "textures/ui/immersive_aircraft/ore_ui/settings/controls/primary_hover",
+    "$button_color": [
+      1,
+      1,
+      1
+    ],
+    "$button_default": "textures/ui/immersive_aircraft/ore_ui/settings/controls/primary"
+  },
+  "opaque_background": {
+    "layer": 0,
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/flat_background",
+    "nineslice_size": 0,
+    "keep_ratio": false,
+    "alpha": 1,
+    "fill": true,
+    "type": "image",
+    "size": [
+      "100%",
+      "100%"
+    ]
+  },
+  "slider_thumb_hover": {
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/thumb_hover"
+  },
+  "scroll": {
+    "$background_offset_touch|default": [
+      0,
+      0
+    ],
+    "$scroll_background_image_control": "immersive_aircraft_ore_common.opaque_background",
+    "$scroll_view_port_max_size|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_bar_right_padding_size": [
+      0,
+      0
+    ],
+    "$scroll_bar_left_padding_size|default": [
+      2,
+      0
+    ],
+    "$background_size|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_bar_right_padding_size_touch": [
+      0,
+      0
+    ],
+    "$scrolling_pane_size_touch|default": [
+      "100%",
+      "100%"
+    ],
+    "$allow_scrolling_even_when_content_fits": false,
+    "$scroll_bar_left_padding_size_touch|default": [
+      0,
+      0
+    ],
+    "$view_port_size|default": [
+      "fill",
+      "100%"
+    ],
+    "$view_port_size_touch": [
+      "100% - 8px",
+      "100%"
+    ],
+    "$scroll_size_touch": [
+      "6px",
+      "100%"
+    ],
+    "$scroll_box_mouse_image_control": "immersive_aircraft_ore_common.scroll_thumb",
+    "controls": [
+      {
+        "scroll_touch@common.scrolling_panel_base": {
+          "ignored": "(not $touch)",
+          "$background_size": "$background_size_touch",
+          "$view_port_size": "$view_port_size_touch",
+          "$scroll_bar_contained": "$scroll_bar_contained_touch",
+          "$scroll_view_port_size": "$scroll_view_port_size_touch",
+          "$scroll_size": "$scroll_size_touch",
+          "variables": [
+            {
+              "requires": "$wider_scroll_area",
+              "$pane_size_touch": "$scrolling_pane_size_touch"
+            },
+            {
+              "requires": "(not $wider_scroll_area)",
+              "$pane_size_touch": "$scrolling_pane_size"
+            }
+          ],
+          "$background_offset": "$background_offset_touch",
+          "$use_touch_mode": true,
+          "$allow_scroll_even_when_content_fits": "$allow_scrolling_even_when_content_fits",
+          "$scroll_view_port_offset": "$scroll_view_port_offset_touch",
+          "$scroll_bar_right_padding_size": "$scroll_bar_right_padding_size_touch",
+          "offset": "$scrolling_pane_offset",
+          "$scroll_view_port_max_size": "$scroll_view_port_max_size_touch",
+          "$scroll_box_visible": "$scroll_box_visible_touch",
+          "$scroll_bar_left_padding_size": "$scroll_bar_left_padding_size_touch",
+          "size": "$pane_size_touch"
+        }
+      },
+      {
+        "scroll_mouse@common.scrolling_panel_base": {
+          "$allow_scroll_even_when_content_fits": "$allow_scrolling_even_when_content_fits",
+          "ignored": "$touch",
+          "offset": "$scrolling_pane_offset",
+          "size": "$scrolling_pane_size"
+        }
+      }
+    ],
+    "$scroll_view_control_size|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_view_port_size|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_box_visible_touch": true,
+    "$scroll_box_touch_image_control": "immersive_aircraft_ore_common.scroll_thumb",
+    "type": "panel",
+    "$scrolling_pane_size|default": [
+      "100%",
+      "100%"
+    ],
+    "$scrolling_pane_offset|default": [
+      0,
+      0
+    ],
+    "$scroll_view_port_size_touch|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_bar_contained_touch|default": true,
+    "$wider_scroll_area|default": false,
+    "$scroll_box_visible|default": true,
+    "$scroll_bar_contained|default": false,
+    "$scroll_view_port_offset|default": [
+      0,
+      0
+    ],
+    "$show_background|default": true,
+    "$scroll_box_size|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_bar_left_padding_size": [
+      0,
+      0
+    ],
+    "$use_touch_mode|default": false,
+    "$scroll_bar_contained": true,
+    "$scroll_bar_right_padding_size_touch|default": [
+      0,
+      0
+    ],
+    "$scroll_view_port_offset_touch|default": [
+      0,
+      0
+    ],
+    "$scroll_size": [
+      "6px",
+      "100%"
+    ],
+    "$allow_scrolling_even_when_content_fits|default": true,
+    "$scroll_size_touch|default": [
+      4,
+      "100%"
+    ],
+    "$show_background": false,
+    "$scroll_track_image_control": "immersive_aircraft_ore_common.scroll_track",
+    "$background_size_touch|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_box_visible_touch|default": false,
+    "$scroll_view_port_max_size_touch|default": [
+      "100%",
+      "100%"
+    ],
+    "$view_port_size": [
+      "100% - 8px",
+      "100%"
+    ],
+    "$scroll_bar_left_padding_size_touch": [
+      0,
+      0
+    ],
+    "$scroll_size|default": [
+      4,
+      "100%"
+    ],
+    "$view_port_size_touch|default": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_bar_contained_touch": true,
+    "$scroll_bar_right_padding_size|default": [
+      2,
+      0
+    ],
+    "$background_offset|default": [
+      0,
+      0
+    ],
+    "$scroll_box_visible": true,
+    "$scrollbar_always_visible|default": true
+  },
+  "scroll_track": {
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "nineslice_size": 0,
+    "keep_ratio": false,
+    "size": [
+      "2px",
+      "100%"
+    ],
+    "type": "image",
+    "fill": true,
+    "color": [
+      0.3411764705882353,
+      0.34509803921568627,
+      0.34901960784313724
+    ]
+  },
+  "slider_step": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "color": [
+      0.11764705882352941,
+      0.11764705882352941,
+      0.12156862745098039
+    ],
+    "nineslice_size": 0,
+    "size": "$slider_step_size",
+    "layer": 3,
+    "offset": "$step_offset",
+    "$slider_step_size|default": [
+      "1px",
+      "6px"
+    ],
+    "fill": true,
+    "keep_ratio": false,
+    "controls": [
+      {
+        "locked": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "color": [
+            0.5490196078431373,
+            0.5529411764705883,
+            0.5647058823529412
+          ],
+          "nineslice_size": 0,
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "property_bag": {
+            "#oreui_enabled": true
+          },
+          "bindings": [
+            {
+              "binding_type": "$slider_enabled_binding_type",
+              "binding_collection_name": "$slider_collection_name",
+              "binding_name": "$slider_enabled_binding_name",
+              "binding_name_override": "#oreui_enabled",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not #oreui_enabled)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "page_header@immersive_aircraft_ore_common.text_row": {
+    "min_size": [
+      "100%",
+      "36px"
+    ],
+    "$text_row_top_padding_size": [
+      "100%",
+      "12px"
+    ],
+    "$text_row_bottom_padding_size": [
+      "100%",
+      "4px"
+    ],
+    "$text_row_spacing_size": [
+      "100%",
+      "1px"
+    ]
+  },
+  "slider_tick_cell": {
+    "type": "panel",
+    "size": "$slider_tick_cell_size",
+    "controls": [
+      {
+        "tick@immersive_aircraft_ore_common.slider_step": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            0,
+            0
+          ],
+          "layer": 0
+        }
+      }
+    ]
+  },
+  "input_background": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "color": [
+      0.11764705882352941,
+      0.11764705882352941,
+      0.12156862745098039
+    ],
+    "nineslice_size": 0,
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "fill": true,
+    "keep_ratio": false,
+    "layer": -1,
+    "$input_surface_color|default": [
+      0.19215686274509805,
+      0.19607843137254902,
+      0.2
+    ],
+    "controls": [
+      {
+        "surface": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "color": "$input_surface_color",
+          "nineslice_size": 0,
+          "size": [
+            "100% - 2px",
+            "100% - 2px"
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "layer": 0,
+          "controls": [
+            {
+              "top_shadow": {
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                "color": [
+                  0.1411764705882353,
+                  0.1411764705882353,
+                  0.1450980392156863
+                ],
+                "nineslice_size": 0,
+                "size": [
+                  "100%",
+                  "2px"
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "fill": true,
+                "keep_ratio": false,
+                "layer": 0
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "edit_box@common.text_edit_box": {
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "max_length": "$input_max_length",
+    "enabled": "#enabled",
+    "$text_box_text_color": [
+      1,
+      1,
+      1
+    ],
+    "$text_background_default": "immersive_aircraft_ore_common.input_background",
+    "$text_background_hover": "immersive_aircraft_ore_common.input_background",
+    "$text_box_enabled_binding_name": "#immersive_aircraft_settings.editable",
+    "$text_edit_clipping_panel_size": [
+      "100% - 6px",
+      "100%"
+    ],
+    "$text_offset": [
+      3,
+      0
+    ],
+    "$text_edit_box_label_anchor_point": "left_middle",
+    "$disabled_color": [
+      0.34509803921568627,
+      0.34509803921568627,
+      0.35294117647058826
+    ],
+    "$disabled_alpha": 1.0,
+    "controls": [
+      {
+        "centering_panel": {
+          "type": "panel",
+          "size": [
+            "100% - 6px",
+            "100% - 4px"
+          ],
+          "controls": [
+            {
+              "clipper_panel": {
+                "type": "panel",
+                "size": "$text_edit_clipping_panel_size",
+                "anchor_from": "left_middle",
+                "anchor_to": "left_middle",
+                "offset": "$text_offset",
+                "clips_children": true,
+                "$disabled_color|default": "$color",
+                "controls": [
+                  {
+                    "$text_edit_text_control@common.text_edit_box_label": {
+                      "layer": 1,
+                      "size": "$text_edit_box_label_size",
+                      "offset": "$text_edit_box_label_offset",
+                      "min_size": "$text_edit_box_label_min_size",
+                      "anchor_from": "$text_edit_box_label_anchor_point",
+                      "anchor_to": "$text_edit_box_label_anchor_point",
+                      "font_size": "$font_size",
+                      "$text_alpha|default": "$alpha",
+                      "$locked_text_alpha|default": "$disabled_alpha",
+                      "$locked_color|default": "$disabled_color"
+                    }
+                  },
+                  {
+                    "magnifying_glass@common.text_magnifying_glass_image": {
+                      "anchor_from": "left_middle",
+                      "anchor_to": "left_middle",
+                      "visible": "$magnifying_glass_enabled",
+                      "size": "$magnifying_glass_size",
+                      "offset": "$magnifying_glass_offset"
+                    }
+                  },
+                  {
+                    "clear_text_button_panel": {
+                      "type": "panel",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "visible": "$text_clear_button_enabled",
+                      "controls": [
+                        {
+                          "clear_text_button@common.clear_text_button": {
+                            "anchor_from": "right_middle",
+                            "anchor_to": "right_middle",
+                            "size": "$text_clear_button_size",
+                            "offset": "$text_clear_button_offset",
+                            "bindings": [
+                              {
+                                "binding_type": "global",
+                                "binding_name": "#show_clear_text_button",
+                                "binding_name_override": "#visible"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "visibility_panel": {
+                      "type": "panel",
+                      "$placeholder_label_size|default": "$text_edit_box_label_size",
+                      "controls": [
+                        {
+                          "place_holder_control@$place_holder_control": {
+                            "layer": 1,
+                            "size": "$placeholder_label_size",
+                            "offset": "$text_edit_box_label_offset",
+                            "min_size": "$text_edit_box_label_min_size",
+                            "anchor_from": "$text_edit_box_label_anchor_point",
+                            "anchor_to": "$text_edit_box_label_anchor_point",
+                            "$text_alpha|default": "$alpha",
+                            "$locked_text_alpha|default": "$disabled_alpha",
+                            "$locked_color|default": "$disabled_color"
+                          }
+                        }
+                      ],
+                      "bindings": [
+                        {
+                          "binding_type": "view",
+                          "source_control_name": "$text_edit_text_control",
+                          "source_property_name": "(#item_name = '')",
+                          "target_property_name": "#visible",
+                          "resolve_sibling_scope": true
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "locked": {
+          "type": "panel",
+          "controls": [
+            {
+              "edit_box_indent@immersive_aircraft_ore_common.input_background_locked": {
+                "layer": -1
+              }
+            }
+          ]
+        }
+      },
+      {
+        "default@immersive_aircraft_ore_common.input_background": {}
+      },
+      {
+        "hover@immersive_aircraft_ore_common.input_background": {}
+      },
+      {
+        "pressed@immersive_aircraft_ore_common.input_background": {}
+      }
+    ],
+    "property_bag": {
+      "#enabled": true
+    },
+    "$input_max_length|default": 12,
+    "$text_edit_box_enabled_binding_type|default": "global",
+    "$text_edit_box_text_type|default": "NumberChars",
+    "bindings": [
+      {
+        "binding_type": "$text_edit_box_enabled_binding_type",
+        "binding_name": "$text_box_enabled_binding_name",
+        "binding_name_override": "#enabled",
+        "binding_condition": "always"
+      }
+    ]
+  },
+  "section_header@immersive_aircraft_ore_common.page_header": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "color": [
+      0.2823529411764706,
+      0.28627450980392155,
+      0.2901960784313726
+    ],
+    "nineslice_size": 0,
+    "fill": true,
+    "keep_ratio": false,
+    "min_size": [
+      "100%",
+      "36px"
+    ],
+    "$text_row_top_padding_size": [
+      "100%",
+      "12px"
+    ],
+    "$text_row_bottom_padding_size": [
+      "100%",
+      "4px"
+    ]
+  },
+  "slider_value": {
+    "text_alignment": "right",
+    "layer": 4,
+    "font_size": "normal",
+    "anchor_to": "top_right",
+    "anchor_from": "top_right",
+    "color": [
+      0.93,
+      0.93,
+      0.94
+    ],
+    "text": "#text",
+    "font_scale_factor": 1.1,
+    "backup_font_type": "unicode",
+    "offset": [
+      -12,
+      5
+    ],
+    "localize": false,
+    "bindings": [
+      {
+        "binding_type": "global",
+        "binding_name_override": "#text",
+        "binding_condition": "always",
+        "binding_name": "$value_text_binding"
+      }
+    ],
+    "font_type": "smooth",
+    "type": "label",
+    "shadow": false,
+    "size": [
+      48,
+      16
+    ]
+  },
+  "sheen_flip_book": {
+    "anim_type": "flip_book",
+    "initial_frame": 0,
+    "initial_uv": [
+      0,
+      0
+    ],
+    "frame_count": 7,
+    "frame_step": 16,
+    "fps": 20,
+    "reversible": false
+  },
+  "sheen_once_hold": {
+    "anim_type": "alpha",
+    "duration": 0.3,
+    "from": 1.0,
+    "to": 1.0,
+    "next": "@immersive_aircraft_ore_common.sheen_once_fade"
+  },
+  "sheen_once_fade": {
+    "anim_type": "alpha",
+    "duration": 0.05,
+    "from": 1.0,
+    "to": 0.0
+  },
+  "sheen_flip_book_layer": {
+    "type": "image",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/icon_sheen_7",
+    "uv": "@immersive_aircraft_ore_common.sheen_flip_book",
+    "uv_size": [
+      16,
+      16
+    ],
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "alpha": "@immersive_aircraft_ore_common.sheen_once_hold",
+    "bilinear": false,
+    "nineslice_size": 0,
+    "fill": true,
+    "keep_ratio": false,
+    "disable_anim_fast_forward": true
+  },
+  "sheen_selected_factory": {
+    "type": "collection_panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "$sheen_control|default": "sheen@immersive_aircraft_ore_common.sheen_flip_book_layer",
+    "factory": {
+      "name": "immersive_aircraft_settings_sheen_factory",
+      "control_name": "$sheen_control"
+    },
+    "bindings": [
+      {
+        "binding_type": "global",
+        "binding_name": "$sheen_selected_binding",
+        "binding_name_override": "#sheen_selected",
+        "binding_condition": "always"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(1 * #sheen_selected)",
+        "target_property_name": "#collection_length"
+      }
+    ]
+  },
+  "spring_thumb@common.empty_image": {
+    "size": [
+      12,
+      12
+    ],
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "texture": "$thumb_texture",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "layer": 2,
+    "allow_clipping": true
+  },
+  "credits_text_image": {
+    "type": "image",
+    "$credits_image_size|default": [
+      "100%",
+      "10px"
+    ],
+    "$credits_image_max_size|default": [
+      "100%",
+      "10px"
+    ],
+    "texture": "$credits_texture",
+    "size": "$credits_image_size",
+    "max_size": "$credits_image_max_size",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "keep_ratio": true,
+    "fill": false,
+    "bilinear": true,
+    "pixel_perfect": true,
+    "nineslice_size": 0,
+    "color": [
+      0.84,
+      0.84,
+      0.85
+    ],
+    "layer": 3
+  },
+  "credits_block": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/row",
+    "nineslice_size": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "fill": true,
+    "keep_ratio": false,
+    "size": [
+      "100%",
+      "100%c"
+    ],
+    "controls": [
+      {
+        "body": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            12,
+            0
+          ],
+          "size": [
+            "100% - 24px",
+            "100%c"
+          ],
+          "controls": [
+            {
+              "top_padding": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "12px"
+                ]
+              }
+            },
+            {
+              "content@$credits_block_content": {}
+            },
+            {
+              "bottom_padding": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "12px"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "disabled_surface": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "nineslice_size": 0,
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "color": "$disabled_border_color",
+    "fill": true,
+    "keep_ratio": false,
+    "$disabled_border_color|default": [
+      0.34509803921568627,
+      0.34509803921568627,
+      0.35294117647058826
+    ],
+    "$disabled_surface_color|default": [
+      0.6941176470588235,
+      0.6980392156862745,
+      0.7098039215686275
+    ],
+    "$disabled_bottom_shadow|default": true,
+    "$disabled_top_shadow|default": false,
+    "$disabled_bottom_shadow_color|default": [
+      0.5490196078431373,
+      0.5529411764705883,
+      0.5647058823529412
+    ],
+    "$disabled_top_shadow_color|default": [
+      0.5490196078431373,
+      0.5529411764705883,
+      0.5647058823529412
+    ],
+    "$disabled_bottom_shadow_size|default": [
+      "100%",
+      "2px"
+    ],
+    "$disabled_top_shadow_size|default": [
+      "100%",
+      "1px"
+    ],
+    "controls": [
+      {
+        "surface@immersive_aircraft_ore_common.disabled_surface_inner": {}
+      }
+    ]
+  },
+  "toggle_locked_visual": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "layer": 1,
+    "$locked_thumb_offset|default": [
+      0,
+      0
+    ],
+    "controls": [
+      {
+        "track@immersive_aircraft_ore_common.disabled_surface": {
+          "size": [
+            31,
+            14
+          ],
+          "offset": [
+            0,
+            2
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "layer": 1,
+          "$disabled_border_color": [
+            0.5490196078431373,
+            0.5529411764705883,
+            0.5647058823529412
+          ],
+          "$disabled_bottom_shadow": false
+        }
+      },
+      {
+        "on_indicator": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": [
+            "1px",
+            "6px"
+          ],
+          "color": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            7,
+            6
+          ],
+          "layer": 2
+        }
+      },
+      {
+        "off_indicator": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": [
+            "3px",
+            "6px"
+          ],
+          "color": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            22,
+            6
+          ],
+          "layer": 2,
+          "controls": [
+            {
+              "center": {
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                "nineslice_size": 0,
+                "size": [
+                  "1px",
+                  "4px"
+                ],
+                "color": [
+                  0.6941176470588235,
+                  0.6980392156862745,
+                  0.7098039215686275
+                ],
+                "fill": true,
+                "keep_ratio": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "thumb@immersive_aircraft_ore_common.disabled_surface": {
+          "size": [
+            16,
+            16
+          ],
+          "offset": "$locked_thumb_offset",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "layer": 4
+        }
+      }
+    ]
+  },
+  "slider_active_visual@common.empty_image": {
+    "nineslice_size": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "property_bag": {
+      "#oreui_enabled": true
+    },
+    "bindings": [
+      {
+        "binding_type": "$slider_enabled_binding_type",
+        "binding_name": "$slider_enabled_binding_name",
+        "binding_collection_name": "$slider_collection_name",
+        "binding_name_override": "#oreui_enabled",
+        "binding_condition": "always"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "#oreui_enabled",
+        "target_property_name": "#alpha"
+      }
+    ]
+  },
+  "slider_track_locked@immersive_aircraft_ore_common.disabled_surface": {
+    "$disabled_border_color": [
+      0.5490196078431373,
+      0.5529411764705883,
+      0.5647058823529412
+    ],
+    "$disabled_top_shadow": true,
+    "$disabled_top_shadow_color": [
+      0.7568627450980392,
+      0.7568627450980392,
+      0.7686274509803922
+    ],
+    "$disabled_bottom_shadow_color": [
+      0.7254901960784313,
+      0.7294117647058823,
+      0.7372549019607844
+    ],
+    "$disabled_bottom_shadow_size": [
+      "100%",
+      "1px"
+    ],
+    "property_bag": {
+      "#oreui_enabled": true
+    },
+    "bindings": [
+      {
+        "binding_type": "$slider_enabled_binding_type",
+        "binding_name": "$slider_enabled_binding_name",
+        "binding_collection_name": "$slider_collection_name",
+        "binding_name_override": "#oreui_enabled",
+        "binding_condition": "always"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not #oreui_enabled)",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "slider_thumb_locked@immersive_aircraft_ore_common.disabled_surface": {
+    "controls": [
+      {
+        "surface@immersive_aircraft_ore_common.disabled_surface_inner": {}
+      },
+      {
+        "top_highlight": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": [
+            "100% - 2px",
+            "1px"
+          ],
+          "color": [
+            0.8784313725490196,
+            0.8784313725490196,
+            0.8823529411764706
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [
+            0,
+            1
+          ],
+          "layer": 1
+        }
+      },
+      {
+        "left_highlight": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": [
+            "1px",
+            "100% - 4px"
+          ],
+          "color": [
+            0.8784313725490196,
+            0.8784313725490196,
+            0.8823529411764706
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            1,
+            1
+          ],
+          "layer": 1
+        }
+      },
+      {
+        "right_highlight": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": [
+            "1px",
+            "100% - 4px"
+          ],
+          "color": [
+            0.8156862745098039,
+            0.8196078431372549,
+            0.8274509803921568
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "offset": [
+            -1,
+            1
+          ],
+          "layer": 1
+        }
+      },
+      {
+        "bottom_highlight": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": [
+            "100% - 4px",
+            "1px"
+          ],
+          "color": [
+            0.8156862745098039,
+            0.8196078431372549,
+            0.8274509803921568
+          ],
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            0,
+            -3
+          ],
+          "layer": 1
+        }
+      }
+    ]
+  },
+  "input_background_locked@immersive_aircraft_ore_common.disabled_surface": {
+    "$disabled_bottom_shadow": false,
+    "$disabled_top_shadow": true
+  },
+  "disabled_surface_inner": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+    "nineslice_size": 0,
+    "size": [
+      "100% - 2px",
+      "100% - 2px"
+    ],
+    "color": "$disabled_surface_color",
+    "fill": true,
+    "keep_ratio": false,
+    "controls": [
+      {
+        "bottom_shadow": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": "$disabled_bottom_shadow_size",
+          "color": "$disabled_bottom_shadow_color",
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "visible": "$disabled_bottom_shadow"
+        }
+      },
+      {
+        "top_shadow": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "nineslice_size": 0,
+          "size": "$disabled_top_shadow_size",
+          "color": "$disabled_top_shadow_color",
+          "fill": true,
+          "keep_ratio": false,
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "visible": "$disabled_top_shadow"
+        }
+      }
+    ]
+  },
+  "destructive@immersive_aircraft_ore_common.button": {
+    "$button_default": "textures/ui/immersive_aircraft/ore_ui/dialog/destructive",
+    "$button_hover": "textures/ui/immersive_aircraft/ore_ui/dialog/destructive_hover",
+    "$button_pressed": "textures/ui/immersive_aircraft/ore_ui/dialog/destructive_pressed",
+    "$button_color": [
+      1,
+      1,
+      1
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l电子陀螺仪§r",
+  "icon": "textures/items/immersive_aircraft/gyroscope_hud",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:gyroscope_hud",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0不受风影响, 并显示电子仪表: 高度, 速度, 航向和姿态.\n\n§0§l-100％ 风的影响§r§0\n§0§l+3％ 稳定性§r§0\n§0§l电子仪表盘§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:gyroscope_hud",
+      "recipeShapeId": "immersive_aircraft:gyroscope_hud"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "namespace": "immersive_aircraft_scope",
+
+  "black": {
+    "type": "image",
+    "texture": "textures/ui/Black",
+    "size": [ "1000%", "1000%" ]
+  },
+
+  "scope_grow": {
+    "anim_type": "size",
+    "easing": "out_expo",
+    "duration": 0.693,
+    "from": [ "100%y", "50%" ],
+    "to": [ "100%y", "112.5%" ]
+  },
+
+  "scope": {
+    "type": "image",
+    "texture": "textures/ui/spyglass_scope",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "size": "@immersive_aircraft_scope.scope_grow",
+    "controls": [
+      { "left@immersive_aircraft_scope.black": { "anchor_from": "left_middle", "anchor_to": "right_middle" } },
+      { "right@immersive_aircraft_scope.black": { "anchor_from": "right_middle", "anchor_to": "left_middle" } },
+      { "top@immersive_aircraft_scope.black": { "anchor_from": "top_middle", "anchor_to": "bottom_middle" } },
+      { "bottom@immersive_aircraft_scope.black": { "anchor_from": "bottom_middle", "anchor_to": "top_middle" } }
+    ]
+  },
+
+  "main": {
+    "type": "screen",
+    "is_showing_menu": false,
+    "absorbs_input": false,
+    "controls": [
+      { "scope@immersive_aircraft_scope.scope": {} }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "immersive_aircraft:tiny_tnt",
+            "materials": {
+                "default": "entity"
+            },
+            "textures": {
+                "side": "textures/blocks/tnt_side",
+                "top": "textures/blocks/tnt_top",
+                "bottom": "textures/blocks/tnt_bottom"
+            },
+            "geometry": {
+                "default": "geometry.immersive_aircraft.tiny_tnt"
+            },
+            "scripts": {
+                "pre_animation": [
+                    "variable.fuse_f = math.clamp(1.0 - (query.mark_variant - query.frame_alpha + 1.0) / 10.0, 0.0, 1.0);",
+                    "variable.fuse_scale = 1.0 + variable.fuse_f * variable.fuse_f * variable.fuse_f * variable.fuse_f * 0.3;"
+                ],
+                "animate": [
+                    "fuse"
+                ]
+            },
+            "animations": {
+                "fuse": "animation.immersive_aircraft.tiny_tnt.fuse"
+            },
+            "render_controllers": [
+                "controller.render.immersive_aircraft.tiny_tnt_side",
+                "controller.render.immersive_aircraft.tiny_tnt_top",
+                "controller.render.immersive_aircraft.tiny_tnt_bottom"
+            ]
+        }
+    }
+}

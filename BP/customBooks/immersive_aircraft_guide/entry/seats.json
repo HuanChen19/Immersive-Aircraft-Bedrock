@@ -1,0 +1,17 @@
+{
+  "parent": "controls",
+  "title": "§1§l座位与乘客§r",
+  "icon": "textures/ui/immersive_aircraft/touch/seat_default",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l换座§r§0\n§0§lCtrl + 数字键§r§0 换到对应座位, 1号是驾驶座.\n座位有人时, 双方会互换.\n\n乘客不能驾驶, 但可以操作武器.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0没有玩家驾驶时, 靠近的生物会 §0§l坐上乘客座§r§0, 并占住该座位的武器. 水生动物除外.\n\n§1§l请它下车§r§0\n§0§l1.§r§0 坐上驾驶座, 和它换座.\n§0§l2.§r§0 自己下车.\n§0§l3.§r§0 载具完好时, 潜行并交互.§r",
+      "subtitle": "§1§l生物乘客§r"
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "namespace": "immersive_aircraft_settings_layout",
+  "navigation": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": [
+      "100% - 2px",
+      "100%c"
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      {
+        "top_padding": {
+          "type": "panel",
+          "size": [
+            "100%",
+            "8px"
+          ]
+        }
+      },
+      {
+        "preferences_group@immersive_aircraft_ore_common.group_header": {
+          "$group_text": "游戏设置",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/navigation/game_settings",
+          "$text_image_size": [
+            "30px",
+            "10px"
+          ]
+        }
+      },
+      {
+        "nav_general@immersive_aircraft_ore_common.nav_button": {
+          "$button_text": "",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/nav_general",
+          "$text_image_size": [
+            "18px",
+            "11px"
+          ],
+          "$icon": "textures/ui/immersive_aircraft/ore_ui/settings/settings_icons/general",
+          "$selected_binding": "#immersive_aircraft_settings.page_general"
+        }
+      },
+      {
+        "nav_video@immersive_aircraft_ore_common.nav_button": {
+          "$button_text": "",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/nav_video",
+          "$text_image_size": [
+            "18px",
+            "11px"
+          ],
+          "$icon": "textures/ui/immersive_aircraft/ore_ui/settings/settings_icons/video",
+          "$selected_binding": "#immersive_aircraft_settings.page_video"
+        }
+      },
+      {
+        "nav_audio@immersive_aircraft_ore_common.nav_button": {
+          "$button_text": "",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/nav_audio",
+          "$text_image_size": [
+            "18px",
+            "11px"
+          ],
+          "$icon": "textures/ui/immersive_aircraft/ore_ui/settings/settings_icons/audio",
+          "$selected_binding": "#immersive_aircraft_settings.page_audio"
+        }
+      },
+      {
+        "nav_experimental@immersive_aircraft_ore_common.nav_button": {
+          "$button_text": "",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/nav_experimental",
+          "$text_image_size": [
+            "42px",
+            "11px"
+          ],
+          "$icon": "textures/ui/immersive_aircraft/ore_ui/settings/settings_icons/storage",
+          "$selected_binding": "#immersive_aircraft_settings.page_experimental"
+        }
+      },
+      {
+        "nav_global@immersive_aircraft_ore_common.nav_button": {
+          "$button_text": "",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/nav_global",
+          "$text_image_size": [
+            "18px",
+            "11px"
+          ],
+          "$icon": "textures/ui/immersive_aircraft/ore_ui/settings/settings_icons/global_resources",
+          "$selected_binding": "#immersive_aircraft_settings.page_global"
+        }
+      },
+      {
+        "about_group@immersive_aircraft_ore_common.group_header": {
+          "$group_text": "关于我们",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/navigation/about",
+          "$text_image_size": [
+            "30px",
+            "10px"
+          ]
+        }
+      },
+      {
+        "nav_credits@immersive_aircraft_ore_common.nav_button": {
+          "$button_text": "",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/nav_credits",
+          "$text_image_size": [
+            "26px",
+            "11px"
+          ],
+          "$icon": "textures/ui/immersive_aircraft/ore_ui/settings/settings_icons/creator",
+          "$selected_binding": "#immersive_aircraft_settings.page_credits"
+        }
+      },
+      {
+        "nav_exit@immersive_aircraft_ore_common.nav_button": {
+          "$button_text": "",
+          "$text_texture": "textures/ui/immersive_aircraft/ore_ui/settings/navigation/exit",
+          "$text_image_size": [
+            "18px",
+            "11px"
+          ],
+          "$icon": "textures/ui/wysiwyg_reset",
+          "$button_action": "#immersive_aircraft_settings.close",
+          "$show_nav_selection": false
+        }
+      },
+      {
+        "bottom_padding": {
+          "type": "panel",
+          "size": [
+            "100%",
+            "12px"
+          ]
+        }
+      }
+    ],
+    "offset": [
+      1,
+      1
+    ]
+  },
+  "root": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "ore_panel": {
+          "type": "panel",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "controls": [
+            {
+              "background": {
+                "type": "image",
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "alpha": 0.65,
+                "nineslice_size": 0,
+                "layer": 0,
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  0,
+                  0
+                ],
+                "fill": true,
+                "keep_ratio": false,
+                "color": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "header@immersive_aircraft_ore_common.header": {}
+            },
+            {
+              "body": {
+                "type": "panel",
+                "size": [
+                  "100% - 32px",
+                  "100% - 70px"
+                ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  16,
+                  28
+                ],
+                "controls": [
+                  {
+                    "sidebar_background": {
+                      "type": "image",
+                      "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                      "color": [
+                        0.11764705882352941,
+                        0.11764705882352941,
+                        0.12156862745098039
+                      ],
+                      "nineslice_size": 0,
+                      "fill": true,
+                      "keep_ratio": false,
+                      "size": [
+                        "32.5% - 8px",
+                        "100%"
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "layer": 0,
+                      "controls": [
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                            "color": [
+                              0.19215686274509805,
+                              0.19607843137254902,
+                              0.2
+                            ],
+                            "nineslice_size": 0,
+                            "fill": true,
+                            "keep_ratio": false,
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "sidebar@immersive_aircraft_ore_common.scroll": {
+                      "size": [
+                        "32.5%",
+                        "100%"
+                      ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "$scrolling_content": "immersive_aircraft_settings_layout.navigation",
+                      "$scrollbar_always_visible": true,
+                      "$allow_scrolling_even_when_content_fits": false
+                    }
+                  },
+                  {
+                    "content_background": {
+                      "type": "image",
+                      "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                      "color": [
+                        0.11764705882352941,
+                        0.11764705882352941,
+                        0.12156862745098039
+                      ],
+                      "nineslice_size": 0,
+                      "fill": true,
+                      "keep_ratio": false,
+                      "size": [
+                        "67.5% - 16px",
+                        "100%"
+                      ],
+                      "anchor_from": "top_right",
+                      "anchor_to": "top_right",
+                      "layer": 0,
+                      "offset": [
+                        -8,
+                        0
+                      ],
+                      "controls": [
+                        {
+                          "fill": {
+                            "type": "image",
+                            "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+                            "color": [
+                              0.2823529411764706,
+                              0.28627450980392155,
+                              0.2901960784313726
+                            ],
+                            "nineslice_size": 0,
+                            "fill": true,
+                            "keep_ratio": false,
+                            "size": [
+                              "100% - 2px",
+                              "100% - 2px"
+                            ],
+                            "layer": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "content": {
+                      "type": "panel",
+                      "size": [
+                        "67.5% - 8px",
+                        "100%"
+                      ],
+                      "anchor_from": "top_right",
+                      "anchor_to": "top_right",
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "$scroll_view_port_size": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "$scroll_view_port_size_touch": [
+                        "100% - 2px",
+                        "100% - 2px"
+                      ],
+                      "$scroll_view_port_offset": [
+                        1,
+                        1
+                      ],
+                      "$scroll_view_port_offset_touch": [
+                        1,
+                        1
+                      ],
+                      "controls": [
+                        {
+                          "page_general@immersive_aircraft_ore_common.scroll": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "$scrolling_content": "immersive_aircraft_settings_pages.general_content",
+                            "bindings": [
+                              {
+                                "binding_type": "global",
+                                "binding_name": "#immersive_aircraft_settings.page_general",
+                                "binding_name_override": "#visible",
+                                "binding_condition": "always"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_video@immersive_aircraft_ore_common.scroll": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "$scrolling_content": "immersive_aircraft_settings_pages.video_content",
+                            "bindings": [
+                              {
+                                "binding_type": "global",
+                                "binding_name": "#immersive_aircraft_settings.page_video",
+                                "binding_name_override": "#visible",
+                                "binding_condition": "always"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_audio@immersive_aircraft_ore_common.scroll": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "$scrolling_content": "immersive_aircraft_settings_pages.audio_content",
+                            "bindings": [
+                              {
+                                "binding_type": "global",
+                                "binding_name": "#immersive_aircraft_settings.page_audio",
+                                "binding_name_override": "#visible",
+                                "binding_condition": "always"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_experimental@immersive_aircraft_ore_common.scroll": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "$scrolling_content": "immersive_aircraft_settings_pages.experimental_content",
+                            "bindings": [
+                              {
+                                "binding_type": "global",
+                                "binding_name": "#immersive_aircraft_settings.page_experimental",
+                                "binding_name_override": "#visible",
+                                "binding_condition": "always"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_global@immersive_aircraft_ore_common.scroll": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "$scrolling_content": "immersive_aircraft_settings_pages.global_content",
+                            "bindings": [
+                              {
+                                "binding_type": "global",
+                                "binding_name": "#immersive_aircraft_settings.page_global",
+                                "binding_name_override": "#visible",
+                                "binding_condition": "always"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "page_credits@immersive_aircraft_ore_common.scroll": {
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "$scrolling_content": "immersive_aircraft_settings_pages.credits_content",
+                            "bindings": [
+                              {
+                                "binding_type": "global",
+                                "binding_name": "#immersive_aircraft_settings.page_credits",
+                                "binding_name_override": "#visible",
+                                "binding_condition": "always"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "layer": 2
+              }
+            },
+            {
+              "footer@immersive_aircraft_ore_common.footer": {
+                "bindings": [
+                  {
+                    "binding_type": "global",
+                    "binding_name": "#immersive_aircraft_settings.footer_visible",
+                    "binding_name_override": "#visible",
+                    "binding_condition": "always"
+                  }
+                ]
+              }
+            }
+          ],
+          "layer": 0
+        }
+      }
+    ],
+    "anims": [
+      "@common.screen_exit_animation_push_offset",
+      "@common.screen_exit_animation_pop_offset",
+      "@common.screen_entrance_animation_push_offset",
+      "@common.screen_entrance_animation_pop_offset",
+      "@common.screen_exit_animation_push_fade",
+      "@common.screen_exit_animation_pop_fade",
+      "@common.screen_entrance_animation_push_fade",
+      "@common.screen_entrance_animation_pop_fade"
+    ],
+    "propagate_alpha": true,
+    "animation_reset_name": "screen_animation_reset",
+    "disable_anim_fast_forward": true
+  }
+}

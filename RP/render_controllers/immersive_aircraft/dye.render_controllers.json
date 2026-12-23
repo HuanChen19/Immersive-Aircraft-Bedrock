@@ -1,0 +1,823 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.immersive_aircraft.airship_body": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.color"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "colored": true
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.airship_body_tint": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.color"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "colored": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_body_color / 65536) / 255 / 1.35",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_body_color / 256), 256) / 255 / 1.35",
+                "b": "math.mod(query.mod.immersive_aircraft_body_color, 256) / 255 / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.airship_sails_tint": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "flag": "query.distance_from_camera < 32"
+                },
+                {
+                    "flag_small__1": "query.distance_from_camera < 32"
+                },
+                {
+                    "flag_front__1": "query.distance_from_camera < 32"
+                },
+                {
+                    "flag__1": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag_small": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag_front": "query.distance_from_camera >= 32"
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_sail_color / 65536) / 255 / 1.35",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_sail_color / 256), 256) / 255 / 1.35",
+                "b": "math.mod(query.mod.immersive_aircraft_sail_color, 256) / 255 / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.cargo_airship_body": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.color"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "colored": true
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.cargo_airship_body_tint": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.color"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "colored": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_body_color / 65536) / 255 / 1.35",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_body_color / 256), 256) / 255 / 1.35",
+                "b": "math.mod(query.mod.immersive_aircraft_body_color, 256) / 255 / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.cargo_airship_sails_tint": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "flag": true
+                },
+                {
+                    "flag_small": true
+                },
+                {
+                    "flag_front": true
+                },
+                {
+                    "flag__1": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag_small__1": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag_front__1": "query.distance_from_camera >= 32"
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_sail_color / 65536) / 255 / 1.35",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_sail_color / 256), 256) / 255 / 1.35",
+                "b": "math.mod(query.mod.immersive_aircraft_sail_color, 256) / 255 / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_body": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.color"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "centre_balloon_colored": true
+                },
+                {
+                    "left_balloon_colored": true
+                },
+                {
+                    "right_balloon_colored": true
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_body_tint": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.color"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "centre_balloon_colored": true
+                },
+                {
+                    "left_balloon_colored": true
+                },
+                {
+                    "right_balloon_colored": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_body_color / 65536) / 255 / 1.35",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_body_color / 256), 256) / 255 / 1.35",
+                "b": "math.mod(query.mod.immersive_aircraft_body_color, 256) / 255 / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_sails_tint": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "tail_fin_flag": true
+                },
+                {
+                    "nose_fin_top_flag": true
+                },
+                {
+                    "nose_fin_bottom_flag": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_sail_color / 65536) / 255 / 1.35",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_sail_color / 256), 256) / 255 / 1.35",
+                "b": "math.mod(query.mod.immersive_aircraft_sail_color, 256) / 255 / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_base": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_base": [
+                        "Texture.banner_base",
+                        "Texture.banner_illager"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Array.banner_base[query.mod.immersive_aircraft_banner_base]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_base_tint": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_base": [
+                        "Texture.banner_base",
+                        "Texture.banner_illager"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Array.banner_base[query.mod.immersive_aircraft_banner_base]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_banner_color_0 / 65536) / 255 / 1.35",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_banner_color_0 / 256), 256) / 255 / 1.35",
+                "b": "math.mod(query.mod.immersive_aircraft_banner_color_0, 256) / 255 / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_pattern_1": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_pattern": [
+                        "Texture.banner_stripe_bottom",
+                        "Texture.banner_stripe_top",
+                        "Texture.banner_stripe_left",
+                        "Texture.banner_stripe_right",
+                        "Texture.banner_stripe_center",
+                        "Texture.banner_stripe_middle",
+                        "Texture.banner_stripe_downright",
+                        "Texture.banner_stripe_downleft",
+                        "Texture.banner_small_stripes",
+                        "Texture.banner_cross",
+                        "Texture.banner_straight_cross",
+                        "Texture.banner_diagonal_left",
+                        "Texture.banner_diagonal_up_right",
+                        "Texture.banner_diagonal_up_left",
+                        "Texture.banner_diagonal_right",
+                        "Texture.banner_half_vertical",
+                        "Texture.banner_half_vertical_right",
+                        "Texture.banner_half_horizontal",
+                        "Texture.banner_half_horizontal_bottom",
+                        "Texture.banner_square_bottom_left",
+                        "Texture.banner_square_bottom_right",
+                        "Texture.banner_square_top_left",
+                        "Texture.banner_square_top_right",
+                        "Texture.banner_triangle_bottom",
+                        "Texture.banner_triangle_top",
+                        "Texture.banner_triangles_bottom",
+                        "Texture.banner_triangles_top",
+                        "Texture.banner_circle",
+                        "Texture.banner_rhombus",
+                        "Texture.banner_border",
+                        "Texture.banner_curly_border",
+                        "Texture.banner_bricks",
+                        "Texture.banner_gradient",
+                        "Texture.banner_gradient_up",
+                        "Texture.banner_creeper",
+                        "Texture.banner_skull",
+                        "Texture.banner_flower",
+                        "Texture.banner_mojang",
+                        "Texture.banner_globe",
+                        "Texture.banner_piglin",
+                        "Texture.banner_flow",
+                        "Texture.banner_guster"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.banner_layer"
+                }
+            ],
+            "textures": [
+                "Array.banner_pattern[query.mod.immersive_aircraft_banner_pattern_1]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_banner_color_1 / 65536) / 255",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_banner_color_1 / 256), 256) / 255",
+                "b": "math.mod(query.mod.immersive_aircraft_banner_color_1, 256) / 255",
+                "a": "1.0"
+            },
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_pattern_2": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_pattern": [
+                        "Texture.banner_stripe_bottom",
+                        "Texture.banner_stripe_top",
+                        "Texture.banner_stripe_left",
+                        "Texture.banner_stripe_right",
+                        "Texture.banner_stripe_center",
+                        "Texture.banner_stripe_middle",
+                        "Texture.banner_stripe_downright",
+                        "Texture.banner_stripe_downleft",
+                        "Texture.banner_small_stripes",
+                        "Texture.banner_cross",
+                        "Texture.banner_straight_cross",
+                        "Texture.banner_diagonal_left",
+                        "Texture.banner_diagonal_up_right",
+                        "Texture.banner_diagonal_up_left",
+                        "Texture.banner_diagonal_right",
+                        "Texture.banner_half_vertical",
+                        "Texture.banner_half_vertical_right",
+                        "Texture.banner_half_horizontal",
+                        "Texture.banner_half_horizontal_bottom",
+                        "Texture.banner_square_bottom_left",
+                        "Texture.banner_square_bottom_right",
+                        "Texture.banner_square_top_left",
+                        "Texture.banner_square_top_right",
+                        "Texture.banner_triangle_bottom",
+                        "Texture.banner_triangle_top",
+                        "Texture.banner_triangles_bottom",
+                        "Texture.banner_triangles_top",
+                        "Texture.banner_circle",
+                        "Texture.banner_rhombus",
+                        "Texture.banner_border",
+                        "Texture.banner_curly_border",
+                        "Texture.banner_bricks",
+                        "Texture.banner_gradient",
+                        "Texture.banner_gradient_up",
+                        "Texture.banner_creeper",
+                        "Texture.banner_skull",
+                        "Texture.banner_flower",
+                        "Texture.banner_mojang",
+                        "Texture.banner_globe",
+                        "Texture.banner_piglin",
+                        "Texture.banner_flow",
+                        "Texture.banner_guster"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.banner_layer"
+                }
+            ],
+            "textures": [
+                "Array.banner_pattern[query.mod.immersive_aircraft_banner_pattern_2]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_banner_color_2 / 65536) / 255",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_banner_color_2 / 256), 256) / 255",
+                "b": "math.mod(query.mod.immersive_aircraft_banner_color_2, 256) / 255",
+                "a": "1.0"
+            },
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_pattern_3": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_pattern": [
+                        "Texture.banner_stripe_bottom",
+                        "Texture.banner_stripe_top",
+                        "Texture.banner_stripe_left",
+                        "Texture.banner_stripe_right",
+                        "Texture.banner_stripe_center",
+                        "Texture.banner_stripe_middle",
+                        "Texture.banner_stripe_downright",
+                        "Texture.banner_stripe_downleft",
+                        "Texture.banner_small_stripes",
+                        "Texture.banner_cross",
+                        "Texture.banner_straight_cross",
+                        "Texture.banner_diagonal_left",
+                        "Texture.banner_diagonal_up_right",
+                        "Texture.banner_diagonal_up_left",
+                        "Texture.banner_diagonal_right",
+                        "Texture.banner_half_vertical",
+                        "Texture.banner_half_vertical_right",
+                        "Texture.banner_half_horizontal",
+                        "Texture.banner_half_horizontal_bottom",
+                        "Texture.banner_square_bottom_left",
+                        "Texture.banner_square_bottom_right",
+                        "Texture.banner_square_top_left",
+                        "Texture.banner_square_top_right",
+                        "Texture.banner_triangle_bottom",
+                        "Texture.banner_triangle_top",
+                        "Texture.banner_triangles_bottom",
+                        "Texture.banner_triangles_top",
+                        "Texture.banner_circle",
+                        "Texture.banner_rhombus",
+                        "Texture.banner_border",
+                        "Texture.banner_curly_border",
+                        "Texture.banner_bricks",
+                        "Texture.banner_gradient",
+                        "Texture.banner_gradient_up",
+                        "Texture.banner_creeper",
+                        "Texture.banner_skull",
+                        "Texture.banner_flower",
+                        "Texture.banner_mojang",
+                        "Texture.banner_globe",
+                        "Texture.banner_piglin",
+                        "Texture.banner_flow",
+                        "Texture.banner_guster"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.banner_layer"
+                }
+            ],
+            "textures": [
+                "Array.banner_pattern[query.mod.immersive_aircraft_banner_pattern_3]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_banner_color_3 / 65536) / 255",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_banner_color_3 / 256), 256) / 255",
+                "b": "math.mod(query.mod.immersive_aircraft_banner_color_3, 256) / 255",
+                "a": "1.0"
+            },
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_pattern_4": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_pattern": [
+                        "Texture.banner_stripe_bottom",
+                        "Texture.banner_stripe_top",
+                        "Texture.banner_stripe_left",
+                        "Texture.banner_stripe_right",
+                        "Texture.banner_stripe_center",
+                        "Texture.banner_stripe_middle",
+                        "Texture.banner_stripe_downright",
+                        "Texture.banner_stripe_downleft",
+                        "Texture.banner_small_stripes",
+                        "Texture.banner_cross",
+                        "Texture.banner_straight_cross",
+                        "Texture.banner_diagonal_left",
+                        "Texture.banner_diagonal_up_right",
+                        "Texture.banner_diagonal_up_left",
+                        "Texture.banner_diagonal_right",
+                        "Texture.banner_half_vertical",
+                        "Texture.banner_half_vertical_right",
+                        "Texture.banner_half_horizontal",
+                        "Texture.banner_half_horizontal_bottom",
+                        "Texture.banner_square_bottom_left",
+                        "Texture.banner_square_bottom_right",
+                        "Texture.banner_square_top_left",
+                        "Texture.banner_square_top_right",
+                        "Texture.banner_triangle_bottom",
+                        "Texture.banner_triangle_top",
+                        "Texture.banner_triangles_bottom",
+                        "Texture.banner_triangles_top",
+                        "Texture.banner_circle",
+                        "Texture.banner_rhombus",
+                        "Texture.banner_border",
+                        "Texture.banner_curly_border",
+                        "Texture.banner_bricks",
+                        "Texture.banner_gradient",
+                        "Texture.banner_gradient_up",
+                        "Texture.banner_creeper",
+                        "Texture.banner_skull",
+                        "Texture.banner_flower",
+                        "Texture.banner_mojang",
+                        "Texture.banner_globe",
+                        "Texture.banner_piglin",
+                        "Texture.banner_flow",
+                        "Texture.banner_guster"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.banner_layer"
+                }
+            ],
+            "textures": [
+                "Array.banner_pattern[query.mod.immersive_aircraft_banner_pattern_4]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_banner_color_4 / 65536) / 255",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_banner_color_4 / 256), 256) / 255",
+                "b": "math.mod(query.mod.immersive_aircraft_banner_color_4, 256) / 255",
+                "a": "1.0"
+            },
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_pattern_5": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_pattern": [
+                        "Texture.banner_stripe_bottom",
+                        "Texture.banner_stripe_top",
+                        "Texture.banner_stripe_left",
+                        "Texture.banner_stripe_right",
+                        "Texture.banner_stripe_center",
+                        "Texture.banner_stripe_middle",
+                        "Texture.banner_stripe_downright",
+                        "Texture.banner_stripe_downleft",
+                        "Texture.banner_small_stripes",
+                        "Texture.banner_cross",
+                        "Texture.banner_straight_cross",
+                        "Texture.banner_diagonal_left",
+                        "Texture.banner_diagonal_up_right",
+                        "Texture.banner_diagonal_up_left",
+                        "Texture.banner_diagonal_right",
+                        "Texture.banner_half_vertical",
+                        "Texture.banner_half_vertical_right",
+                        "Texture.banner_half_horizontal",
+                        "Texture.banner_half_horizontal_bottom",
+                        "Texture.banner_square_bottom_left",
+                        "Texture.banner_square_bottom_right",
+                        "Texture.banner_square_top_left",
+                        "Texture.banner_square_top_right",
+                        "Texture.banner_triangle_bottom",
+                        "Texture.banner_triangle_top",
+                        "Texture.banner_triangles_bottom",
+                        "Texture.banner_triangles_top",
+                        "Texture.banner_circle",
+                        "Texture.banner_rhombus",
+                        "Texture.banner_border",
+                        "Texture.banner_curly_border",
+                        "Texture.banner_bricks",
+                        "Texture.banner_gradient",
+                        "Texture.banner_gradient_up",
+                        "Texture.banner_creeper",
+                        "Texture.banner_skull",
+                        "Texture.banner_flower",
+                        "Texture.banner_mojang",
+                        "Texture.banner_globe",
+                        "Texture.banner_piglin",
+                        "Texture.banner_flow",
+                        "Texture.banner_guster"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.banner_layer"
+                }
+            ],
+            "textures": [
+                "Array.banner_pattern[query.mod.immersive_aircraft_banner_pattern_5]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_banner_color_5 / 65536) / 255",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_banner_color_5 / 256), 256) / 255",
+                "b": "math.mod(query.mod.immersive_aircraft_banner_color_5, 256) / 255",
+                "a": "1.0"
+            },
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.banner_pattern_6": {
+            "arrays": {
+                "textures": {
+                    "Array.banner_pattern": [
+                        "Texture.banner_stripe_bottom",
+                        "Texture.banner_stripe_top",
+                        "Texture.banner_stripe_left",
+                        "Texture.banner_stripe_right",
+                        "Texture.banner_stripe_center",
+                        "Texture.banner_stripe_middle",
+                        "Texture.banner_stripe_downright",
+                        "Texture.banner_stripe_downleft",
+                        "Texture.banner_small_stripes",
+                        "Texture.banner_cross",
+                        "Texture.banner_straight_cross",
+                        "Texture.banner_diagonal_left",
+                        "Texture.banner_diagonal_up_right",
+                        "Texture.banner_diagonal_up_left",
+                        "Texture.banner_diagonal_right",
+                        "Texture.banner_half_vertical",
+                        "Texture.banner_half_vertical_right",
+                        "Texture.banner_half_horizontal",
+                        "Texture.banner_half_horizontal_bottom",
+                        "Texture.banner_square_bottom_left",
+                        "Texture.banner_square_bottom_right",
+                        "Texture.banner_square_top_left",
+                        "Texture.banner_square_top_right",
+                        "Texture.banner_triangle_bottom",
+                        "Texture.banner_triangle_top",
+                        "Texture.banner_triangles_bottom",
+                        "Texture.banner_triangles_top",
+                        "Texture.banner_circle",
+                        "Texture.banner_rhombus",
+                        "Texture.banner_border",
+                        "Texture.banner_curly_border",
+                        "Texture.banner_bricks",
+                        "Texture.banner_gradient",
+                        "Texture.banner_gradient_up",
+                        "Texture.banner_creeper",
+                        "Texture.banner_skull",
+                        "Texture.banner_flower",
+                        "Texture.banner_mojang",
+                        "Texture.banner_globe",
+                        "Texture.banner_piglin",
+                        "Texture.banner_flow",
+                        "Texture.banner_guster"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.banner_layer"
+                }
+            ],
+            "textures": [
+                "Array.banner_pattern[query.mod.immersive_aircraft_banner_pattern_6]"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "banners": true
+                },
+                {
+                    "banner_0": true
+                }
+            ],
+            "overlay_color": {
+                "r": "math.floor(query.mod.immersive_aircraft_banner_color_6 / 65536) / 255",
+                "g": "math.mod(math.floor(query.mod.immersive_aircraft_banner_color_6 / 256), 256) / 255",
+                "b": "math.mod(query.mod.immersive_aircraft_banner_color_6, 256) / 255",
+                "a": "1.0"
+            },
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        }
+    }
+}

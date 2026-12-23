@@ -1,0 +1,33 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:sail"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "CCS",
+            "CCS",
+            "CCS"
+        ],
+        "key": {
+            "C": {
+                "item": "minecraft:white_carpet"
+            },
+            "S": {
+                "item": "minecraft:string"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:sail",
+            "count": 1
+        }
+    }
+}

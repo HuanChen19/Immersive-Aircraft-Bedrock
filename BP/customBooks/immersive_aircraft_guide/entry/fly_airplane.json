@@ -1,0 +1,17 @@
+{
+  "parent": "controls",
+  "title": "§1§l驾驶飞机§r",
+  "icon": "textures/items/immersive_aircraft/biplane",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l双翼机, 竹制浮筒飞机§r§0\n§0§l上 / 下§r§0: 加减油门, 松开会保持\n§0§l前§r§0: 压低机头\n§0§l后§r§0: 拉起机头\n§0§l左 / 右§r§0: 倾斜转弯\n\n飞机靠 §0§l速度§r§0 产生升力, 慢下来就会下沉.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l1.§r§0 机头对准平直的跑道.\n§0§l2.§r§0 加满油门, 滑跑加速.\n§0§l3.§r§0 拉起机头离地.\n§0§l4.§r§0 降落时收油门, 平缓下滑.\n§0§l5.§r§0 着地后按 §0§l下§r§0 刹车.\n\n§8油门为 0 时, 地面上按前可以慢慢推行.§r§0§r",
+      "subtitle": "§1§l起降§r"
+    }
+  ]
+}

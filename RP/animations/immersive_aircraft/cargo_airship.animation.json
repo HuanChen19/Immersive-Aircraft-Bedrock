@@ -1,0 +1,101 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.immersive_aircraft.cargo_airship": {
+            "loop": true,
+            "bones": {
+                "vehicle_pitch": {
+                    "rotation": [
+                        "variable.vehicle_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "vehicle_roll": {
+                    "rotation": [
+                        "variable.wind_z",
+                        0,
+                        "-variable.vehicle_roll"
+                    ]
+                },
+                "vehicle_sway": {
+                    "rotation": [
+                        "variable.wobble",
+                        0,
+                        "-variable.wind_x"
+                    ]
+                },
+                "small_propeller_left": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 120)"
+                    ]
+                },
+                "small_propeller_right": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 120)"
+                    ]
+                },
+                "controller": {
+                    "rotation": [
+                        "variable.pressing_interpolated_z * 30",
+                        0,
+                        "-(-variable.pressing_interpolated_x * 20)"
+                    ]
+                },
+                "propeller": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 80)"
+                    ]
+                },
+                "flag_front__1": {
+                    "position": [
+                        "0.00625 * (16 * (math.cos((57.29578 + variable.time * 229.18312)) + math.cos((57.29578 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.00625 * (-16 * (math.sin((57.29578 + variable.time * 229.18312)) + math.sin((57.29578 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "flag_small__1": {
+                    "position": [
+                        "0.003125 * (16 * (math.cos((28.64789 + variable.time * 229.18312)) + math.cos((28.64789 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.003125 * (-16 * (math.sin((28.64789 + variable.time * 229.18312)) + math.sin((28.64789 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "flag__1": {
+                    "position": [
+                        "0.007812 * (16 * (math.cos((-71.619725 + variable.time * 229.18312)) + math.cos((-71.619725 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.007812 * (-16 * (math.sin((-71.619725 + variable.time * 229.18312)) + math.sin((-71.619725 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "flag_front": {
+                    "position": [
+                        "0.004687 * (16 * (math.cos((42.971835 + variable.time * 229.18312)) + math.cos((42.971835 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.004687 * (-16 * (math.sin((42.971835 + variable.time * 229.18312)) + math.sin((42.971835 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "flag_small": {
+                    "position": [
+                        "0.007812 * (16 * (math.cos((68.038739 + variable.time * 229.18312)) + math.cos((68.038739 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.007812 * (-16 * (math.sin((68.038739 + variable.time * 229.18312)) + math.sin((68.038739 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                },
+                "flag": {
+                    "position": [
+                        "0.010938 * (16 * (math.cos((-100.267615 + variable.time * 229.18312)) + math.cos((-100.267615 + variable.time * 229.18312) * 1.7)))",
+                        0,
+                        "0.010938 * (-16 * (math.sin((-100.267615 + variable.time * 229.18312)) + math.sin((-100.267615 + variable.time * 229.18312) * 1.7)))"
+                    ]
+                }
+            }
+        }
+    }
+}

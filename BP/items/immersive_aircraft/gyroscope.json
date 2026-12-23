@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:gyroscope",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "陀螺仪\n§r§7飞机升级\n§r§a+3％ 稳定性\n§r§a-100％ 风的影响"
+            },
+            "minecraft:max_stack_size": 8,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:gyroscope"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:upgrades"
+                ]
+            }
+        }
+    }
+}

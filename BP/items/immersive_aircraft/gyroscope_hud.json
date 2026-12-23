@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:gyroscope_hud",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "电子陀螺仪\n§r§7飞机升级\n§r§a+3％ 稳定性\n§r§a电子仪表盘\n§r§a-100％ 风的影响"
+            },
+            "minecraft:max_stack_size": 8,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:gyroscope_hud"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:upgrades"
+                ]
+            }
+        }
+    }
+}

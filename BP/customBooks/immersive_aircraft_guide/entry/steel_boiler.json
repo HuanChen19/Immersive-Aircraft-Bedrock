@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l钢制锅炉§r",
+  "icon": "textures/items/immersive_aircraft/steel_boiler",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:steel_boiler",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0增加动力, 但更费燃料.\n\n§0§l+20％ 发动机功率§r§0\n§4§l+50％ 燃料消耗§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:steel_boiler",
+      "recipeShapeId": "immersive_aircraft:steel_boiler"
+    }
+  ]
+}

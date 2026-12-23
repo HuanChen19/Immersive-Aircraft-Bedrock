@@ -1,0 +1,39 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:bamboo_hopper"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "PHP",
+            "BEB",
+            "BBB"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:bamboo_block"
+            },
+            "E": {
+                "item": "immersive_aircraft:engine"
+            },
+            "H": {
+                "item": "immersive_aircraft:hull"
+            },
+            "P": {
+                "item": "immersive_aircraft:biplane"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:bamboo_hopper",
+            "count": 1
+        }
+    }
+}

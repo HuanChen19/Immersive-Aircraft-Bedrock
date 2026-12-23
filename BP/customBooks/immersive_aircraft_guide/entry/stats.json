@@ -1,0 +1,12 @@
+{
+  "parent": "settings",
+  "title": "§1§l飞行统计§r",
+  "icon": "textures/items/compass_item",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0设置页 §0§l通用§r§0 的末尾可以查看你的飞行记录:\n\n飞行距离\n飞行时间\n消耗的燃料\n载具受到的伤害\n坠毁次数\n\n§8只统计你作为驾驶员的时候.§r§0§r"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "parent": "start",
+  "title": "§1§l选哪一架§r",
+  "icon": "textures/items/immersive_aircraft/airship",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§0§l赶路§r§0: 双翼机\n§0§l水面起降§r§0: 竹制浮筒飞机\n§0§l没有燃料§r§0: 固定旋翼机\n§0§l建筑§r§0: 四轴飞行器§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l新手, 双人§r§0: 飞艇\n§0§l搬家运货§r§0: 货运飞船\n§0§l作战, 多人§r§0: 战斗飞艇\n\n§8座位, 货舱与油耗见载具目录的数据页.§r§0§r",
+      "subtitle": "§1§l飞艇类§r"
+    }
+  ]
+}

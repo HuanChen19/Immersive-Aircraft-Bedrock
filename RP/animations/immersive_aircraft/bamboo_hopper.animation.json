@@ -1,0 +1,157 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.immersive_aircraft.bamboo_hopper": {
+            "loop": true,
+            "bones": {
+                "vehicle_pitch": {
+                    "rotation": [
+                        "variable.vehicle_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "vehicle_roll": {
+                    "rotation": [
+                        "variable.wind_z",
+                        0,
+                        "-variable.vehicle_roll"
+                    ]
+                },
+                "vehicle_sway": {
+                    "rotation": [
+                        "variable.wobble",
+                        0,
+                        "-variable.wind_x"
+                    ]
+                },
+                "propellor_center": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 60)"
+                    ]
+                },
+                "right_rudder": {
+                    "rotation": [
+                        0,
+                        "-(-variable.pressing_interpolated_x * 20)",
+                        0
+                    ]
+                },
+                "left_rudder": {
+                    "rotation": [
+                        0,
+                        "-(-variable.pressing_interpolated_x * 20)",
+                        0
+                    ]
+                },
+                "propellor_left": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(variable.engine_rotation * 100)"
+                    ]
+                },
+                "flap": {
+                    "rotation": [
+                        "variable.pressing_interpolated_z * 20",
+                        0,
+                        0
+                    ]
+                },
+                "propellor_right": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.engine_rotation * 100)"
+                    ]
+                },
+                "w0m0_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_0_yaw)",
+                        0
+                    ]
+                },
+                "w0m0_pitch": {
+                    "rotation": [
+                        "variable.w0_0_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m0_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_0_roll)"
+                    ]
+                },
+                "w0m1_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_1_yaw)",
+                        0
+                    ]
+                },
+                "w0m1_pitch": {
+                    "rotation": [
+                        "variable.w0_1_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m1_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_1_roll)"
+                    ]
+                },
+                "w1m0_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w1_0_yaw)",
+                        0
+                    ]
+                },
+                "w1m0_pitch": {
+                    "rotation": [
+                        "variable.w1_0_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w1m0_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w1_0_roll)"
+                    ]
+                },
+                "w1m1_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w1_1_yaw)",
+                        0
+                    ]
+                },
+                "w1m1_pitch": {
+                    "rotation": [
+                        "variable.w1_1_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w1m1_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w1_1_roll)"
+                    ]
+                }
+            }
+        }
+    }
+}

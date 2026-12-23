@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l改良起落架§r",
+  "icon": "textures/items/immersive_aircraft/improved_landing_gear",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:improved_landing_gear",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0引擎更快达到满功率, 起飞距离更短.\n\n§0§l+75％ 起飞速度§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:improved_landing_gear",
+      "recipeShapeId": "immersive_aircraft:improved_landing_gear"
+    }
+  ]
+}

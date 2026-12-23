@@ -1,0 +1,17 @@
+{
+  "parent": "mechanics",
+  "title": "§1§l碰撞与坠毁§r",
+  "icon": "textures/items/gunpowder",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0撞墙和高速着地会损伤载具, §0§l速度越快伤害越大§r§0.\n\n耐久归零时载具损毁并 §0§l爆炸§r§0, 撞毁时驾驶员还会受到撞击伤害.\n\n§8固定旋翼机不会爆炸.§r§0§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0默认设置下:\n\n爆炸 §0§l不破坏方块§r§0, 不点火.\n撞击最多扣到剩半颗心, §4§l但爆炸和高空坠落仍可能致命§r§0.\n载具变回物品, 升级与武器保留, 货舱物品掉落.\n\n§8以上都可以在设置页修改.§r§0§r",
+      "subtitle": "§1§l默认规则§r"
+    }
+  ]
+}

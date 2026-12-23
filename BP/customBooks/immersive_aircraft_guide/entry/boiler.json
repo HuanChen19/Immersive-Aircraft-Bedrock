@@ -1,0 +1,28 @@
+{
+  "parent": "parts",
+  "title": "§1§l锅炉§r",
+  "icon": "textures/items/immersive_aircraft/boiler",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:boiler",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0发动机的核心, 也用来升级锅炉.\n\n§1§l用于合成§r§0\n发动机, 钢制锅炉§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:boiler",
+      "recipeShapeId": "immersive_aircraft:boiler"
+    }
+  ]
+}

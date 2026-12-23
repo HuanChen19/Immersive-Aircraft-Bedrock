@@ -1,0 +1,25 @@
+{
+    "materials": {
+        "version": "1.0.0",
+        "immersive_aircraft_tint:entity_alphatest": {
+            "+defines": ["RNGL_UNLIT"],
+            "+states": ["Blending", "DisableDepthWrite"],
+            "blendSrc": "DestColor",
+            "blendDst": "Zero",
+            "depthFunc": "Equal"
+        },
+        "immersive_aircraft_tint_one_sided:entity_alphatest_one_sided": {
+            "+defines": ["RNGL_UNLIT"],
+            "+states": ["Blending", "DisableDepthWrite"],
+            "blendSrc": "DestColor",
+            "blendDst": "Zero",
+            "depthFunc": "Equal"
+        },
+        "immersive_aircraft_banner_layer:entity_nocull": {
+            "+states": ["Blending", "DisableDepthWrite"],
+            "blendSrc": "SourceAlpha",
+            "blendDst": "OneMinusSrcAlpha",
+            "depthFunc": "Equal"
+        }
+    }
+}

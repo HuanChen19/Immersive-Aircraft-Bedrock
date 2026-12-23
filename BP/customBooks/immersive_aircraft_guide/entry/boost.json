@@ -1,0 +1,17 @@
+{
+  "parent": "mechanics",
+  "title": "§1§l火箭助推§r",
+  "icon": "textures/items/fireworks",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0双翼机, 竹制浮筒飞机与战斗飞艇有 §0§l助推槽§r§0, 可以放烟花火箭.\n\n驾驶时按 §0§lV§r§0, 消耗一枚火箭, 沿机头方向加速.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0火箭的 §0§l飞行时间§r§0 越长, 助推越久.\n\n§0§l飞行时间 1§r§0: 2.5 秒\n§0§l飞行时间 2§r§0: 5 秒\n§0§l飞行时间 3§r§0: 7.5 秒\n\n§4§l助推推着机头走, 朝下时请勿使用§r§0.§r",
+      "subtitle": "§1§l时长§r"
+    }
+  ]
+}

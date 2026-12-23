@@ -1,0 +1,44 @@
+{
+  "namespace": "immersive_aircraft_mouse_flight",
+
+  "root": {
+    "type": "panel",
+    "controls": [
+      {
+        "crosshair": {
+          "type": "image",
+          "texture": "textures/ui/cross_hair",
+          "size": [ 16, 16 ],
+          "anchor_from": "top_middle",
+          "anchor_to": "center",
+          "offset": [ 0, "33%" ]
+        }
+      },
+      {
+        "nose": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/sprites/hud/flight_nose",
+          "size": [ 9, 9 ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "alpha": 0.75,
+          "visible": false
+        }
+      }
+    ],
+    "bindings": [
+      { "binding_name": "#hud_visible", "binding_name_override": "#visible", "binding_type": "global" },
+      { "binding_name": "#hud_alpha", "binding_name_override": "#alpha", "binding_type": "global" },
+      { "binding_name": "#hud_propagate_alpha", "binding_name_override": "#propagateAlpha", "binding_type": "global" }
+    ]
+  },
+
+  "main": {
+    "type": "screen",
+    "is_showing_menu": false,
+    "absorbs_input": false,
+    "controls": [
+      { "root@immersive_aircraft_mouse_flight.root": {} }
+    ]
+  }
+}

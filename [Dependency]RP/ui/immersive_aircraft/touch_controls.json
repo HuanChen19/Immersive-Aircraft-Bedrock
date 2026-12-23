@@ -1,0 +1,55 @@
+{
+  "namespace": "immersive_aircraft_touch",
+
+  "touch_image": {
+    "type": "image",
+    "size": [ 22, 22 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "keep_ratio": false,
+    "bilinear": false
+  },
+
+  "touch_button@common.button": {
+    "$pressed_button_name": "%immersive_aircraft_touch.press",
+    "sound_volume": 0.0,
+    "size": [ 22, 22 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "default_control": "default",
+    "hover_control": "hover",
+    "pressed_control": "pressed",
+    "controls": [
+      { "default@immersive_aircraft_touch.touch_image": { "texture": "$touch_default" } },
+      { "hover@immersive_aircraft_touch.touch_image": { "texture": "$touch_default" } },
+      { "pressed@immersive_aircraft_touch.touch_image": { "texture": "$touch_pressed" } }
+    ]
+  },
+
+  "hud_button@immersive_aircraft_touch.touch_button": {
+    "visible": false
+  },
+
+  "buttons": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "layer": 15000,
+    "controls": [
+      { "up@immersive_aircraft_touch.hud_button": { "$touch_default": "textures/ui/immersive_aircraft/touch/up_default", "$touch_pressed": "textures/ui/immersive_aircraft/touch/up_pressed" } },
+      { "down@immersive_aircraft_touch.hud_button": { "$touch_default": "textures/ui/immersive_aircraft/touch/down_default", "$touch_pressed": "textures/ui/immersive_aircraft/touch/down_pressed" } },
+      { "fire@immersive_aircraft_touch.hud_button": { "$touch_default": "textures/ui/immersive_aircraft/touch/fire_default", "$touch_pressed": "textures/ui/immersive_aircraft/touch/fire_pressed" } },
+      { "boost@immersive_aircraft_touch.hud_button": { "$touch_default": "textures/ui/immersive_aircraft/touch/boost_default", "$touch_pressed": "textures/ui/immersive_aircraft/touch/boost_pressed" } },
+      { "seat@immersive_aircraft_touch.hud_button": { "$touch_default": "textures/ui/immersive_aircraft/touch/seat_default", "$touch_pressed": "textures/ui/immersive_aircraft/touch/seat_pressed" } },
+      { "mouse@immersive_aircraft_touch.hud_button": { "$touch_default": "textures/ui/immersive_aircraft/touch/mouse_default", "$touch_pressed": "textures/ui/immersive_aircraft/touch/mouse_pressed" } }
+    ]
+  },
+
+  "main": {
+    "type": "screen",
+    "is_showing_menu": false,
+    "absorbs_input": false,
+    "controls": [
+      { "buttons@immersive_aircraft_touch.buttons": {} }
+    ]
+  }
+}

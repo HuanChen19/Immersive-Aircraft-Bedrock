@@ -1,0 +1,27 @@
+{
+    "format_version": "1.14.0",
+    "sound_definitions": {
+        "immersive_aircraft.engine_start": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/engine_start" ] },
+        "immersive_aircraft.engine_start_warship": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/engine_start_warship" ] },
+        "immersive_aircraft.engine_start_bamboo_hopper": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/engine_start_bamboo_hopper" ] },
+        "immersive_aircraft.warship": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/warship" ] },
+        "immersive_aircraft.propeller": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/propeller" ] },
+        "immersive_aircraft.propeller_bamboo_hopper": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/propeller_bamboo_hopper" ] },
+        "immersive_aircraft.propeller_small": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/propeller_small" ] },
+        "immersive_aircraft.propeller_tiny": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/propeller_tiny" ] },
+        "immersive_aircraft.woosh": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/woosh" ] },
+        "immersive_aircraft.cannon": { "category": "neutral", "max_distance": 24.0, "sounds": [ "sounds/immersive_aircraft/cannon" ] },
+        "immersive_aircraft.repair": {
+            "category": "neutral",
+            "max_distance": 16.0,
+            "sounds": [
+                "sounds/immersive_aircraft/repair_0",
+                "sounds/immersive_aircraft/repair_1",
+                "sounds/immersive_aircraft/repair_2",
+                "sounds/immersive_aircraft/repair_3",
+                "sounds/immersive_aircraft/repair_4",
+                "sounds/immersive_aircraft/repair_5"
+            ]
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:hull_reinforcement"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "III",
+            "HHH",
+            "III"
+        ],
+        "key": {
+            "H": {
+                "item": "immersive_aircraft:hull"
+            },
+            "I": {
+                "item": "minecraft:iron_ingot"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:hull_reinforcement",
+            "count": 1
+        }
+    }
+}

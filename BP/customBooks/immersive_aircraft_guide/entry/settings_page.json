@@ -1,0 +1,17 @@
+{
+  "parent": "settings",
+  "title": "§1§l设置页§r",
+  "icon": "textures/ui/settings_glyph_color_2x",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l打开§r§0\n暂停菜单 -> 模组设置 -> 沉浸式飞机 -> 打开设置\n\n§0§l通用§r§0: 操作习惯与游戏规则\n§0§l视频§r§0: 尾迹, 仪表, 自定义控件\n§0§l音频§r§0: 引擎, 武器, 警告音量\n§0§l实验性玩法§r§0: 燃料, 弹药等表格§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0燃料, 伤害等 §0§l游戏规则§r§0 只有房主和操作员能改, 对所有人生效.\n\n视角, 音量等 §0§l个人选项§r§0 每个人各自设置.\n\n§8本书的数值均为默认设置.§r§0§r",
+      "subtitle": "§1§l谁能修改§r"
+    }
+  ]
+}

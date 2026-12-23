@@ -1,0 +1,28 @@
+{
+  "parent": "weapons",
+  "title": "§1§l望远镜§r",
+  "icon": "textures/items/immersive_aircraft/telescope",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:telescope",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0占用武器槽的大型望远镜.\n\n按住 §0§l使用键§r§0 放大视野, 松开恢复. 不需要弹药.§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:telescope",
+      "recipeShapeId": "immersive_aircraft:telescope"
+    }
+  ]
+}

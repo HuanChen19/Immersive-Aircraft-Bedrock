@@ -1,0 +1,60 @@
+{
+  "namespace": "immersive_aircraft_flight_hud",
+
+  "proto": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ -1000, -1000 ]
+  },
+
+  "img@immersive_aircraft_flight_hud.proto": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/hud/atlas",
+    "uv": [ 1, 1 ],
+    "uv_size": [ 2, 2 ],
+    "keep_ratio": false,
+    "size": [ 1, 1 ]
+  },
+
+  "text@immersive_aircraft_flight_hud.proto": {
+    "type": "label",
+    "text": "",
+    "color": [ 1, 1, 1 ],
+    "shadow": false,
+    "font_type": "default",
+    "size": [ 300, 10 ]
+  },
+
+  "group": {
+    "type": "panel",
+    "propagate_alpha": true,
+    "size": [ "100%", "100%" ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left"
+  },
+
+  "canvas": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      { "img@immersive_aircraft_flight_hud.img": {} },
+      { "text@immersive_aircraft_flight_hud.text": {} },
+      { "hud_pane@immersive_aircraft_flight_hud.group": { "layer": 1000 } },
+      { "hud_speed@immersive_aircraft_flight_hud.group": { "layer": 2000 } },
+      { "hud_alt@immersive_aircraft_flight_hud.group": { "layer": 3000 } },
+      { "hud_azimuth@immersive_aircraft_flight_hud.group": { "layer": 4000 } },
+      { "hud_attitude@immersive_aircraft_flight_hud.group": { "layer": 5000 } },
+      { "hud_vector@immersive_aircraft_flight_hud.group": { "layer": 6000 } },
+      { "hud_warning@immersive_aircraft_flight_hud.group": { "layer": 7000 } },
+      { "mini@immersive_aircraft_flight_hud.group": { "layer": 8000 } },
+      { "dial_speed@immersive_aircraft_flight_hud.group": { "layer": 9000 } },
+      { "dial_alt@immersive_aircraft_flight_hud.group": { "layer": 10000 } },
+      { "dial_azimuth@immersive_aircraft_flight_hud.group": { "layer": 11000 } },
+      { "dial_attitude@immersive_aircraft_flight_hud.group": { "layer": 12000 } },
+      { "dial_vector@immersive_aircraft_flight_hud.group": { "layer": 13000 } },
+      { "dial_warning@immersive_aircraft_flight_hud.group": { "layer": 14000 } }
+    ]
+  }
+}

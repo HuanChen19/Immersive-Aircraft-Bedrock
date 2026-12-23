@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:gyrodyne",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "固定旋翼机\n§r§7§o直升机，但是纯人力发动。使劲一推，你就能\n§r§7§o上天！"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:gyrodyne"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:aircraft"
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,160 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "immersive_aircraft:warship",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "components": {
+            "minecraft:type_family": {
+                "family": [
+                    "immersive_aircraft_vehicle"
+                ]
+            },
+            "minecraft:collision_box": {
+                "width": 5.0,
+                "height": 6.5
+            },
+            "minecraft:custom_hit_test": {
+                "hitboxes": [
+                    {
+                        "width": 5.0,
+                        "height": 6.5,
+                        "pivot": [
+                            0,
+                            3.25,
+                            0
+                        ]
+                    }
+                ]
+            },
+            "minecraft:physics": {
+                "has_gravity": false,
+                "has_collision": true
+            },
+            "minecraft:pushable": {
+                "is_pushable": false,
+                "is_pushable_by_piston": false
+            },
+            "minecraft:knockback_resistance": {
+                "value": 1
+            },
+            "minecraft:damage_sensor": {
+                "triggers": [
+                    {
+                        "cause": "all",
+                        "deals_damage": "no"
+                    }
+                ]
+            },
+            "minecraft:variable_max_auto_step": {
+                "base_value": 0.55,
+                "controlled_value": 0.55,
+                "jump_prevented_value": 0.55
+            },
+            "minecraft:conditional_bandwidth_optimization": {
+                "default_values": {
+                    "max_optimized_distance": 0.0,
+                    "max_dropped_ticks": 0
+                }
+            },
+            "minecraft:rideable": {
+                "seat_count": 5,
+                "interact_text": "action.interact.immersive_aircraft.ride",
+                "seats": [
+                    {
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                ]
+            },
+            "minecraft:is_collidable": {},
+            "minecraft:persistent": {}
+        },
+        "component_groups": {
+            "immersive_aircraft:repair": {
+                "minecraft:interact": {
+                    "interactions": [
+                        {
+                            "on_interact": {
+                                "filters": {
+                                    "all_of": [
+                                        {
+                                            "test": "is_family",
+                                            "subject": "other",
+                                            "value": "player"
+                                        },
+                                        {
+                                            "test": "is_sneak_held",
+                                            "subject": "other",
+                                            "value": true
+                                        }
+                                    ]
+                                }
+                            },
+                            "swing": true,
+                            "interact_text": "action.interact.immersive_aircraft.repair"
+                        }
+                    ]
+                }
+            },
+            "immersive_aircraft:open": {
+                "minecraft:interact": {
+                    "interactions": [
+                        {
+                            "on_interact": {
+                                "filters": {
+                                    "all_of": [
+                                        {
+                                            "test": "is_family",
+                                            "subject": "other",
+                                            "value": "player"
+                                        },
+                                        {
+                                            "test": "is_sneak_held",
+                                            "subject": "other",
+                                            "value": true
+                                        }
+                                    ]
+                                }
+                            },
+                            "swing": true,
+                            "interact_text": "action.interact.opencontainer"
+                        }
+                    ]
+                }
+            }
+        },
+        "events": {
+            "immersive_aircraft:show_repair": {
+                "remove": {
+                    "component_groups": [
+                        "immersive_aircraft:open"
+                    ]
+                },
+                "add": {
+                    "component_groups": [
+                        "immersive_aircraft:repair"
+                    ]
+                }
+            },
+            "immersive_aircraft:show_open": {
+                "remove": {
+                    "component_groups": [
+                        "immersive_aircraft:repair"
+                    ]
+                },
+                "add": {
+                    "component_groups": [
+                        "immersive_aircraft:open"
+                    ]
+                }
+            }
+        }
+    }
+}

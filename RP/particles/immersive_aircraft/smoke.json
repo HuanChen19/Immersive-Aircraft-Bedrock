@@ -1,0 +1,82 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "immersive_aircraft:smoke",
+      "basic_render_parameters": {
+        "material": "particles_alpha",
+        "texture": "textures/particle/particles"
+      }
+    },
+    "components": {
+      "minecraft:emitter_initialization": {
+        "creation_expression": "variable.vx = 0; variable.vy = 0; variable.vz = 0; variable.rx = math.random(-0.4, 0.4); variable.ry = math.random(-0.4, 0.4); variable.rz = math.random(-0.4, 0.4); variable.rm = (math.random(0, 1) + math.random(0, 1) + 1) * 0.06; variable.rm = variable.rm / math.sqrt(variable.rx * variable.rx + variable.ry * variable.ry + variable.rz * variable.rz);"
+      },
+      "minecraft:emitter_rate_manual": {
+        "max_particles": 1
+      },
+      "minecraft:emitter_lifetime_once": {
+        "active_time": 1
+      },
+      "minecraft:emitter_shape_point": {},
+      "minecraft:particle_initial_speed": [
+        "20 * (variable.vx + 0.1 * variable.rx * variable.rm)",
+        "20 * (variable.vy + 0.1 * (variable.ry * variable.rm + 0.1))",
+        "20 * (variable.vz + 0.1 * variable.rz * variable.rm)"
+      ],
+      "minecraft:particle_lifetime_expression": {
+        "max_lifetime": "math.max(math.floor(8 / (math.random(0, 1) * 0.8 + 0.2)), 1) / 20"
+      },
+      "minecraft:particle_motion_dynamic": {
+        "linear_acceleration": [
+          0,
+          1.63288,
+          0
+        ],
+        "linear_drag_coefficient": 0.81644
+      },
+      "minecraft:particle_motion_collision": {
+        "collision_radius": 0.1,
+        "coefficient_of_restitution": 0,
+        "collision_drag": 0
+      },
+      "minecraft:particle_appearance_billboard": {
+        "size": [
+          "0.075 + 0.075 * variable.particle_random_2",
+          "0.075 + 0.075 * variable.particle_random_2"
+        ],
+        "facing_camera_mode": "rotate_xyz",
+        "uv": {
+          "texture_width": 128,
+          "texture_height": 128,
+          "flipbook": {
+            "base_UV": [
+              56,
+              0
+            ],
+            "size_UV": [
+              8,
+              8
+            ],
+            "step_UV": [
+              -8,
+              0
+            ],
+            "max_frame": 7,
+            "stretch_to_lifetime": true,
+            "loop": false
+          }
+        }
+      },
+      "minecraft:particle_appearance_tinting": {
+        "color": [
+          "variable.particle_random_1 * 0.3",
+          "variable.particle_random_1 * 0.3",
+          "variable.particle_random_1 * 0.3",
+          1
+        ]
+      },
+      "minecraft:particle_appearance_lighting": {}
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "immersive_aircraft:bullet",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/immersive_aircraft/bullet"
+            },
+            "geometry": {
+                "default": "geometry.immersive_aircraft.bullet"
+            },
+            "animations": {
+                "billboard": "animation.actor.billboard"
+            },
+            "scripts": {
+                "animate": [
+                    "billboard"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.immersive_aircraft.bullet"
+            ]
+        }
+    }
+}

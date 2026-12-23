@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Immersive Aircraft 的 1:1 移植 (GPL-3.0)",
+        "name": "沉浸式飞机",
+        "uuid": "316e596a-bfc4-4c20-aea1-bf2d08e2d350",
+        "version": [
+            0,
+            0,
+            3
+        ],
+        "min_engine_version": [
+            1,
+            20,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "description": "Immersive Aircraft 的 1:1 移植 (GPL-3.0)",
+            "type": "resources",
+            "uuid": "cf7ae7e7-bcd3-4aa9-9658-bf15485ee782",
+            "version": [
+                0,
+                0,
+                3
+            ]
+        }
+    ]
+}

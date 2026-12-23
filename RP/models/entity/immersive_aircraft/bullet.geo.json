@@ -1,0 +1,65 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.immersive_aircraft.bullet",
+                "texture_width": 4,
+                "texture_height": 4,
+                "visible_bounds_width": 1,
+                "visible_bounds_height": 1,
+                "visible_bounds_offset": [
+                    0,
+                    0.125,
+                    0
+                ]
+            },
+            "bones": [
+                {
+                    "name": "body",
+                    "pivot": [
+                        0,
+                        2,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -2,
+                                0,
+                                0
+                            ],
+                            "size": [
+                                4,
+                                4,
+                                0
+                            ],
+                            "uv": {
+                                "north": {
+                                    "uv": [
+                                        0,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        4,
+                                        4
+                                    ]
+                                },
+                                "south": {
+                                    "uv": [
+                                        4,
+                                        0
+                                    ],
+                                    "uv_size": [
+                                        -4,
+                                        4
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "沉浸式飞机前置行为包",
+        "description": "沉浸式飞机的脚本前置包",
+        "uuid": "dbb6035d-0ce6-4abe-b293-e3c573749c2e",
+        "version": [
+            0,
+            0,
+            5
+        ],
+        "min_engine_version": [
+            1,
+            20,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "2fa60e78-0b8b-484f-be79-c5e1d2be857f",
+            "version": [
+                0,
+                0,
+                5
+            ]
+        }
+    ]
+}

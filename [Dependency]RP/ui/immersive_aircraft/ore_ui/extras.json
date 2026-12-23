@@ -1,0 +1,948 @@
+{
+  "dropdown_fill": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/extras/controls/white",
+    "nineslice_size": 0,
+    "fill": true,
+    "keep_ratio": false,
+    "size": [
+      "100%",
+      "100%"
+    ]
+  },
+  "flat_dropdown_face": {
+    "$dropdown_face_color|default": [
+      0.2823529411764706,
+      0.28627450980392155,
+      0.2901960784313726
+    ],
+    "$dropdown_face_fill_enabled|default": false,
+    "$dropdown_face_fill_size|default": [
+      "100%",
+      "100% - 2px"
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/extras/controls/row",
+    "nineslice_size": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "fill": true,
+    "keep_ratio": false,
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "controls": [
+      {
+        "face@immersive_aircraft_ore_extras.dropdown_fill": {
+          "ignored": "(not $dropdown_face_fill_enabled)",
+          "size": "$dropdown_face_fill_size",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            0,
+            1
+          ],
+          "layer": 1,
+          "color": "$dropdown_face_color"
+        }
+      }
+    ]
+  },
+  "dropdown_face": {
+    "$dropdown_flat_sides|default": false,
+    "$dropdown_face_size|default": [
+      "100% - 2px",
+      "100% - 2px"
+    ],
+    "$dropdown_edge_size|default": [
+      "100% - 2px",
+      "1px"
+    ],
+    "$dropdown_top_edge_offset|default": [
+      1,
+      1
+    ],
+    "$dropdown_bottom_edge_offset|default": [
+      0,
+      -1
+    ],
+    "$dropdown_bottom_edge_color|default": [
+      0.2,
+      0.2,
+      0.20392156862745098
+    ],
+    "variables": [
+      {
+        "requires": "$dropdown_flat_sides",
+        "$dropdown_face_size": [
+          "100%",
+          "100%"
+        ],
+        "$dropdown_edge_size": [
+          "100%",
+          "1px"
+        ],
+        "$dropdown_top_edge_offset": [
+          0,
+          0
+        ],
+        "$dropdown_bottom_edge_offset": [
+          0,
+          0
+        ],
+        "$dropdown_bottom_edge_color": [
+          0.19215686274509805,
+          0.19607843137254902,
+          0.2
+        ]
+      }
+    ],
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "$dropdown_face_color|default": [
+      0.2823529411764706,
+      0.28627450980392155,
+      0.2901960784313726
+    ],
+    "controls": [
+      {
+        "border@immersive_aircraft_ore_extras.dropdown_fill": {
+          "color": [
+            0.11764705882352941,
+            0.11764705882352941,
+            0.12156862745098039
+          ]
+        }
+      },
+      {
+        "face@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": "$dropdown_face_size",
+          "layer": 1,
+          "color": "$dropdown_face_color"
+        }
+      },
+      {
+        "top_edge@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": "$dropdown_edge_size",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": "$dropdown_top_edge_offset",
+          "layer": 2,
+          "color": [
+            0.35294117647058826,
+            0.3568627450980392,
+            0.3607843137254902
+          ]
+        }
+      },
+      {
+        "left_edge@immersive_aircraft_ore_extras.dropdown_fill": {
+          "ignored": "$dropdown_flat_sides",
+          "size": [
+            "1px",
+            "100% - 2px"
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            1,
+            1
+          ],
+          "layer": 2,
+          "color": [
+            0.35294117647058826,
+            0.3568627450980392,
+            0.3607843137254902
+          ]
+        }
+      },
+      {
+        "bottom_edge@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": "$dropdown_edge_size",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": "$dropdown_bottom_edge_offset",
+          "layer": 2,
+          "color": "$dropdown_bottom_edge_color"
+        }
+      },
+      {
+        "right_edge@immersive_aircraft_ore_extras.dropdown_fill": {
+          "ignored": "$dropdown_flat_sides",
+          "size": [
+            "1px",
+            "100% - 2px"
+          ],
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            -1,
+            0
+          ],
+          "layer": 2,
+          "color": [
+            0.2,
+            0.2,
+            0.20392156862745098
+          ]
+        }
+      }
+    ]
+  },
+  "dropdown_arrow_down": {
+    "type": "panel",
+    "size": [
+      "7px",
+      "4px"
+    ],
+    "controls": [
+      {
+        "pixel_0@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "pixel_1@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "pixel_2@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            2,
+            2
+          ]
+        }
+      },
+      {
+        "pixel_3@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            3,
+            3
+          ]
+        }
+      },
+      {
+        "pixel_4@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            4,
+            2
+          ]
+        }
+      },
+      {
+        "pixel_5@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            5,
+            1
+          ]
+        }
+      },
+      {
+        "pixel_6@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            6,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "dropdown_arrow_up": {
+    "type": "panel",
+    "size": [
+      "7px",
+      "4px"
+    ],
+    "controls": [
+      {
+        "pixel_0@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "pixel_1@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "pixel_2@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "pixel_3@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            3,
+            0
+          ]
+        }
+      },
+      {
+        "pixel_4@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            4,
+            1
+          ]
+        }
+      },
+      {
+        "pixel_5@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            5,
+            2
+          ]
+        }
+      },
+      {
+        "pixel_6@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "1px",
+            "1px"
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            6,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  "dropdown_caption": {
+    "$dropdown_caption_offset|default": [
+      8,
+      0
+    ],
+    "type": "label",
+    "font_type": "smooth",
+    "backup_font_type": "unicode",
+    "font_size": "normal",
+    "font_scale_factor": 1.0,
+    "shadow": false,
+    "localize": false,
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "locked_color": [
+      0.6,
+      0.6,
+      0.6
+    ],
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "text_alignment": "left",
+    "offset": "$dropdown_caption_offset",
+    "size": [
+      "100% - 36px",
+      "default"
+    ],
+    "layer": 4
+  },
+  "dropdown_header": {
+    "$dropdown_flat_sides|default": false,
+    "$dropdown_face_control|default": "immersive_aircraft_ore_extras.dropdown_face",
+    "variables": [
+      {
+        "requires": "$dropdown_flat_sides",
+        "$dropdown_face_control": "immersive_aircraft_ore_extras.flat_dropdown_face"
+      }
+    ],
+    "type": "button",
+    "size": [
+      "100%",
+      "36px"
+    ],
+    "layer": 5,
+    "focus_enabled": true,
+    "sound_name": "random.click",
+    "default_control": "default",
+    "hover_control": "hover",
+    "pressed_control": "pressed",
+    "locked_control": "locked",
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$dropdown_action",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "$dropdown_action",
+        "mapping_type": "focused"
+      }
+    ],
+    "controls": [
+      {
+        "default@$dropdown_face_control": {}
+      },
+      {
+        "hover@$dropdown_face_control": {
+          "$dropdown_face_fill_enabled": true,
+          "$dropdown_face_color": [
+            0.34509803921568627,
+            0.34901960784313724,
+            0.35294117647058826
+          ]
+        }
+      },
+      {
+        "pressed@$dropdown_face_control": {
+          "$dropdown_face_fill_enabled": true,
+          "$dropdown_face_color": [
+            0.19215686274509805,
+            0.19607843137254902,
+            0.2
+          ]
+        }
+      },
+      {
+        "locked@$dropdown_face_control": {
+          "$dropdown_face_fill_enabled": true,
+          "$dropdown_face_color": [
+            0.22,
+            0.22,
+            0.22
+          ]
+        }
+      },
+      {
+        "caption@immersive_aircraft_ore_extras.dropdown_caption": {
+          "text": "#text",
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "$dropdown_text_binding",
+              "binding_name_override": "#text",
+              "binding_condition": "always"
+            }
+          ],
+          "ignored": "$dropdown_use_image"
+        }
+      },
+      {
+        "arrow_down@immersive_aircraft_ore_extras.dropdown_arrow_down": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            -12,
+            0
+          ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "$dropdown_open_binding",
+              "binding_name_override": "#dropdown_open",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not #dropdown_open)",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "arrow_up@immersive_aircraft_ore_extras.dropdown_arrow_up": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            -12,
+            0
+          ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "$dropdown_open_binding",
+              "binding_name_override": "#dropdown_open",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "#dropdown_open",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "caption_image@immersive_aircraft_ore_extras.dropdown_caption_image": {
+          "bindings": [
+            {
+              "binding_type": "$dropdown_image_binding_type",
+              "binding_name": "$dropdown_image_binding",
+              "binding_name_override": "#texture",
+              "binding_condition": "always"
+            }
+          ],
+          "texture": "$dropdown_image_texture"
+        }
+      }
+    ],
+    "$dropdown_image_texture|default": "#texture",
+    "$dropdown_image_binding_type|default": "global"
+  },
+  "dropdown": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "size": [
+      "100%",
+      "100%c"
+    ],
+    "$dropdown_action|default": "#immersive_aircraft_dropdown.action",
+    "$dropdown_open_binding|default": "#immersive_aircraft_dropdown.open",
+    "$dropdown_text_binding|default": "#immersive_aircraft_dropdown.text",
+    "$dropdown_options|default": "immersive_aircraft_ore_extras.empty_content",
+    "controls": [
+      {
+        "header@immersive_aircraft_ore_extras.dropdown_header": {}
+      },
+      {
+        "options@immersive_aircraft_ore_extras.dropdown_fill": {
+          "size": [
+            "100%",
+            "100%c + 1px"
+          ],
+          "color": [
+            0.11764705882352941,
+            0.11764705882352941,
+            0.12156862745098039
+          ],
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "$dropdown_open_binding",
+              "binding_name_override": "#dropdown_open",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "#dropdown_open",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "items@$dropdown_options": {
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [
+                  1,
+                  0
+                ],
+                "size": [
+                  "100% - 2px",
+                  "100%c"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "$dropdown_use_image|default": false,
+    "$dropdown_image_binding|default": "#immersive_aircraft_dropdown.texture"
+  },
+  "dropdown_caption_image": {
+    "type": "image",
+    "texture": "#texture",
+    "size": "$dropdown_caption_image_size",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "offset": "$dropdown_caption_image_offset",
+    "layer": 4,
+    "keep_ratio": true,
+    "ignored": "(not $dropdown_use_image)",
+    "$dropdown_caption_image_size|default": [
+      "10px",
+      "10px"
+    ],
+    "$dropdown_caption_image_offset|default": [
+      7,
+      0
+    ],
+    "max_size": [
+      "100% - 40px",
+      "11px"
+    ],
+    "bilinear": true,
+    "pixel_perfect": true,
+    "nineslice_size": 0,
+    "fill": false
+  },
+  "collapsible_options": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "0px"
+    ],
+    "visible": false,
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "clips_children": true,
+    "propagate_alpha": true
+  },
+  "options_separator": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/extras/controls/white",
+    "color": [
+      0.11764705882352941,
+      0.11764705882352941,
+      0.12156862745098039
+    ],
+    "nineslice_size": 0,
+    "fill": true,
+    "keep_ratio": false,
+    "$options_separator_anchor|default": "top_left",
+    "anchor_from": "$options_separator_anchor",
+    "anchor_to": "$options_separator_anchor",
+    "size": [
+      "100%",
+      "1px"
+    ],
+    "layer": 2
+  },
+  "options_group_top_separator@immersive_aircraft_ore_extras.options_separator": {},
+  "options_group_bottom_separator@immersive_aircraft_ore_extras.options_separator": {
+    "$options_separator_anchor": "bottom_left",
+    "color": [
+      0.19215686274509805,
+      0.19607843137254902,
+      0.2
+    ]
+  },
+  "options_group@immersive_aircraft_ore_extras.collapsible_options": {
+    "$options_group_content|default": "immersive_aircraft_ore_extras.empty_content",
+    "$options_group_content_offset|default": [
+      0,
+      1
+    ],
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/extras/controls/white",
+    "color": [
+      0.19215686274509805,
+      0.19607843137254902,
+      0.2
+    ],
+    "nineslice_size": 0,
+    "fill": true,
+    "keep_ratio": false,
+    "controls": [
+      {
+        "top_separator@immersive_aircraft_ore_extras.options_group_top_separator": {}
+      },
+      {
+        "bottom_separator@immersive_aircraft_ore_extras.options_group_bottom_separator": {}
+      },
+      {
+        "items@$options_group_content": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": "$options_group_content_offset",
+          "size": [
+            "100%",
+            "100%c"
+          ]
+        }
+      }
+    ]
+  },
+  "namespace": "immersive_aircraft_ore_extras",
+  "empty_content": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": [
+      "100%",
+      "100%c"
+    ],
+    "controls": []
+  },
+  "action_button_row": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/row",
+    "nineslice_size": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "fill": true,
+    "keep_ratio": false,
+    "size": [
+      "100%",
+      "64px"
+    ],
+    "$row_title_control|default": "immersive_aircraft_ore_common.row_title_image",
+    "$row_description_control|default": "immersive_aircraft_ore_common.row_description_image",
+    "$row_title_size|default": [
+      "100%",
+      "11px"
+    ],
+    "$row_description_size|default": [
+      "100%",
+      "10px"
+    ],
+    "$row_title_image_max_size|default": [
+      "100%",
+      "11px"
+    ],
+    "$row_description_image_max_size|default": [
+      "100%",
+      "10px"
+    ],
+    "$action_control|default": "immersive_aircraft_ore_common.button",
+    "controls": [
+      {
+        "content": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            12,
+            6
+          ],
+          "size": [
+            "100% - 24px",
+            "23px"
+          ],
+          "controls": [
+            {
+              "title@$row_title_control": {
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "spacing": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  "2px"
+                ]
+              }
+            },
+            {
+              "description@$row_description_control": {
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "action": {
+          "type": "panel",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            0,
+            -6
+          ],
+          "size": [
+            "100% - 24px",
+            "28px"
+          ],
+          "controls": [
+            {
+              "custom_controls@$action_control": {
+                "size": [
+                  "100%",
+                  "100%"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

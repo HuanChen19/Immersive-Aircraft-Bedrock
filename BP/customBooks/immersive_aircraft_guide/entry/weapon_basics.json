@@ -1,0 +1,22 @@
+{
+  "parent": "weapons",
+  "title": "§1§l武器的使用§r",
+  "icon": "textures/items/immersive_aircraft/rotary_cannon",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l安装§r§0\n把武器放进载具物品栏的 §0§l武器槽§r§0, 弹药放进货舱.\n\n§1§l开火§r§0\n主手 §0§l空着§r§0, 按住 §0§l使用键§r§0 (右键). 触屏按开火按钮.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0后排有乘客时, 武器由 §0§l乘客§r§0 操作; 没人时由 §0§l驾驶员§r§0 操作.\n\n竹制浮筒飞机与战斗飞艇有两个武器槽, 可以分给两名乘客.\n\n§8子弹和箭不会打中自己的载具与同机乘客.§r§0§r",
+      "subtitle": "§1§l谁来开火§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0射速与弹药按 §0§l每个炮口§r§0 计算, 部分载具会多炮口齐射.\n\n弹药用完时会提示 §4§l弹药耗尽§r§0. §8创造模式不消耗弹药.§r§0§r",
+      "subtitle": "§1§l射速与弹药§r"
+    }
+  ]
+}

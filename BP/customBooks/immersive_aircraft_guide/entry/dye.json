@@ -1,0 +1,17 @@
+{
+  "parent": "mechanics",
+  "title": "§1§l染色与旗帜§r",
+  "icon": "textures/items/dye_powder_red",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l机身§r§0\n飞艇, 货运飞船与战斗飞艇可以染色: 用染料把 §0§l炼药锅§r§0 的水染色, 再手持载具物品点它.\n\n点清水可以洗掉颜色.\n\n§1§l帆布§r§0\n在 §0§l染料槽§r§0 放一个染料.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0双翼机, 飞艇与货运飞船有 §0§l旗帜槽§r§0. 放入旗帜后, 图案会显示在机身上.\n\n§8最多显示 6 层图案, 灾厄旗帜也可以.§r§0§r",
+      "subtitle": "§1§l旗帜§r"
+    }
+  ]
+}

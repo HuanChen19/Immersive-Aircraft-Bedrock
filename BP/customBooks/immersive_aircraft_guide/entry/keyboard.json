@@ -1,0 +1,17 @@
+{
+  "parent": "controls",
+  "title": "§1§l键盘与鼠标§r",
+  "icon": "textures/ui/immersive_aircraft/touch/up_default",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§0§lW / S§r§0: 前 / 后\n§0§lA / D§r§0: 左 / 右\n§0§l空格§r§0: 上, 油门加\n§0§l左 Ctrl§r§0: 下, 油门减\n§0§l右键§r§0: 使用武器\n§0§lV§r§0: 火箭助推\n§0§l`§r§0: 开关鼠标转向\n§0§lC§r§0: 按住自由视角\n§0§lE§r§0: 载具物品栏\n§0§lShift§r§0: 下车§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0在游戏设置的 §0§l控制§r§0 页, 找到 \"沉浸式飞机\" 分类即可改键.\n\n移动, 跳跃和使用跟随原版按键.\n\n§4§l空中按 Shift 也会直接跳出§r§0, 小心高空.§r",
+      "subtitle": "§1§l改键§r"
+    }
+  ]
+}

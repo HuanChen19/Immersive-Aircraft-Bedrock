@@ -1,0 +1,17 @@
+{
+  "parent": "start",
+  "title": "§1§l放置与收回§r",
+  "icon": "textures/items/immersive_aircraft/hull",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l放置§r§0\n手持载具对 §0§l地面或水面§r§0 使用, 机头与你的朝向相同.\n\n提示空间不够时, 换一块更开阔的平地.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0不坐在载具上, §0§l连续攻击§r§0 它, 直到它变回物品.\n\n升级, 武器, 颜色和燃料槽里的燃料会 §0§l留在物品里§r§0.\n货舱里的物品会掉在地上.\n§4§l已加进引擎的燃料会丢失§r§0.\n\n§4§l创造模式攻击不会得到载具物品§r§0.§r",
+      "subtitle": "§1§l收回§r"
+    }
+  ]
+}

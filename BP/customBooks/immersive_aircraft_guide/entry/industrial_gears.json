@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l工业齿轮§r",
+  "icon": "textures/items/immersive_aircraft/industrial_gears",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:industrial_gears",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0没有副作用的省油升级.\n\n§0§l-20％ 燃料消耗§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:industrial_gears",
+      "recipeShapeId": "immersive_aircraft:industrial_gears"
+    }
+  ]
+}

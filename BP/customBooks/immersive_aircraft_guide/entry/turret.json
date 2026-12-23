@@ -1,0 +1,17 @@
+{
+  "parent": "weapons",
+  "title": "§1§l战斗飞艇炮塔§r",
+  "icon": "textures/items/immersive_aircraft/warship",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l内置重弩§r§0\n战斗飞艇机腹自带一座炮塔, 不用安装武器.\n\n坐到 §0§l2号座§r§0, 炮塔跟随视线转动, 按住 §0§l使用键§r§0 射箭.\n\n§0§l伤害§r§0: 约 10 点\n§0§l弹药§r§0: 货舱里的箭§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0炮手的视角限制在:\n\n§0§l左右§r§0: 各 45 度\n§0§l上下§r§0: 各 30 度\n\n打不到的目标, 请驾驶员转动机身.§r",
+      "subtitle": "§1§l射界§r"
+    }
+  ]
+}

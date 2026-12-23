@@ -1,0 +1,1292 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.immersive_aircraft.airship_damage": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                },
+                {
+                    "cube": "Material.tint_one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "uncolored": false
+                },
+                {
+                    "colored": false
+                },
+                {
+                    "banners": false
+                },
+                {
+                    "banner_0": false
+                },
+                {
+                    "flag_front": false
+                },
+                {
+                    "flag_small": false
+                },
+                {
+                    "flag__1": false
+                },
+                {
+                    "flag_front__1": false
+                },
+                {
+                    "flag_small__1": false
+                },
+                {
+                    "flag": false
+                }
+            ],
+            "overlay_color": {
+                "r": "(query.mod.immersive_aircraft_health * 0.6 + 0.4) / 1.35",
+                "g": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "b": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.airship_w0_rotary_cannon": {
+            "geometry": "Geometry.w0_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.airship_w0_heavy_crossbow": {
+            "geometry": "Geometry.w0_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.airship_w0_telescope": {
+            "geometry": "Geometry.w0_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.airship_w0_bomb_bay": {
+            "geometry": "Geometry.w0_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_damage": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                }
+            ],
+            "overlay_color": {
+                "r": "(query.mod.immersive_aircraft_health * 0.6 + 0.4) / 1.35",
+                "g": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "b": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w0_rotary_cannon": {
+            "geometry": "Geometry.w0_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__3": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w0_heavy_crossbow": {
+            "geometry": "Geometry.w0_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w0_telescope": {
+            "geometry": "Geometry.w0_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w0_bomb_bay": {
+            "geometry": "Geometry.w0_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w1_rotary_cannon": {
+            "geometry": "Geometry.w1_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube__3": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w1_heavy_crossbow": {
+            "geometry": "Geometry.w1_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w1_telescope": {
+            "geometry": "Geometry.w1_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__1": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.bamboo_hopper_w1_bomb_bay": {
+            "geometry": "Geometry.w1_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.biplane_damage": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "banners": false
+                },
+                {
+                    "banner_0": false
+                }
+            ],
+            "overlay_color": {
+                "r": "(query.mod.immersive_aircraft_health * 0.6 + 0.4) / 1.35",
+                "g": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "b": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.biplane_w0_rotary_cannon": {
+            "geometry": "Geometry.w0_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.biplane_w0_heavy_crossbow": {
+            "geometry": "Geometry.w0_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.biplane_w0_telescope": {
+            "geometry": "Geometry.w0_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.biplane_w0_bomb_bay": {
+            "geometry": "Geometry.w0_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.cargo_airship_damage": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                },
+                {
+                    "cube__1": "Material.tint_one_sided"
+                },
+                {
+                    "cube__2": "Material.tint_one_sided"
+                },
+                {
+                    "cube": "Material.tint_one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "uncolored": false
+                },
+                {
+                    "colored": false
+                },
+                {
+                    "banners": false
+                },
+                {
+                    "banner_0": false
+                },
+                {
+                    "flag_front__1": false
+                },
+                {
+                    "flag_small__1": false
+                },
+                {
+                    "flag__1": false
+                },
+                {
+                    "flag_front": false
+                },
+                {
+                    "flag_small": false
+                },
+                {
+                    "flag": false
+                }
+            ],
+            "overlay_color": {
+                "r": "(query.mod.immersive_aircraft_health * 0.6 + 0.4) / 1.35",
+                "g": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "b": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.gyrodyne_damage": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                },
+                {
+                    "cube__1": "Material.tint_one_sided"
+                },
+                {
+                    "cube": "Material.tint_one_sided"
+                },
+                {
+                    "cube__2": "Material.tint_one_sided"
+                },
+                {
+                    "cube__3": "Material.tint_one_sided"
+                },
+                {
+                    "cube__4": "Material.tint_one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                }
+            ],
+            "overlay_color": {
+                "r": "(query.mod.immersive_aircraft_health * 0.6 + 0.4) / 1.35",
+                "g": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "b": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.gyrodyne_w0_rotary_cannon": {
+            "geometry": "Geometry.w0_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.gyrodyne_w0_heavy_crossbow": {
+            "geometry": "Geometry.w0_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.gyrodyne_w0_telescope": {
+            "geometry": "Geometry.w0_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.gyrodyne_w0_bomb_bay": {
+            "geometry": "Geometry.w0_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.quadrocopter_damage": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                },
+                {
+                    "cube": "Material.tint_one_sided"
+                },
+                {
+                    "cube__1": "Material.tint_one_sided"
+                },
+                {
+                    "cube__2": "Material.tint_one_sided"
+                },
+                {
+                    "cube__3": "Material.tint_one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "engine": false
+                },
+                {
+                    "engine_0": false
+                },
+                {
+                    "engine_1": false
+                }
+            ],
+            "overlay_color": {
+                "r": "(query.mod.immersive_aircraft_health * 0.6 + 0.4) / 1.35",
+                "g": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "b": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.quadrocopter_w0_rotary_cannon": {
+            "geometry": "Geometry.w0_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.quadrocopter_w0_heavy_crossbow": {
+            "geometry": "Geometry.w0_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.quadrocopter_w0_telescope": {
+            "geometry": "Geometry.w0_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.quadrocopter_w0_bomb_bay": {
+            "geometry": "Geometry.w0_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_damage": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.tint"
+                },
+                {
+                    "pin__1": "Material.tint_one_sided"
+                },
+                {
+                    "pin__2": "Material.tint_one_sided"
+                },
+                {
+                    "pin__3": "Material.tint_one_sided"
+                },
+                {
+                    "pin": "Material.tint_one_sided"
+                },
+                {
+                    "pin__5": "Material.tint_one_sided"
+                },
+                {
+                    "bottom_joint": "Material.tint_one_sided"
+                },
+                {
+                    "left_cocking_stirrup": "Material.tint_one_sided"
+                },
+                {
+                    "right_cocking_stirrup": "Material.tint_one_sided"
+                },
+                {
+                    "x_head__1": "Material.tint_one_sided"
+                },
+                {
+                    "z_head__1": "Material.tint_one_sided"
+                },
+                {
+                    "z_feathers__1": "Material.tint_one_sided"
+                },
+                {
+                    "x_feathers__1": "Material.tint_one_sided"
+                },
+                {
+                    "left_mid_limb": "Material.tint_one_sided"
+                },
+                {
+                    "left_tip_limb": "Material.tint_one_sided"
+                },
+                {
+                    "string__1": "Material.tint_one_sided"
+                },
+                {
+                    "right_mid_limb": "Material.tint_one_sided"
+                },
+                {
+                    "right_tip_limb": "Material.tint_one_sided"
+                },
+                {
+                    "string": "Material.tint_one_sided"
+                },
+                {
+                    "left_board": "Material.tint_one_sided"
+                },
+                {
+                    "right_board": "Material.tint_one_sided"
+                },
+                {
+                    "nose_board": "Material.tint_one_sided"
+                },
+                {
+                    "left_nose_plate": "Material.tint_one_sided"
+                },
+                {
+                    "right_nose_plate": "Material.tint_one_sided"
+                },
+                {
+                    "x_head__2": "Material.tint_one_sided"
+                },
+                {
+                    "z_head__2": "Material.tint_one_sided"
+                },
+                {
+                    "z_feathers__2": "Material.tint_one_sided"
+                },
+                {
+                    "x_feathers__2": "Material.tint_one_sided"
+                },
+                {
+                    "x_head__3": "Material.tint_one_sided"
+                },
+                {
+                    "z_head__3": "Material.tint_one_sided"
+                },
+                {
+                    "z_feathers__3": "Material.tint_one_sided"
+                },
+                {
+                    "x_feathers__3": "Material.tint_one_sided"
+                },
+                {
+                    "x_head__4": "Material.tint_one_sided"
+                },
+                {
+                    "z_head__4": "Material.tint_one_sided"
+                },
+                {
+                    "z_feathers__4": "Material.tint_one_sided"
+                },
+                {
+                    "x_feathers__4": "Material.tint_one_sided"
+                },
+                {
+                    "x_head": "Material.tint_one_sided"
+                },
+                {
+                    "z_head": "Material.tint_one_sided"
+                },
+                {
+                    "z_feathers": "Material.tint_one_sided"
+                },
+                {
+                    "x_feathers": "Material.tint_one_sided"
+                },
+                {
+                    "shaft__5": "Material.tint_one_sided"
+                },
+                {
+                    "x_head__5": "Material.tint_one_sided"
+                },
+                {
+                    "z_head__5": "Material.tint_one_sided"
+                },
+                {
+                    "z_feathers__5": "Material.tint_one_sided"
+                },
+                {
+                    "x_feathers__5": "Material.tint_one_sided"
+                },
+                {
+                    "lock__1": "Material.tint_one_sided"
+                },
+                {
+                    "lock__2": "Material.tint_one_sided"
+                },
+                {
+                    "lock": "Material.tint_one_sided"
+                },
+                {
+                    "lock__3": "Material.tint_one_sided"
+                },
+                {
+                    "nose_adapter_tray__1": "Material.tint_one_sided"
+                },
+                {
+                    "nose_adapter_tray": "Material.tint_one_sided"
+                },
+                {
+                    "tail_runner_board": "Material.tint_one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "nose_fin_bottom_flag": false
+                },
+                {
+                    "nose_fin_top_flag": false
+                },
+                {
+                    "net": false
+                },
+                {
+                    "tail_fin_flag": false
+                },
+                {
+                    "centre_balloon_colored": false
+                },
+                {
+                    "centre_balloon_uncolored": false
+                },
+                {
+                    "left_balloon_colored": false
+                },
+                {
+                    "left_balloon_uncolored": false
+                },
+                {
+                    "right_balloon_colored": false
+                },
+                {
+                    "right_balloon_uncolored": false
+                }
+            ],
+            "overlay_color": {
+                "r": "(query.mod.immersive_aircraft_health * 0.6 + 0.4) / 1.35",
+                "g": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "b": "(query.mod.immersive_aircraft_health * 0.4 + 0.6) / 1.35",
+                "a": "1.0"
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w0_rotary_cannon": {
+            "geometry": "Geometry.w0_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__3": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__3": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube__3": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w0_heavy_crossbow": {
+            "geometry": "Geometry.w0_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w0_telescope": {
+            "geometry": "Geometry.w0_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube__2": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube__1": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w0_bomb_bay": {
+            "geometry": "Geometry.w0_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w0m0_cube": "Material.one_sided"
+                },
+                {
+                    "w0m1_cube": "Material.one_sided"
+                },
+                {
+                    "w0m2_cube": "Material.one_sided"
+                },
+                {
+                    "w0m3_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w1_rotary_cannon": {
+            "geometry": "Geometry.w1_rotary_cannon",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube__3": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.rotary_cannon"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w1_heavy_crossbow": {
+            "geometry": "Geometry.w1_heavy_crossbow",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.heavy_crossbow"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w1_telescope": {
+            "geometry": "Geometry.w1_telescope",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube__1": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m0_cube__2": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__1": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.telescope"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship_w1_bomb_bay": {
+            "geometry": "Geometry.w1_bomb_bay",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "w1m0_cube": "Material.one_sided"
+                },
+                {
+                    "w1m1_cube": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.bomb_bay"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        }
+    }
+}

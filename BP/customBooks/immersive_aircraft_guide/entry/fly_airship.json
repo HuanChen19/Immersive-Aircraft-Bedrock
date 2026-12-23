@@ -1,0 +1,17 @@
+{
+  "parent": "controls",
+  "title": "§1§l驾驶飞艇§r",
+  "icon": "textures/items/immersive_aircraft/airship",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l飞艇, 货运飞船, 战斗飞艇§r§0\n坐上驾驶座, 引擎自动启动.\n\n§0§l上 / 下§r§0: 升降\n§0§l前 / 后§r§0: 进退\n§0§l左 / 右§r§0: 转向\n\n松开按键会保持高度.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0飞艇很重, 停下要一段距离, 请 §0§l提前松开§r§0 按键.\n\n离地约 §0§l5 格§r§0 就松开 §0§l下§r§0, 停住后再轻点 §0§l下§r§0 贴地. 货运飞船要在约 §0§l12 格§r§0 时松开.\n\n§4§l一直按着下会撞地受损§r§0.§r",
+      "subtitle": "§1§l平稳降落§r"
+    }
+  ]
+}

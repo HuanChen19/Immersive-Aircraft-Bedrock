@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:propeller"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "II ",
+            " I ",
+            " II"
+        ],
+        "key": {
+            "I": {
+                "item": "minecraft:iron_ingot"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:propeller",
+            "count": 1
+        }
+    }
+}

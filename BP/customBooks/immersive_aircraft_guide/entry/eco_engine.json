@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l经济型发动机§r",
+  "icon": "textures/items/immersive_aircraft/eco_engine",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:eco_engine",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0用速度换航程, 适合长途运货.\n\n§4§l-20％ 发动机功率§r§0\n§0§l-75％ 燃料消耗§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:eco_engine",
+      "recipeShapeId": "immersive_aircraft:eco_engine"
+    }
+  ]
+}

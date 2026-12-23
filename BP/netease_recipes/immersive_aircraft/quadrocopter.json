@@ -1,0 +1,36 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:quadrocopter"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "PBP",
+            "BEB",
+            "PBP"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:bamboo"
+            },
+            "E": {
+                "item": "immersive_aircraft:engine"
+            },
+            "P": {
+                "item": "immersive_aircraft:propeller"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:quadrocopter",
+            "count": 1
+        }
+    }
+}

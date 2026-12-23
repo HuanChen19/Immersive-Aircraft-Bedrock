@@ -1,0 +1,19 @@
+{
+  "item": "immersive_aircraft:instruction_book",
+  "title1": "§l沉浸式飞机§r",
+  "title2": "§l说明书§r",
+  "content": "§0§1§l欢迎登机§r§0\n\n点击右侧目录, 找到你需要的帮助.\n\n§0§l初次游玩§r§0: 看入门与操作.\n§0§l查配方与数据§r§0: 看载具, 武器, 升级或部件.\n§0§l遇到问题§r§0: 看机制与设置.§r",
+  "contentTextSize": 10,
+  "titleArea": {
+    "offset": [
+      -10,
+      0
+    ],
+    "textSize1": 11,
+    "textSize2": 9,
+    "padding": 2
+  },
+  "pageConfig": {
+    "contentTextSize": 10
+  }
+}

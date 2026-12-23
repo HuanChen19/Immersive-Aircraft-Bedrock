@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:nether_engine",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "下界发动机\n§r§7飞机升级\n§r§a+30％ 发动机功率\n§r§c+30％ 燃料消耗"
+            },
+            "minecraft:max_stack_size": 8,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:nether_engine"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:upgrades"
+                ]
+            }
+        }
+    }
+}

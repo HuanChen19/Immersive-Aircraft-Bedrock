@@ -1,0 +1,31 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:cargo_airship",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "货运飞船\n§r§7§o速度慢，耗油量大，但能运载整个仓库。"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:cargo_airship",
+                    "dyed": "immersive_aircraft:cargo_airship_dyed"
+                }
+            },
+            "minecraft:dyeable": {
+                "default_color": "#ECC88C"
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:aircraft"
+                ]
+            }
+        }
+    }
+}

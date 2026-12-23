@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l下界发动机§r",
+  "icon": "textures/items/immersive_aircraft/nether_engine",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:nether_engine",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0动力提升最大, 油耗也更高.\n\n§0§l+30％ 发动机功率§r§0\n§4§l+30％ 燃料消耗§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:nether_engine",
+      "recipeShapeId": "immersive_aircraft:nether_engine"
+    }
+  ]
+}

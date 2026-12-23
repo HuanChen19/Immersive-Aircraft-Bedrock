@@ -1,0 +1,6 @@
+{
+  "title": "§1§l升级§r",
+  "content": "§0放进载具的 §0§l升级槽§r§0 即可生效.\n\n同一架载具上, 每种升级 §0§l只能装一个§r§0, 不同升级的效果可以叠加.\n\n§0§l黑字§r§0: 增益\n§4§l红字§r§0: 代价§r",
+  "icon": "textures/items/immersive_aircraft/nether_engine",
+  "sortnum": 4
+}

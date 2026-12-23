@@ -1,0 +1,12 @@
+{
+  "parent": "controls",
+  "title": "§1§l手柄§r",
+  "icon": "textures/ui/immersive_aircraft/touch/boost_default",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§0§l左摇杆§r§0: 前后左右\n§0§lA§r§0: 上, 油门加\n§0§l按下右摇杆§r§0: 下, 油门减\n§0§l右扳机§r§0: 飞机的模拟油门\n§0§l左扳机§r§0: 使用武器\n§0§l按下左摇杆§r§0: 助推\n§0§l十字键左§r§0: 轮换座位\n§0§lY§r§0: 载具物品栏\n§0§lB§r§0: 下车\n\n§8鼠标转向与自由视角默认没有绑定.§r§0§r"
+    }
+  ]
+}

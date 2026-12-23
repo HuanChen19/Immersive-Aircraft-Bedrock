@@ -1,0 +1,42 @@
+{
+  "parent": "vehicles",
+  "title": "§1§l双翼机§r",
+  "icon": "textures/items/immersive_aircraft/biplane",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "entityPage",
+      "entity": {
+        "name": "immersive_aircraft:biplane",
+        "offset": [
+          0,
+          -7
+        ],
+        "molang_dict": {
+          "variable.book_scale": 0.5
+        }
+      },
+      "entitySize": [
+        100,
+        60
+      ],
+      "content": "§0速度快, 相当可靠. 需要跑道才能起降.§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:biplane",
+      "recipeShapeId": "immersive_aircraft:biplane"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l座位§r§0: 1\n§0§l货舱§r§0: 16 格\n§0§l耐久§r§0: 承受 30 点伤害\n§0§l1 个煤§r§0: 全速 1 分 4 秒\n\n§1§l专用槽位§r§0\n武器 x1\n升级 x4\n燃料 x1\n助推 x1\n旗帜 x1§r",
+      "subtitle": "§1§l数据§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§1§l起飞§r§0\n按住 §0§l上§r§0 加满油门, 在平地滑跑约 5 秒, 再按住 §0§l后§r§0 拉起机头.\n\n§1§l降落§r§0\n按住 §0§l下§r§0 收油门, 对准平地平缓滑下, 着地后继续按 §0§l下§r§0 刹车.\n\n§4§l失速会下坠, 别把机头抬得太高§r§0.§r",
+      "subtitle": "§1§l驾驶§r"
+    }
+  ]
+}

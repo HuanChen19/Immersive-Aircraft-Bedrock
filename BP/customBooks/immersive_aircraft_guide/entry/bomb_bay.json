@@ -1,0 +1,28 @@
+{
+  "parent": "weapons",
+  "title": "§1§l炸弹舱§r",
+  "icon": "textures/items/immersive_aircraft/bomb_bay",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:bomb_bay",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0向下投掷小型 TNT.\n\n§0§l射速§r§0: 每秒 1 发\n§0§l弹药§r§0: 1 个 TNT 5 发\n\n默认 §0§l不破坏方块§r§0.\n§4§l停在地面时别投弹, 会炸到自己§r§0.§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:bomb_bay",
+      "recipeShapeId": "immersive_aircraft:bomb_bay"
+    }
+  ]
+}

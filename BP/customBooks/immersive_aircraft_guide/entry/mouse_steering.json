@@ -1,0 +1,17 @@
+{
+  "parent": "controls",
+  "title": "§1§l鼠标转向§r",
+  "icon": "textures/ui/immersive_aircraft/touch/mouse_default",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l看哪飞哪§r§0\n默认开启. 准星移到画面上方, 载具会自动转向你看的方向.\n\n飞机同时控制偏航与俯仰, 飞艇与固定旋翼机只控制偏航. §4§l着地时不控制俯仰§r§0.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l`§r§0: 开关鼠标转向\n§0§lC§r§0: 按住可以四处张望, 航向不变, 松开后视线转回\n\n按方向键时, §0§l手动操作优先§r§0.\n\n§8四轴飞行器没有这项功能.§r§0§r",
+      "subtitle": "§1§l操作§r"
+    }
+  ]
+}

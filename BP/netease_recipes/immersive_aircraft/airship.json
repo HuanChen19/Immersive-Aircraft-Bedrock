@@ -1,0 +1,36 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:airship"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SSS",
+            "SSS",
+            "HHE"
+        ],
+        "key": {
+            "E": {
+                "item": "immersive_aircraft:engine"
+            },
+            "H": {
+                "item": "immersive_aircraft:hull"
+            },
+            "S": {
+                "item": "immersive_aircraft:sail"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:airship",
+            "count": 1
+        }
+    }
+}

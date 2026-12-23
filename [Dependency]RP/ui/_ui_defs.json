@@ -1,0 +1,16 @@
+{
+  "ui_defs": [
+    "ui/immersive_aircraft/touch_controls.json",
+    "ui/immersive_aircraft/vehicle_screen.json",
+    "ui/immersive_aircraft/scope.json",
+    "ui/immersive_aircraft/vehicle_hud.json",
+    "ui/immersive_aircraft/flight_hud.json",
+    "ui/immersive_aircraft/mouse_flight.json",
+    "ui/immersive_aircraft/ore_ui/common.json",
+    "ui/immersive_aircraft/ore_ui/extras.json",
+    "ui/immersive_aircraft/custom_control.json",
+    "ui/immersive_aircraft/settings/screen.json",
+    "ui/immersive_aircraft/settings/layout.json",
+    "ui/immersive_aircraft/settings/pages.json"
+  ]
+}

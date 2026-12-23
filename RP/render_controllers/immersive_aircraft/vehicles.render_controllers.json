@@ -1,0 +1,387 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.immersive_aircraft.vehicle": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "banners": false
+                },
+                {
+                    "banner_0": false
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.airship": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "cube": "Material.one_sided"
+                },
+                {
+                    "cube__1": "Material.one_sided"
+                },
+                {
+                    "cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "colored": false
+                },
+                {
+                    "banners": false
+                },
+                {
+                    "banner_0": false
+                },
+                {
+                    "flag_front": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag_small": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag__1": "query.distance_from_camera >= 32"
+                },
+                {
+                    "uncolored": "query.mod.immersive_aircraft_body_color < 0"
+                },
+                {
+                    "flag": "query.distance_from_camera < 32"
+                },
+                {
+                    "flag_small__1": "query.distance_from_camera < 32"
+                },
+                {
+                    "flag_front__1": "query.distance_from_camera < 32"
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.cargo_airship": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "cube": "Material.one_sided"
+                },
+                {
+                    "cube__1": "Material.one_sided"
+                },
+                {
+                    "cube__2": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "colored": false
+                },
+                {
+                    "banners": false
+                },
+                {
+                    "banner_0": false
+                },
+                {
+                    "flag_front__1": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag_small__1": "query.distance_from_camera >= 32"
+                },
+                {
+                    "flag__1": "query.distance_from_camera >= 32"
+                },
+                {
+                    "uncolored": "query.mod.immersive_aircraft_body_color < 0"
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.warship": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "pin__1": "Material.one_sided"
+                },
+                {
+                    "pin__2": "Material.one_sided"
+                },
+                {
+                    "pin__3": "Material.one_sided"
+                },
+                {
+                    "pin": "Material.one_sided"
+                },
+                {
+                    "pin__5": "Material.one_sided"
+                },
+                {
+                    "bottom_joint": "Material.one_sided"
+                },
+                {
+                    "left_cocking_stirrup": "Material.one_sided"
+                },
+                {
+                    "right_cocking_stirrup": "Material.one_sided"
+                },
+                {
+                    "z_head__1": "Material.one_sided"
+                },
+                {
+                    "z_feathers__1": "Material.one_sided"
+                },
+                {
+                    "left_mid_limb": "Material.one_sided"
+                },
+                {
+                    "left_tip_limb": "Material.one_sided"
+                },
+                {
+                    "string__1": "Material.one_sided"
+                },
+                {
+                    "right_mid_limb": "Material.one_sided"
+                },
+                {
+                    "right_tip_limb": "Material.one_sided"
+                },
+                {
+                    "string": "Material.one_sided"
+                },
+                {
+                    "right_board": "Material.one_sided"
+                },
+                {
+                    "z_head__2": "Material.one_sided"
+                },
+                {
+                    "z_feathers__2": "Material.one_sided"
+                },
+                {
+                    "z_head": "Material.one_sided"
+                },
+                {
+                    "z_feathers": "Material.one_sided"
+                },
+                {
+                    "shaft__5": "Material.one_sided"
+                },
+                {
+                    "x_head__5": "Material.one_sided"
+                },
+                {
+                    "z_head__5": "Material.one_sided"
+                },
+                {
+                    "z_feathers__5": "Material.one_sided"
+                },
+                {
+                    "x_feathers__5": "Material.one_sided"
+                },
+                {
+                    "lock__1": "Material.one_sided"
+                },
+                {
+                    "lock__2": "Material.one_sided"
+                },
+                {
+                    "lock": "Material.one_sided"
+                },
+                {
+                    "lock__3": "Material.one_sided"
+                },
+                {
+                    "nose_adapter_tray": "Material.one_sided"
+                },
+                {
+                    "tail_runner_board": "Material.one_sided"
+                },
+                {
+                    "x_head__1": "Material.one_sided"
+                },
+                {
+                    "x_feathers__1": "Material.one_sided"
+                },
+                {
+                    "left_board": "Material.one_sided"
+                },
+                {
+                    "nose_board": "Material.one_sided"
+                },
+                {
+                    "left_nose_plate": "Material.one_sided"
+                },
+                {
+                    "right_nose_plate": "Material.one_sided"
+                },
+                {
+                    "x_head__2": "Material.one_sided"
+                },
+                {
+                    "x_feathers__2": "Material.one_sided"
+                },
+                {
+                    "x_head__3": "Material.one_sided"
+                },
+                {
+                    "z_head__3": "Material.one_sided"
+                },
+                {
+                    "z_feathers__3": "Material.one_sided"
+                },
+                {
+                    "x_feathers__3": "Material.one_sided"
+                },
+                {
+                    "x_head__4": "Material.one_sided"
+                },
+                {
+                    "z_head__4": "Material.one_sided"
+                },
+                {
+                    "z_feathers__4": "Material.one_sided"
+                },
+                {
+                    "x_feathers__4": "Material.one_sided"
+                },
+                {
+                    "x_head": "Material.one_sided"
+                },
+                {
+                    "x_feathers": "Material.one_sided"
+                },
+                {
+                    "nose_adapter_tray__1": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "centre_balloon_colored": false
+                },
+                {
+                    "left_balloon_colored": false
+                },
+                {
+                    "right_balloon_colored": false
+                },
+                {
+                    "centre_balloon_uncolored": "query.mod.immersive_aircraft_body_color < 0"
+                },
+                {
+                    "left_balloon_uncolored": "query.mod.immersive_aircraft_body_color < 0"
+                },
+                {
+                    "right_balloon_uncolored": "query.mod.immersive_aircraft_body_color < 0"
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.gyrodyne": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "cube": "Material.one_sided"
+                },
+                {
+                    "cube__1": "Material.one_sided"
+                },
+                {
+                    "cube__2": "Material.one_sided"
+                },
+                {
+                    "cube__3": "Material.one_sided"
+                },
+                {
+                    "cube__4": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        },
+        "controller.render.immersive_aircraft.quadrocopter": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                },
+                {
+                    "cube": "Material.one_sided"
+                },
+                {
+                    "cube__1": "Material.one_sided"
+                },
+                {
+                    "cube__2": "Material.one_sided"
+                },
+                {
+                    "cube__3": "Material.one_sided"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ],
+            "part_visibility": [
+                {
+                    "*": true
+                },
+                {
+                    "engine_1": "query.mod.immersive_aircraft_engine_frame == 1"
+                },
+                {
+                    "engine_0": "query.mod.immersive_aircraft_engine_frame == 0"
+                }
+            ],
+            "is_hurt_color": {},
+            "on_fire_color": {}
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+  "parent": "vehicles",
+  "title": "§1§l飞艇§r",
+  "icon": "textures/items/immersive_aircraft/airship",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "entityPage",
+      "entity": {
+        "name": "immersive_aircraft:airship",
+        "offset": [
+          0,
+          1
+        ],
+        "molang_dict": {
+          "variable.book_scale": 0.55
+        }
+      },
+      "entitySize": [
+        100,
+        60
+      ],
+      "content": "§0飞得不快, 但驾驶起来很轻松.§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:airship",
+      "recipeShapeId": "immersive_aircraft:airship"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l座位§r§0: 2\n§0§l货舱§r§0: 16 格\n§0§l耐久§r§0: 承受 30 点伤害\n§0§l1 个煤§r§0: 全速 1 分 20 秒\n\n§1§l专用槽位§r§0\n武器 x1\n升级 x3\n燃料 x1\n旗帜 x1\n染料 x1§r",
+      "subtitle": "§1§l数据§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§1§l飞行§r§0\n坐上去引擎就会启动. §0§l上 / 下§r§0 升降, §0§l前 / 后§r§0 进退, §0§l左 / 右§r§0 转向. 松开按键会停在空中.\n\n§4§l燃料耗尽会下坠§r§0, 落进水里能浮起来.\n\n§8可染色, 挂旗帜.§r§0§r",
+      "subtitle": "§1§l驾驶§r"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "namespace": "immersive_aircraft_vehicle_hud",
+
+  "heart": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/icons",
+    "uv": [ 52, 9 ],
+    "uv_size": [ 9, 9 ],
+    "size": [ 9, 9 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      {
+        "fill": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/icons",
+          "uv": [ 0, 0 ],
+          "uv_size": [ 9, 9 ],
+          "size": [ 9, 9 ],
+          "layer": 1,
+          "visible": "$heart_fill_visible"
+        }
+      }
+    ]
+  },
+
+  "heart_row": {
+    "type": "panel",
+    "$heart_fill_visible|default": false,
+    "propagate_alpha": true,
+    "size": [ 81, 9 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      { "heart0@immersive_aircraft_vehicle_hud.heart": { "offset": [ 72, 0 ] } },
+      { "heart1@immersive_aircraft_vehicle_hud.heart": { "offset": [ 64, 0 ] } },
+      { "heart2@immersive_aircraft_vehicle_hud.heart": { "offset": [ 56, 0 ] } },
+      { "heart3@immersive_aircraft_vehicle_hud.heart": { "offset": [ 48, 0 ] } },
+      { "heart4@immersive_aircraft_vehicle_hud.heart": { "offset": [ 40, 0 ] } },
+      { "heart5@immersive_aircraft_vehicle_hud.heart": { "offset": [ 32, 0 ] } },
+      { "heart6@immersive_aircraft_vehicle_hud.heart": { "offset": [ 24, 0 ] } },
+      { "heart7@immersive_aircraft_vehicle_hud.heart": { "offset": [ 16, 0 ] } },
+      { "heart8@immersive_aircraft_vehicle_hud.heart": { "offset": [ 8, 0 ] } },
+      { "heart9@immersive_aircraft_vehicle_hud.heart": { "offset": [ 0, 0 ] } }
+    ]
+  },
+
+  "anchor": {
+    "type": "panel",
+    "size": [ 0, 0 ],
+    "$layout_binding|default": "#hud_visible",
+    "bindings": [
+      { "binding_name": "$layout_binding", "binding_name_override": "#visible", "binding_type": "global" }
+    ]
+  },
+
+  "gauge_layer": {
+    "type": "image",
+    "texture": "textures/ui/immersive_aircraft/power",
+    "uv": [ 0, 72 ],
+    "uv_size": [ 18, 18 ],
+    "size": [ 18, 18 ]
+  },
+
+  "gauge": {
+    "type": "panel",
+    "propagate_alpha": true,
+    "size": [ 18, 18 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      { "engine@immersive_aircraft_vehicle_hud.gauge_layer": { "texture": "textures/ui/immersive_aircraft/engine", "layer": 1 } },
+      { "power@immersive_aircraft_vehicle_hud.gauge_layer": { "layer": 2 } },
+      { "target@immersive_aircraft_vehicle_hud.gauge_layer": { "layer": 3, "alpha": 0.5 } }
+    ]
+  },
+
+  "root": {
+    "type": "panel",
+    "controls": [
+      {
+        "classic@immersive_aircraft_vehicle_hud.anchor": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "$layout_binding": "#hud_visible_centered",
+          "controls": [ { "hearts@immersive_aircraft_vehicle_hud.heart_row": {} } ]
+        }
+      },
+      {
+        "touch@immersive_aircraft_vehicle_hud.anchor": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "$layout_binding": "#hud_visible_centered_touch",
+          "controls": [ { "hearts@immersive_aircraft_vehicle_hud.heart_row": {} } ]
+        }
+      },
+      {
+        "pocket@immersive_aircraft_vehicle_hud.anchor": {
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "$layout_binding": "#hud_visible_not_centered",
+          "controls": [ { "hearts@immersive_aircraft_vehicle_hud.heart_row": {} } ]
+        }
+      },
+      {
+        "gauge_anchor": {
+          "type": "panel",
+          "size": [ 0, 0 ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "controls": [ { "gauge@immersive_aircraft_vehicle_hud.gauge": { "visible": false } } ]
+        }
+      },
+      { "canvas@immersive_aircraft_flight_hud.canvas": {} }
+    ],
+    "bindings": [
+      { "binding_name": "#hud_visible", "binding_name_override": "#visible", "binding_type": "global" },
+      { "binding_name": "#hud_alpha", "binding_name_override": "#alpha", "binding_type": "global" },
+      { "binding_name": "#hud_propagate_alpha", "binding_name_override": "#propagateAlpha", "binding_type": "global" }
+    ]
+  },
+
+  "main": {
+    "type": "screen",
+    "is_showing_menu": false,
+    "absorbs_input": false,
+    "controls": [
+      { "root@immersive_aircraft_vehicle_hud.root": {} }
+    ]
+  }
+}

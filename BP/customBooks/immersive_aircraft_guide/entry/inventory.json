@@ -1,0 +1,17 @@
+{
+  "parent": "mechanics",
+  "title": "§1§l载具物品栏§r",
+  "icon": "textures/blocks/chest_front",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l打开§r§0\n§0§l骑乘时§r§0: 按物品栏键\n§0§l在旁边§r§0: 载具完好且驾驶座没人时, 潜行并交互\n\n离开 8 格会自动关闭. 同一架载具同时只能一人查看.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l燃料槽§r§0: 可燃物, 桶装熔岩\n§0§l武器槽§r§0: 本模组的武器\n§0§l升级槽§r§0: 每种升级限一个\n§0§l助推槽§r§0: 烟花火箭\n§0§l旗帜 / 染料槽§r§0: 外观\n\n§4§l放入物品请拖放§r§0, Shift 点击只能取出.§r",
+      "subtitle": "§1§l槽位§r"
+    }
+  ]
+}

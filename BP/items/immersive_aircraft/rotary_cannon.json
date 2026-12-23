@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:rotary_cannon",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "旋转炮\n§r§7飞机武器\n§r§7§o使用火药作为弹药的速射炮。"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:rotary_cannon"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:weapons"
+                ]
+            }
+        }
+    }
+}

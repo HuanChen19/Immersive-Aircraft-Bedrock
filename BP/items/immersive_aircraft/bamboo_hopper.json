@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:bamboo_hopper",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "竹制浮筒飞机\n§r§7§o体型敦实的飞机，限载三人，带浮筒，能够安\n§r§7§o全降落在水上。"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:bamboo_hopper"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:aircraft"
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.immersive_aircraft.passenger_tilt": {
+            "loop": true,
+            "bones": {
+                "root": {
+                    "rotation": [
+                        "t.h = math.abs(query.target_y_rotation) <= 50 ? query.target_y_rotation : math.mod(query.head_y_rotation(0) - math.lerprotate(query.mod.immersive_aircraft_tilt_yaw_prev, query.mod.immersive_aircraft_tilt_yaw, query.mod.immersive_aircraft_tilt_alpha) + 900, 360) - 180; t.y = t.h - query.target_y_rotation; t.x = math.lerprotate(query.mod.immersive_aircraft_tilt_pitch_prev, query.mod.immersive_aircraft_tilt_pitch, query.mod.immersive_aircraft_tilt_alpha); t.z = math.lerprotate(query.mod.immersive_aircraft_tilt_roll_prev, query.mod.immersive_aircraft_tilt_roll, query.mod.immersive_aircraft_tilt_alpha); return math.atan2(math.sin(t.y) * math.sin(t.z) + math.cos(t.y) * math.sin(t.x) * math.cos(t.z), math.cos(t.y) * math.cos(t.x));",
+                        "t.h = math.abs(query.target_y_rotation) <= 50 ? query.target_y_rotation : math.mod(query.head_y_rotation(0) - math.lerprotate(query.mod.immersive_aircraft_tilt_yaw_prev, query.mod.immersive_aircraft_tilt_yaw, query.mod.immersive_aircraft_tilt_alpha) + 900, 360) - 180; t.y = t.h - query.target_y_rotation; t.x = math.lerprotate(query.mod.immersive_aircraft_tilt_pitch_prev, query.mod.immersive_aircraft_tilt_pitch, query.mod.immersive_aircraft_tilt_alpha); t.z = math.lerprotate(query.mod.immersive_aircraft_tilt_roll_prev, query.mod.immersive_aircraft_tilt_roll, query.mod.immersive_aircraft_tilt_alpha); return -math.asin(math.clamp(math.sin(t.y) * math.cos(t.z) - math.cos(t.y) * math.sin(t.x) * math.sin(t.z), -1, 1));",
+                        "t.h = math.abs(query.target_y_rotation) <= 50 ? query.target_y_rotation : math.mod(query.head_y_rotation(0) - math.lerprotate(query.mod.immersive_aircraft_tilt_yaw_prev, query.mod.immersive_aircraft_tilt_yaw, query.mod.immersive_aircraft_tilt_alpha) + 900, 360) - 180; t.y = t.h - query.target_y_rotation; t.x = math.lerprotate(query.mod.immersive_aircraft_tilt_pitch_prev, query.mod.immersive_aircraft_tilt_pitch, query.mod.immersive_aircraft_tilt_alpha); t.z = math.lerprotate(query.mod.immersive_aircraft_tilt_roll_prev, query.mod.immersive_aircraft_tilt_roll, query.mod.immersive_aircraft_tilt_alpha); return -math.atan2(math.cos(t.x) * math.sin(t.z), math.cos(t.y) * math.cos(t.z) + math.sin(t.y) * math.sin(t.x) * math.sin(t.z));"
+                    ]
+                },
+                "head": {
+                    "rotation": [
+                        0,
+                        "t.h = math.abs(query.target_y_rotation) <= 50 ? query.target_y_rotation : math.mod(query.head_y_rotation(0) - math.lerprotate(query.mod.immersive_aircraft_tilt_yaw_prev, query.mod.immersive_aircraft_tilt_yaw, query.mod.immersive_aircraft_tilt_alpha) + 900, 360) - 180; return math.clamp(t.h, -85, 85) - t.h;",
+                        0
+                    ]
+                }
+            }
+        }
+    }
+}

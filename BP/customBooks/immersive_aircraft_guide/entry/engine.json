@@ -1,0 +1,28 @@
+{
+  "parent": "parts",
+  "title": "§1§l发动机§r",
+  "icon": "textures/items/immersive_aircraft/engine",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:engine",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0载具的动力来源, 由锅炉, 活塞等组成.\n\n§1§l用于合成§r§0\n飞艇, 竹制浮筒飞机, 双翼机, 经济型发动机, 下界发动机, 四轴飞行器, 战斗飞艇§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:engine",
+      "recipeShapeId": "immersive_aircraft:engine"
+    }
+  ]
+}

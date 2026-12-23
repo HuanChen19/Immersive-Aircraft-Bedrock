@@ -1,0 +1,12 @@
+{
+  "parent": "settings",
+  "title": "§1§l自定义控件§r",
+  "icon": "textures/ui/immersive_aircraft/touch/down_default",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0在设置页的 §0§l视频§r§0 里启用, 可以直接在画面上拖动:\n\n触屏按钮\n载具耐久与引擎表\n仪表盘与简化读数\n\n还能调整透明度, 触屏按钮可以改大小或隐藏.\n\n§8经典与口袋界面各存一套.§r§0§r"
+    }
+  ]
+}

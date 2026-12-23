@@ -1,0 +1,327 @@
+{
+  "namespace": "immersive_aircraft_custom_control",
+
+  "main": {
+    "type": "screen",
+    "is_showing_menu": true,
+    "is_modal": true,
+    "absorbs_input": true,
+    "render_game_behind": true,
+    "force_render_below": true,
+    "render_only_when_topmost": false,
+    "should_steal_mouse": true,
+    "$screen_content": "immersive_aircraft_custom_control.content",
+    "$additional_screen_content": "common.empty_panel",
+    "button_mappings": [
+      { "from_button_id": "button.menu_cancel", "to_button_id": "#immersive_aircraft_custom_control.back", "mapping_type": "global" },
+      { "from_button_id": "button.controller_back", "to_button_id": "#immersive_aircraft_custom_control.back", "mapping_type": "global" }
+    ],
+    "controls": [
+      {
+        "outside": {
+          "type": "button",
+          "size": [ "100%", "100%" ],
+          "sound_name": "",
+          "button_mappings": [
+            { "from_button_id": "button.menu_select", "to_button_id": "#immersive_aircraft_custom_control.action", "mapping_type": "pressed" }
+          ],
+          "layer": 0
+        }
+      },
+      { "canvas@immersive_aircraft_flight_hud.canvas": { "layer": 1 } },
+      {
+        "targets": {
+          "type": "panel",
+          "size": [ "100%", "100%" ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "layer": 15000,
+          "controls": [
+            { "target_dials@immersive_aircraft_custom_control.target": { "layer": 1 } },
+            { "target_mini@immersive_aircraft_custom_control.target": { "layer": 41 } },
+            { "target_up@immersive_aircraft_custom_control.touch_target": { "$preview_texture": "textures/ui/immersive_aircraft/touch/up_default" } },
+            { "target_down@immersive_aircraft_custom_control.touch_target": { "$preview_texture": "textures/ui/immersive_aircraft/touch/down_default" } },
+            { "target_fire@immersive_aircraft_custom_control.touch_target": { "$preview_texture": "textures/ui/immersive_aircraft/touch/fire_default" } },
+            { "target_boost@immersive_aircraft_custom_control.touch_target": { "$preview_texture": "textures/ui/immersive_aircraft/touch/boost_default" } },
+            { "target_seat@immersive_aircraft_custom_control.touch_target": { "$preview_texture": "textures/ui/immersive_aircraft/touch/seat_default" } },
+            { "target_mouse@immersive_aircraft_custom_control.touch_target": { "$preview_texture": "textures/ui/immersive_aircraft/touch/mouse_default" } },
+            {
+              "target_health@immersive_aircraft_custom_control.target": {
+                "$target_content": "immersive_aircraft_vehicle_hud.heart_row",
+                "$heart_fill_visible": true,
+                "layer": 121
+              }
+            },
+            { "target_gauge@immersive_aircraft_custom_control.target": { "$target_content": "immersive_aircraft_vehicle_hud.gauge", "layer": 161 } }
+          ]
+        }
+      },
+      { "safezone@common.safezone_outer_matrix": { "layer": 16000 } }
+    ]
+  },
+
+  "target": {
+    "type": "panel",
+    "$target_content|default": "common.empty_panel",
+    "size": [ 1, 1 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      { "content@$target_content": { "layer": 1 } },
+      { "selection@immersive_aircraft_custom_control.frame": { "color": [ 0.75, 0.77, 0.78 ], "offset": [ -1, -1 ], "visible": false, "layer": 20 } },
+      {
+        "drag": {
+          "type": "button",
+          "size": [ 1, 1 ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "always_handle_pointer": true,
+          "is_handle_button_move_event": true,
+          "sound_name": "",
+          "button_mappings": [],
+          "default_control": "default",
+          "hover_control": "hover",
+          "pressed_control": "pressed",
+          "layer": 30,
+          "controls": [
+            { "default": { "type": "panel" } },
+            { "hover": { "type": "panel" } },
+            { "pressed": { "type": "panel" } }
+          ]
+        }
+      }
+    ]
+  },
+
+  "touch_target@immersive_aircraft_custom_control.target": {
+    "$target_content": "immersive_aircraft_custom_control.touch_preview",
+    "layer": 81
+  },
+
+  "touch_preview@immersive_aircraft_touch.touch_image": {
+    "texture": "$preview_texture",
+    "controls": [
+      {
+        "hidden_mark": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/white",
+          "color": [ 0, 0, 0 ],
+          "alpha": 0.6,
+          "keep_ratio": false,
+          "size": [ 30, 13 ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "visible": false,
+          "layer": 2,
+          "controls": [
+            {
+              "caption@immersive_aircraft_custom_control.caption": {
+                "texture": "textures/ui/immersive_aircraft/ore_ui/settings/text/editor_hidden",
+                "size": [ 26, 11 ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "caption": {
+    "type": "image",
+    "nineslice_size": 0,
+    "bilinear": true,
+    "pixel_perfect": true,
+    "keep_ratio": true,
+    "fill": false,
+    "layer": 1
+  },
+
+  "frame": {
+    "type": "image",
+    "texture": "textures/ui/focus_border_white",
+    "nineslice_size": 1,
+    "keep_ratio": false,
+    "size": [ 1, 1 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left"
+  },
+
+  "content": {
+    "type": "panel",
+    "size": [ "100%", "100%" ],
+    "controls": [
+      {
+        "hint": {
+          "type": "label",
+          "text": "#text",
+          "localize": false,
+          "shadow": true,
+          "text_alignment": "center",
+          "size": [ "100%", 12 ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [ 0, 38 ],
+          "layer": 50,
+          "bindings": [ { "binding_type": "global", "binding_name": "#immersive_aircraft_custom_control.hint", "binding_name_override": "#text", "binding_condition": "always" } ]
+        }
+      },
+      {
+        "toolbar": {
+          "type": "image",
+          "texture": "textures/ui/immersive_aircraft/ore_ui/settings/controls/row",
+          "nineslice_size": [ 1, 1, 1, 1 ],
+          "size": [ 252, 34 ],
+          "max_size": [ "100%", 104 ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "layer": 60,
+          "controls": [
+            { "outline@immersive_aircraft_custom_control.frame": { "color": [ 0, 0, 0 ], "size": [ 252, 34 ], "layer": 100 } },
+            {
+              "actions@immersive_aircraft_custom_control.toolbar_row": {
+                "$row_visible": "#immersive_aircraft_custom_control.unselected",
+                "controls": [
+                  { "reset@immersive_aircraft_custom_control.half_button": { "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/text/editor_reset", "$button_image_size": [ 42, 11 ], "offset": [ 3, 3 ] } },
+                  { "done@immersive_aircraft_custom_control.half_button": { "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/text/editor_done", "$button_image_size": [ 18, 11 ], "offset": [ "50% + 2px", 3 ] } }
+                ]
+              }
+            },
+            {
+              "properties@immersive_aircraft_custom_control.toolbar_row": {
+                "$row_visible": "#immersive_aircraft_custom_control.selected",
+                "controls": [
+                  { "opacity@immersive_aircraft_custom_control.toolbar_button": { "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/text/editor_opacity", "$button_image_size": [ 26, 11 ], "size": [ "33% - 4px", 28 ], "offset": [ 3, 3 ] } },
+                  { "scale@immersive_aircraft_custom_control.touch_only_button": { "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/text/editor_scale", "$button_image_size": [ 18, 11 ], "offset": [ "33% + 3px", 3 ] } },
+                  { "hide@immersive_aircraft_custom_control.hidden_button": { "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/text/editor_hide", "$button_visible": "#immersive_aircraft_custom_control.shown" } },
+                  { "show@immersive_aircraft_custom_control.hidden_button": { "$button_image": "textures/ui/immersive_aircraft/ore_ui/settings/text/editor_show", "$button_visible": "#immersive_aircraft_custom_control.hidden" } }
+                ]
+              }
+            },
+            {
+              "options@immersive_aircraft_custom_control.toolbar_row": {
+                "$row_visible": "#immersive_aircraft_custom_control.options",
+                "size": [ "100%", 36 ],
+                "offset": [ 0, 34 ],
+                "controls": [
+                  {
+                    "slider@immersive_aircraft_ore_common.slider": {
+                      "$slider_name": "#immersive_aircraft_custom_control.slider_changed",
+                      "$slider_steps": 100,
+                      "$slider_steps_binding_type": "global",
+                      "$slider_steps_binding_name": "#immersive_aircraft_custom_control.slider_steps",
+                      "$slider_steps_binding_condition": "always",
+                      "$slider_value_binding_name": "#immersive_aircraft_custom_control.slider_value",
+                      "$slider_enabled_binding_type": "none",
+                      "size": [ "100% - 48px", 8 ],
+                      "anchor_from": "bottom_left",
+                      "anchor_to": "bottom_left",
+                      "offset": [ 10, -10 ]
+                    }
+                  },
+                  {
+                    "value": {
+                      "type": "label",
+                      "text": "#text",
+                      "localize": false,
+                      "shadow": false,
+                      "font_type": "default",
+                      "font_scale_factor": 0.8,
+                      "text_alignment": "left",
+                      "size": [ "100% - 48px", 12 ],
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [ 10, 4 ],
+                      "bindings": [ { "binding_type": "global", "binding_name": "#immersive_aircraft_custom_control.slider_text", "binding_name_override": "#text", "binding_condition": "always" } ]
+                    }
+                  },
+                  { "reset_option@immersive_aircraft_custom_control.reset_icon": {} }
+                ]
+              }
+            },
+            {
+              "movement@immersive_aircraft_custom_control.toolbar_row": {
+                "$row_visible": "#immersive_aircraft_custom_control.selected",
+                "offset": [ 0, 34 ],
+                "controls": [
+                  { "up@immersive_aircraft_custom_control.move_button": { "offset": [ 3, 3 ] } },
+                  { "down@immersive_aircraft_custom_control.move_button": { "offset": [ "25% + 2px", 3 ] } },
+                  { "left@immersive_aircraft_custom_control.move_button": { "offset": [ "50% + 1px", 3 ] } },
+                  { "right@immersive_aircraft_custom_control.move_button": { "offset": [ "75%", 3 ] } }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "toolbar_row": {
+    "type": "panel",
+    "size": [ "100%", 34 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "bindings": [ { "binding_type": "global", "binding_name": "$row_visible", "binding_name_override": "#visible", "binding_condition": "always" } ]
+  },
+
+  "toolbar_button@immersive_aircraft_ore_common.button": {
+    "$button_action": "#immersive_aircraft_custom_control.action",
+    "$button_use_image": true,
+    "anchor_from": "top_left",
+    "anchor_to": "top_left"
+  },
+
+  "half_button@immersive_aircraft_custom_control.toolbar_button": {
+    "size": [ "50% - 5px", 28 ]
+  },
+
+  "touch_only_button@immersive_aircraft_custom_control.toolbar_button": {
+    "size": [ "33% - 4px", 28 ],
+    "enabled": "#enabled",
+    "focus_enabled": "#enabled",
+    "property_bag": { "#enabled": true },
+    "bindings": [ { "binding_type": "global", "binding_name": "#immersive_aircraft_custom_control.touch_selected", "binding_name_override": "#enabled", "binding_condition": "always" } ]
+  },
+
+  "hidden_button@immersive_aircraft_custom_control.touch_only_button": {
+    "$button_image_size": [ 18, 11 ],
+    "size": [ "34% - 6px", 28 ],
+    "offset": [ "66% + 3px", 3 ],
+    "bindings": [
+      { "binding_type": "global", "binding_name": "#immersive_aircraft_custom_control.touch_selected", "binding_name_override": "#enabled", "binding_condition": "always" },
+      { "binding_type": "global", "binding_name": "$button_visible", "binding_name_override": "#visible", "binding_condition": "always" }
+    ]
+  },
+
+  "move_button@immersive_aircraft_ore_common.primary": {
+    "$button_action": "#immersive_aircraft_custom_control.move",
+    "$button_use_image": true,
+    "$button_image": "textures/ui/chat_down_arrow",
+    "$button_image_size": [ 8, 8 ],
+    "size": [ "25% - 3px", 28 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left"
+  },
+
+  "reset_icon": {
+    "type": "button",
+    "size": [ 26, 26 ],
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "offset": [ -4, 4 ],
+    "layer": 8,
+    "sound_name": "random.click",
+    "default_control": "default",
+    "hover_control": "hover",
+    "pressed_control": "pressed",
+    "button_mappings": [
+      { "from_button_id": "button.menu_select", "to_button_id": "#immersive_aircraft_custom_control.action", "mapping_type": "pressed" },
+      { "from_button_id": "button.menu_ok", "to_button_id": "#immersive_aircraft_custom_control.action", "mapping_type": "focused" }
+    ],
+    "controls": [
+      { "default": { "type": "image", "texture": "textures/ui/wysiwyg_reset", "size": [ 12, 12 ] } },
+      { "hover": { "type": "image", "texture": "textures/ui/wysiwyg_reset", "size": [ 12, 12 ] } },
+      { "pressed": { "type": "image", "texture": "textures/ui/wysiwyg_reset", "size": [ 12, 12 ], "alpha": 0.65 } }
+    ]
+  }
+}

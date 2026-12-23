@@ -1,0 +1,94 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.immersive_aircraft.bullet": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.default"
+            ]
+        },
+        "controller.render.immersive_aircraft.tiny_tnt_side": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.side"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "side": true
+                }
+            ],
+            "overlay_color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": "math.mod(math.floor(query.mark_variant / 5), 2) == 0 ? 0.753 : 0.0"
+            },
+            "is_hurt_color": {}
+        },
+        "controller.render.immersive_aircraft.tiny_tnt_top": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.top"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "top": true
+                }
+            ],
+            "overlay_color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": "math.mod(math.floor(query.mark_variant / 5), 2) == 0 ? 0.753 : 0.0"
+            },
+            "is_hurt_color": {}
+        },
+        "controller.render.immersive_aircraft.tiny_tnt_bottom": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Texture.bottom"
+            ],
+            "part_visibility": [
+                {
+                    "*": false
+                },
+                {
+                    "bottom": true
+                }
+            ],
+            "overlay_color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": "math.mod(math.floor(query.mark_variant / 5), 2) == 0 ? 0.753 : 0.0"
+            },
+            "is_hurt_color": {}
+        }
+    }
+}

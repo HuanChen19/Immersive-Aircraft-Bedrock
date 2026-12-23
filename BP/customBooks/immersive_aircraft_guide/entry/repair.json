@@ -1,0 +1,17 @@
+{
+  "parent": "mechanics",
+  "title": "§1§l受损与修理§r",
+  "icon": "textures/items/iron_ingot",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0快捷栏上方的一排图标是 §0§l载具耐久§r§0, 口袋界面在右上角.\n\n攻击, 爆炸, 火焰, 岩浆和碰撞都会造成损伤. 受损后外观变暗, 冒出烟和火苗.§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0对载具 §0§l潜行并交互§r§0, 每次修复 §0§l2.5％§r§0, 消耗少量饱食度, 不需要材料.\n\n受损的载具也能坐上去.\n\n§4§l没修满前, 潜行交互只会修理§r§0, 修满后才打开物品栏.§r",
+      "subtitle": "§1§l修理§r"
+    }
+  ]
+}

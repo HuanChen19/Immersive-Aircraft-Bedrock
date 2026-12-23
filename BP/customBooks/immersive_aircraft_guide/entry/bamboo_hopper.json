@@ -1,0 +1,42 @@
+{
+  "parent": "vehicles",
+  "title": "§1§l竹制浮筒飞机§r",
+  "icon": "textures/items/immersive_aircraft/bamboo_hopper",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "entityPage",
+      "entity": {
+        "name": "immersive_aircraft:bamboo_hopper",
+        "offset": [
+          0,
+          -2
+        ],
+        "molang_dict": {
+          "variable.book_scale": 0.24
+        }
+      },
+      "entitySize": [
+        100,
+        60
+      ],
+      "content": "§0敦实的三座飞机, 浮筒能在水上起降.§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:bamboo_hopper",
+      "recipeShapeId": "immersive_aircraft:bamboo_hopper"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l座位§r§0: 3\n§0§l货舱§r§0: 16 格\n§0§l耐久§r§0: 承受 30 点伤害\n§0§l1 个煤§r§0: 全速 53 秒\n\n§1§l专用槽位§r§0\n武器 x2\n升级 x4\n燃料 x1\n助推 x1§r",
+      "subtitle": "§1§l数据§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§1§l起降§r§0\n操控同双翼机, 平地和水面都能滑跑.\n\n水面阻力大, §4§l要拉起机头才能离水§r§0. 池塘太小会撞岸, 请找开阔的水面.\n\n§8每个炮口各自消耗弹药.§r§0§r",
+      "subtitle": "§1§l驾驶§r"
+    }
+  ]
+}

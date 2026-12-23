@@ -1,0 +1,31 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:airship",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "飞艇\n§r§7§o飞艇可能飞得不快，但驾驶起来很轻松。"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:airship",
+                    "dyed": "immersive_aircraft:airship_dyed"
+                }
+            },
+            "minecraft:dyeable": {
+                "default_color": "#ECC88C"
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:aircraft"
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.immersive_aircraft.tiny_tnt.fuse": {
+            "loop": true,
+            "bones": {
+                "side": {
+                    "scale": "variable.fuse_scale"
+                },
+                "top": {
+                    "scale": "variable.fuse_scale"
+                },
+                "bottom": {
+                    "scale": "variable.fuse_scale"
+                }
+            }
+        }
+    }
+}

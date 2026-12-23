@@ -1,0 +1,6 @@
+{
+  "title": "§1§l武器§r",
+  "content": "§0四种可以安装的武器, 与战斗飞艇的内置炮塔.\n\n§4§l货运飞船没有武器槽§r§0.§r",
+  "icon": "textures/items/immersive_aircraft/rotary_cannon",
+  "sortnum": 3
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "parts",
+  "title": "§1§l风帆§r",
+  "icon": "textures/items/immersive_aircraft/sail",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:sail",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0飞艇的气囊与机翼蒙布.\n\n§1§l用于合成§r§0\n飞艇, 固定旋翼机, 战斗飞艇§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:sail",
+      "recipeShapeId": "immersive_aircraft:sail"
+    }
+  ]
+}

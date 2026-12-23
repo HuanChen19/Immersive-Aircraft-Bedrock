@@ -1,0 +1,33 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:hull"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "LLL",
+            "III",
+            "LLL"
+        ],
+        "key": {
+            "I": {
+                "item": "minecraft:iron_ingot"
+            },
+            "L": {
+                "tag": "minecraft:logs"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:hull",
+            "count": 1
+        }
+    }
+}

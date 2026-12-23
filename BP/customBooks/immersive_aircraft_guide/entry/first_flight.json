@@ -1,0 +1,17 @@
+{
+  "parent": "start",
+  "title": "§1§l第一架飞机§r",
+  "icon": "textures/items/immersive_aircraft/biplane",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§1§l从铁锭开始§r§0\n拿到 §0§l铁锭§r§0 后, 工作台的配方书解锁全部配方.\n\n先做 §0§l机身§r§0, §0§l发动机§r§0, §0§l螺旋桨§r§0 等部件, 再合成载具.\n\n§8每件物品的配方都在对应章节里.§r§0§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0§0§l1.§r§0 手持载具, 对地面使用.\n§0§l2.§r§0 潜行并交互, 打开物品栏.\n§0§l3.§r§0 在 §0§l燃料槽§r§0 放入煤等燃料.\n§0§l4.§r§0 不潜行, 交互坐上驾驶座.\n§0§l5.§r§0 按操作目录的说明起飞.\n\n§4§l新手建议先开飞艇§r§0, 它能停在空中.§r",
+      "subtitle": "§1§l起飞五步§r"
+    }
+  ]
+}

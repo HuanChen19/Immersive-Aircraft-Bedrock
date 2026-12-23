@@ -1,0 +1,80 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.immersive_aircraft.gyrodyne": {
+            "loop": true,
+            "bones": {
+                "vehicle_pitch": {
+                    "rotation": [
+                        "variable.vehicle_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "vehicle_roll": {
+                    "rotation": [
+                        "variable.wind_z",
+                        0,
+                        "-variable.vehicle_roll"
+                    ]
+                },
+                "vehicle_sway": {
+                    "rotation": [
+                        "variable.wobble",
+                        0,
+                        "-variable.wind_x"
+                    ]
+                },
+                "controller": {
+                    "rotation": [
+                        "variable.pressing_interpolated_z * 30",
+                        0,
+                        "-(-variable.pressing_interpolated_x * 25)"
+                    ]
+                },
+                "propeller": {
+                    "rotation": [
+                        0,
+                        "-(variable.engine_rotation * 100)",
+                        0
+                    ]
+                },
+                "controller_2": {
+                    "rotation": [
+                        "variable.pressing_interpolated_y * 20",
+                        0,
+                        0
+                    ]
+                },
+                "wings": {
+                    "rotation": [
+                        "variable.wings_x",
+                        0,
+                        "-variable.wings_z"
+                    ]
+                },
+                "w0m0_yaw": {
+                    "rotation": [
+                        0,
+                        "-(-variable.w0_0_yaw)",
+                        0
+                    ]
+                },
+                "w0m0_pitch": {
+                    "rotation": [
+                        "variable.w0_0_pitch",
+                        0,
+                        0
+                    ]
+                },
+                "w0m0_roll": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-(-variable.w0_0_roll)"
+                    ]
+                }
+            }
+        }
+    }
+}

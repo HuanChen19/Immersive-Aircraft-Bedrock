@@ -1,0 +1,95 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "immersive_aircraft:bamboo_hopper",
+            "materials": {
+                "default": "entity_alphatest",
+                "one_sided": "entity_alphatest_one_sided",
+                "tint": "immersive_aircraft_tint",
+                "tint_one_sided": "immersive_aircraft_tint_one_sided"
+            },
+            "textures": {
+                "default": "textures/entity/immersive_aircraft/bamboo_hopper",
+                "rotary_cannon": "textures/entity/immersive_aircraft/rotary_cannon",
+                "heavy_crossbow": "textures/entity/immersive_aircraft/heavy_crossbow",
+                "telescope": "textures/entity/immersive_aircraft/telescope",
+                "bomb_bay": "textures/entity/immersive_aircraft/bomb_bay"
+            },
+            "geometry": {
+                "default": "geometry.immersive_aircraft.bamboo_hopper",
+                "w0_rotary_cannon": "geometry.immersive_aircraft.bamboo_hopper.w0_rotary_cannon",
+                "w0_heavy_crossbow": "geometry.immersive_aircraft.bamboo_hopper.w0_heavy_crossbow",
+                "w0_telescope": "geometry.immersive_aircraft.bamboo_hopper.w0_telescope",
+                "w0_bomb_bay": "geometry.immersive_aircraft.bamboo_hopper.w0_bomb_bay",
+                "w1_rotary_cannon": "geometry.immersive_aircraft.bamboo_hopper.w1_rotary_cannon",
+                "w1_heavy_crossbow": "geometry.immersive_aircraft.bamboo_hopper.w1_heavy_crossbow",
+                "w1_telescope": "geometry.immersive_aircraft.bamboo_hopper.w1_telescope",
+                "w1_bomb_bay": "geometry.immersive_aircraft.bamboo_hopper.w1_bomb_bay"
+            },
+            "render_controllers": [
+                "controller.render.immersive_aircraft.vehicle",
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_damage": "query.mod.immersive_aircraft_health < 1"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w0_rotary_cannon": "query.mod.immersive_aircraft_weapon_0 == 1"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w0_heavy_crossbow": "query.mod.immersive_aircraft_weapon_0 == 2"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w0_telescope": "query.mod.immersive_aircraft_weapon_0 == 3"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w0_bomb_bay": "query.mod.immersive_aircraft_weapon_0 == 4"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w1_rotary_cannon": "query.mod.immersive_aircraft_weapon_1 == 1"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w1_heavy_crossbow": "query.mod.immersive_aircraft_weapon_1 == 2"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w1_telescope": "query.mod.immersive_aircraft_weapon_1 == 3"
+                },
+                {
+                    "controller.render.immersive_aircraft.bamboo_hopper_w1_bomb_bay": "query.mod.immersive_aircraft_weapon_1 == 4"
+                }
+            ],
+            "scripts": {
+                "pre_animation": [
+                    "variable.alpha = query.mod.immersive_aircraft_alpha;",
+                    "variable.vehicle_pitch = math.lerp(query.mod.immersive_aircraft_pitch_prev, query.mod.immersive_aircraft_pitch, variable.alpha);",
+                    "variable.vehicle_roll = math.lerp(query.mod.immersive_aircraft_roll_prev, query.mod.immersive_aircraft_roll, variable.alpha);",
+                    "variable.wind_x = query.mod.immersive_aircraft_wind_x;",
+                    "variable.wind_z = query.mod.immersive_aircraft_wind_z;",
+                    "variable.hurt_h = query.mod.immersive_aircraft_hurt_time - variable.alpha;",
+                    "variable.wobble = variable.hurt_h > 0 ? math.sin(variable.hurt_h * 57.29578) * variable.hurt_h * math.max(0, query.mod.immersive_aircraft_hurt_damage - variable.alpha) / 10 * query.mod.immersive_aircraft_hurt_dir : 0;",
+                    "variable.engine_rotation = math.lerp(query.mod.immersive_aircraft_engine_rotation_prev, query.mod.immersive_aircraft_engine_rotation, variable.alpha);",
+                    "variable.pressing_interpolated_x = math.lerp(query.mod.immersive_aircraft_pressing_x_prev, query.mod.immersive_aircraft_pressing_x, variable.alpha);",
+                    "variable.pressing_interpolated_z = math.lerp(query.mod.immersive_aircraft_pressing_z_prev, query.mod.immersive_aircraft_pressing_z, variable.alpha);",
+                    "variable.w0_0_yaw = math.lerprotate(query.mod.immersive_aircraft_w0_0_yaw_prev, query.mod.immersive_aircraft_w0_0_yaw, variable.alpha);",
+                    "variable.w0_0_pitch = math.lerprotate(query.mod.immersive_aircraft_w0_0_pitch_prev, query.mod.immersive_aircraft_w0_0_pitch, variable.alpha);",
+                    "variable.w0_0_roll = math.lerprotate(query.mod.immersive_aircraft_w0_0_roll_prev, query.mod.immersive_aircraft_w0_0_roll, variable.alpha);",
+                    "variable.w0_1_yaw = math.lerprotate(query.mod.immersive_aircraft_w0_1_yaw_prev, query.mod.immersive_aircraft_w0_1_yaw, variable.alpha);",
+                    "variable.w0_1_pitch = math.lerprotate(query.mod.immersive_aircraft_w0_1_pitch_prev, query.mod.immersive_aircraft_w0_1_pitch, variable.alpha);",
+                    "variable.w0_1_roll = math.lerprotate(query.mod.immersive_aircraft_w0_1_roll_prev, query.mod.immersive_aircraft_w0_1_roll, variable.alpha);",
+                    "variable.w1_0_yaw = math.lerprotate(query.mod.immersive_aircraft_w1_0_yaw_prev, query.mod.immersive_aircraft_w1_0_yaw, variable.alpha);",
+                    "variable.w1_0_pitch = math.lerprotate(query.mod.immersive_aircraft_w1_0_pitch_prev, query.mod.immersive_aircraft_w1_0_pitch, variable.alpha);",
+                    "variable.w1_0_roll = math.lerprotate(query.mod.immersive_aircraft_w1_0_roll_prev, query.mod.immersive_aircraft_w1_0_roll, variable.alpha);",
+                    "variable.w1_1_yaw = math.lerprotate(query.mod.immersive_aircraft_w1_1_yaw_prev, query.mod.immersive_aircraft_w1_1_yaw, variable.alpha);",
+                    "variable.w1_1_pitch = math.lerprotate(query.mod.immersive_aircraft_w1_1_pitch_prev, query.mod.immersive_aircraft_w1_1_pitch, variable.alpha);",
+                    "variable.w1_1_roll = math.lerprotate(query.mod.immersive_aircraft_w1_1_roll_prev, query.mod.immersive_aircraft_w1_1_roll, variable.alpha);"
+                ],
+                "scale": "variable.book_scale ?? 1.0",
+                "animate": [
+                    "main"
+                ]
+            },
+            "animations": {
+                "main": "animation.immersive_aircraft.bamboo_hopper"
+            }
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "parent": "controls",
+  "title": "§1§l触屏§r",
+  "icon": "textures/ui/immersive_aircraft/touch/fire_default",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "textPage",
+      "content": "§0§0§l移动轮盘§r§0: 前后左右\n§0§l上 / 下§r§0: 升降, 加减油门\n§0§l准星§r§0: 开关鼠标转向\n§0§l换座§r§0: 轮换座位\n§0§l开火§r§0: 能用武器时出现\n§0§l助推§r§0: 有火箭时出现\n\n§8背包按钮打开载具物品栏, 原版下车按钮离开.§r§0§r"
+    },
+    {
+      "type": "textPage",
+      "content": "§0按钮的位置, 大小和透明度都可以调整.\n\n打开设置页的 §0§l视频§r§0, 启用并进入 §0§l自定义控件§r§0.§r",
+      "subtitle": "§1§l调整按钮§r"
+    }
+  ]
+}

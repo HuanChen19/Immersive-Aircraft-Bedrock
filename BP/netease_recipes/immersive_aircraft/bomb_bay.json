@@ -1,0 +1,32 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:bomb_bay"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "ITI",
+            "I I"
+        ],
+        "key": {
+            "I": {
+                "item": "minecraft:iron_ingot"
+            },
+            "T": {
+                "item": "minecraft:tnt"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:bomb_bay",
+            "count": 1
+        }
+    }
+}

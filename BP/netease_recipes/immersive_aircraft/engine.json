@@ -1,0 +1,39 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "immersive_aircraft:engine"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            " C ",
+            "PFP",
+            "CIC"
+        ],
+        "key": {
+            "C": {
+                "item": "minecraft:cobblestone"
+            },
+            "F": {
+                "item": "minecraft:blast_furnace"
+            },
+            "I": {
+                "item": "immersive_aircraft:boiler"
+            },
+            "P": {
+                "item": "minecraft:piston"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "immersive_aircraft:engine",
+            "count": 1
+        }
+    }
+}

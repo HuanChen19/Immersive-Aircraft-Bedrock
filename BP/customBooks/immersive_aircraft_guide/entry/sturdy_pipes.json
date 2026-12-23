@@ -1,0 +1,28 @@
+{
+  "parent": "upgrades",
+  "title": "§1§l加固管道§r",
+  "icon": "textures/items/immersive_aircraft/sturdy_pipes",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "highlightPage",
+      "itemData": [
+        {
+          "item": "immersive_aircraft:sturdy_pipes",
+          "data": 0
+        }
+      ],
+      "itemSize": [
+        28,
+        28
+      ],
+      "content": "§0没有副作用的动力升级.\n\n§0§l+8％ 发动机功率§r§0§r"
+    },
+    {
+      "type": "tableRecipePage",
+      "subtitle": "§1§l合成§r",
+      "recipeId": "immersive_aircraft:sturdy_pipes",
+      "recipeShapeId": "immersive_aircraft:sturdy_pipes"
+    }
+  ]
+}

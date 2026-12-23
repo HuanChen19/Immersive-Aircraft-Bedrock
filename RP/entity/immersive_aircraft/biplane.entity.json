@@ -1,0 +1,139 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "immersive_aircraft:biplane",
+            "materials": {
+                "default": "entity_alphatest",
+                "one_sided": "entity_alphatest_one_sided",
+                "tint": "immersive_aircraft_tint",
+                "tint_one_sided": "immersive_aircraft_tint_one_sided",
+                "banner_layer": "immersive_aircraft_banner_layer"
+            },
+            "textures": {
+                "default": "textures/entity/immersive_aircraft/biplane",
+                "rotary_cannon": "textures/entity/immersive_aircraft/rotary_cannon",
+                "heavy_crossbow": "textures/entity/immersive_aircraft/heavy_crossbow",
+                "telescope": "textures/entity/immersive_aircraft/telescope",
+                "bomb_bay": "textures/entity/immersive_aircraft/bomb_bay",
+                "banner_base": "textures/entity/banner/banner_base",
+                "banner_illager": "textures/entity/banner/banner_illager",
+                "banner_stripe_bottom": "textures/entity/banner/banner_stripe_bottom",
+                "banner_stripe_top": "textures/entity/banner/banner_stripe_top",
+                "banner_stripe_left": "textures/entity/banner/banner_stripe_left",
+                "banner_stripe_right": "textures/entity/banner/banner_stripe_right",
+                "banner_stripe_center": "textures/entity/banner/banner_stripe_center",
+                "banner_stripe_middle": "textures/entity/banner/banner_stripe_middle",
+                "banner_stripe_downright": "textures/entity/banner/banner_stripe_downright",
+                "banner_stripe_downleft": "textures/entity/banner/banner_stripe_downleft",
+                "banner_small_stripes": "textures/entity/banner/banner_small_stripes",
+                "banner_cross": "textures/entity/banner/banner_cross",
+                "banner_straight_cross": "textures/entity/banner/banner_straight_cross",
+                "banner_diagonal_left": "textures/entity/banner/banner_diagonal_left",
+                "banner_diagonal_up_right": "textures/entity/banner/banner_diagonal_up_right",
+                "banner_diagonal_up_left": "textures/entity/banner/banner_diagonal_up_left",
+                "banner_diagonal_right": "textures/entity/banner/banner_diagonal_right",
+                "banner_half_vertical": "textures/entity/banner/banner_half_vertical",
+                "banner_half_vertical_right": "textures/entity/banner/banner_half_vertical_right",
+                "banner_half_horizontal": "textures/entity/banner/banner_half_horizontal",
+                "banner_half_horizontal_bottom": "textures/entity/banner/banner_half_horizontal_bottom",
+                "banner_square_bottom_left": "textures/entity/banner/banner_square_bottom_left",
+                "banner_square_bottom_right": "textures/entity/banner/banner_square_bottom_right",
+                "banner_square_top_left": "textures/entity/banner/banner_square_top_left",
+                "banner_square_top_right": "textures/entity/banner/banner_square_top_right",
+                "banner_triangle_bottom": "textures/entity/banner/banner_triangle_bottom",
+                "banner_triangle_top": "textures/entity/banner/banner_triangle_top",
+                "banner_triangles_bottom": "textures/entity/banner/banner_triangles_bottom",
+                "banner_triangles_top": "textures/entity/banner/banner_triangles_top",
+                "banner_circle": "textures/entity/banner/banner_circle",
+                "banner_rhombus": "textures/entity/banner/banner_rhombus",
+                "banner_border": "textures/entity/banner/banner_border",
+                "banner_curly_border": "textures/entity/banner/banner_curly_border",
+                "banner_bricks": "textures/entity/banner/banner_bricks",
+                "banner_gradient": "textures/entity/banner/banner_gradient",
+                "banner_gradient_up": "textures/entity/banner/banner_gradient_up",
+                "banner_creeper": "textures/entity/banner/banner_creeper",
+                "banner_skull": "textures/entity/banner/banner_skull",
+                "banner_flower": "textures/entity/banner/banner_flower",
+                "banner_mojang": "textures/entity/banner/banner_mojang",
+                "banner_globe": "textures/entity/banner/banner_globe",
+                "banner_piglin": "textures/entity/banner/banner_piglin",
+                "banner_flow": "textures/entity/banner/banner_flow",
+                "banner_guster": "textures/entity/banner/banner_guster"
+            },
+            "geometry": {
+                "default": "geometry.immersive_aircraft.biplane",
+                "w0_rotary_cannon": "geometry.immersive_aircraft.biplane.w0_rotary_cannon",
+                "w0_heavy_crossbow": "geometry.immersive_aircraft.biplane.w0_heavy_crossbow",
+                "w0_telescope": "geometry.immersive_aircraft.biplane.w0_telescope",
+                "w0_bomb_bay": "geometry.immersive_aircraft.biplane.w0_bomb_bay"
+            },
+            "render_controllers": [
+                "controller.render.immersive_aircraft.vehicle",
+                {
+                    "controller.render.immersive_aircraft.biplane_damage": "query.mod.immersive_aircraft_health < 1"
+                },
+                {
+                    "controller.render.immersive_aircraft.biplane_w0_rotary_cannon": "query.mod.immersive_aircraft_weapon_0 == 1"
+                },
+                {
+                    "controller.render.immersive_aircraft.biplane_w0_heavy_crossbow": "query.mod.immersive_aircraft_weapon_0 == 2"
+                },
+                {
+                    "controller.render.immersive_aircraft.biplane_w0_telescope": "query.mod.immersive_aircraft_weapon_0 == 3"
+                },
+                {
+                    "controller.render.immersive_aircraft.biplane_w0_bomb_bay": "query.mod.immersive_aircraft_weapon_0 == 4"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_base": "query.mod.immersive_aircraft_banner_base >= 0"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_base_tint": "query.mod.immersive_aircraft_banner_base >= 0"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_pattern_1": "query.mod.immersive_aircraft_banner_pattern_1 >= 0"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_pattern_2": "query.mod.immersive_aircraft_banner_pattern_2 >= 0"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_pattern_3": "query.mod.immersive_aircraft_banner_pattern_3 >= 0"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_pattern_4": "query.mod.immersive_aircraft_banner_pattern_4 >= 0"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_pattern_5": "query.mod.immersive_aircraft_banner_pattern_5 >= 0"
+                },
+                {
+                    "controller.render.immersive_aircraft.banner_pattern_6": "query.mod.immersive_aircraft_banner_pattern_6 >= 0"
+                }
+            ],
+            "scripts": {
+                "pre_animation": [
+                    "variable.alpha = query.mod.immersive_aircraft_alpha;",
+                    "variable.vehicle_pitch = math.lerp(query.mod.immersive_aircraft_pitch_prev, query.mod.immersive_aircraft_pitch, variable.alpha);",
+                    "variable.vehicle_roll = math.lerp(query.mod.immersive_aircraft_roll_prev, query.mod.immersive_aircraft_roll, variable.alpha);",
+                    "variable.wind_x = query.mod.immersive_aircraft_wind_x;",
+                    "variable.wind_z = query.mod.immersive_aircraft_wind_z;",
+                    "variable.hurt_h = query.mod.immersive_aircraft_hurt_time - variable.alpha;",
+                    "variable.wobble = variable.hurt_h > 0 ? math.sin(variable.hurt_h * 57.29578) * variable.hurt_h * math.max(0, query.mod.immersive_aircraft_hurt_damage - variable.alpha) / 10 * query.mod.immersive_aircraft_hurt_dir : 0;",
+                    "variable.engine_rotation = math.lerp(query.mod.immersive_aircraft_engine_rotation_prev, query.mod.immersive_aircraft_engine_rotation, variable.alpha);",
+                    "variable.pressing_interpolated_x = math.lerp(query.mod.immersive_aircraft_pressing_x_prev, query.mod.immersive_aircraft_pressing_x, variable.alpha);",
+                    "variable.pressing_interpolated_z = math.lerp(query.mod.immersive_aircraft_pressing_z_prev, query.mod.immersive_aircraft_pressing_z, variable.alpha);",
+                    "variable.w0_0_yaw = math.lerprotate(query.mod.immersive_aircraft_w0_0_yaw_prev, query.mod.immersive_aircraft_w0_0_yaw, variable.alpha);",
+                    "variable.w0_0_pitch = math.lerprotate(query.mod.immersive_aircraft_w0_0_pitch_prev, query.mod.immersive_aircraft_w0_0_pitch, variable.alpha);",
+                    "variable.w0_0_roll = math.lerprotate(query.mod.immersive_aircraft_w0_0_roll_prev, query.mod.immersive_aircraft_w0_0_roll, variable.alpha);"
+                ],
+                "scale": "variable.book_scale ?? 1.0",
+                "animate": [
+                    "main"
+                ]
+            },
+            "animations": {
+                "main": "animation.immersive_aircraft.biplane"
+            }
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:item": {
+        "description": {
+            "identifier": "immersive_aircraft:bomb_bay",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:display_name": {
+                "value": "炸弹舱\n§r§7飞机武器\n§r§7§o投掷 TNT\n§r§7§o炸药，不会摧毁方块，但会造成大量伤害。"
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": {
+                "textures": {
+                    "default": "immersive_aircraft:bomb_bay"
+                }
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "immersive_aircraft:weapons"
+                ]
+            }
+        }
+    }
+}
